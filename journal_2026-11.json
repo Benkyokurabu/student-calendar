@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "generatedAt": "2026-11-28T03:35:05",
+  "generatedAt": "2026-11-29T04:19:38",
   "entries": {
     "2026-11-01|4:55～6:15|hon|hon_special_★中学部／理社オンライン期末対策　（詳しくは、後日お知らせいたします。）|1": {
       "content": "",
@@ -9915,7 +9915,7 @@
     "2026-11-25|6:35～8:05|hon|hon_j1_B_eng|2": {
       "content": "疑問詞まとめ",
       "page": "#24③まで",
-      "report": "疑問詞のまとめへ。田口、渡辺、藤枝はまずまずよく覚えられていたが、その他は何度発音を練習しても混乱が起きていた。特に宮田澪、若菜の両名はかなり覚えが悪い。宮田にいたっては話を聞いていないことも多々。",
+      "report": "疑問詞のまとめへ。田口、渡辺、藤枝はまずまずよく覚えられていたが、その他は何度発音を練習しても混乱が起きていた。特に宮田澪、若菜の両名はかなり覚えが悪い。宮田澪にいたっては話を聞いていないことも多々。",
       "recordingUrl": "",
       "teacher": "金子",
       "absence": "宇田川",
@@ -10625,7 +10625,7 @@
     "2026-11-26|6:35～8:05|minami|minami_j1_S_eng|2": {
       "content": "過去形②不規則動詞",
       "page": "#43まで",
-      "report": "過去形の文操作を復習した後、もう一度不規則動詞の発音から実施。似たような変化をするものをいくつか紹介した。その後は演習問題を通して時制の重要性を伝えた。加藤、米倉にミスが少し多く見られた漢字。大門は作業が遅いがとても正確。",
+      "report": "過去形の文操作を復習した後、もう一度不規則動詞の発音から実施。似たような変化をするものをいくつか紹介した。その後は演習問題を通して時制の重要性を伝えた。加藤、米倉にミスが少し多く見られた。大門は作業が遅いがとても正確。",
       "recordingUrl": "",
       "teacher": "金子",
       "absence": "井上",
@@ -11133,7 +11133,7 @@
     "2026-11-27|4:55～6:15|minami|minami_e6_S_eng|1": {
       "content": "UNIT13　BC",
       "page": "Travel P64～66",
-      "report": "目的格の確認から。中井は全問正解。他は多少間違いはあったものの壊滅的な状況はなかった。つづいて命令文、過去形の文の発音・作文練習を行った。演習問題で目的格を何度も扱ったせいもあってかまずまずの出来具合であった。",
+      "report": "目的格の確認から。中井は全問正解。他は多少間違いはあったものの壊滅的な状況はなかった。つづいてSVOOの命令文、過去形の文の発音・作文練習を行った。演習問題で目的格を何度も扱ったせいもあってかまずまずの出来具合であった。",
       "recordingUrl": "",
       "teacher": "金子",
       "absence": "なし",
@@ -11572,18 +11572,20 @@
       }
     },
     "2026-11-28|4:45～6:15|minami|minami_j3_A_jp|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "叡明過去問終了、詩の導入",
+      "page": "別テキp47～、要対p110-",
+      "report": "本校とほぼ同じ進行。",
       "recordingUrl": "",
       "teacher": "金城",
-      "absence": "",
+      "absence": "式田",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "46",
       "monthNum": "11",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "漢字p265-268"
+      ],
       "prevEntry": {
         "content": "叡明過去問1⃣問７・９・10未",
         "page": "別冊テキストp47～",
@@ -11617,25 +11619,27 @@
       "weekNum": ""
     },
     "2026-11-28|6:35～8:05|hon|hon_j1_B_eng|2": {
-      "content": "",
-      "page": "",
+      "content": "過去形①",
+      "page": "＃３２まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "金子",
-      "absence": "",
+      "absence": "田口",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "特",
       "monthNum": "11",
       "weekNum": "特",
-      "homework": [],
+      "homework": [
+        "#36"
+      ],
       "prevEntry": {
         "content": "疑問詞まとめ",
         "page": "#24③まで",
         "homework": [
           "#25 26"
         ],
-        "report": "疑問詞のまとめへ。田口、渡辺、藤枝はまずまずよく覚えられていたが、その他は何度発音を練習しても混乱が起きていた。特に宮田澪、若菜の両名はかなり覚えが悪い。宮田にいたっては話を聞いていないことも多々。",
+        "report": "疑問詞のまとめへ。田口、渡辺、藤枝はまずまずよく覚えられていたが、その他は何度発音を練習しても混乱が起きていた。特に宮田澪、若菜の両名はかなり覚えが悪い。宮田澪にいたっては話を聞いていないことも多々。",
         "recordingUrl": "",
         "teacher": "金子",
         "absence": "宇田川",
@@ -11662,9 +11666,9 @@
       "weekNum": ""
     },
     "2026-11-28|6:35～8:05|minami|minami_j3_A_soc|2": {
-      "content": "",
+      "content": "地方自治",
       "page": "",
-      "report": "",
+      "report": "本校と同じ進行。",
       "recordingUrl": "",
       "teacher": "金城",
       "absence": "",
@@ -11673,7 +11677,10 @@
       "sessionNumber": "44",
       "monthNum": "11",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "マイクリアp147全て〇込み",
+        "ドリルp98-99〇込み"
+      ],
       "prevEntry": {
         "content": "内閣終了、裁判所の仕組みまで",
         "page": "p144～",
@@ -11694,18 +11701,21 @@
       }
     },
     "2026-11-28|6:35～8:05|minami|minami_j3_S_sci|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "14月と惑星の動きと見え方",
+      "page": "ｐ196-199",
+      "report": "月の動きや見え方、金星の見え方などを学習した",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "沖田",
+      "curriculumProgress": "＋0.5",
       "note": "",
       "sessionNumber": "44",
       "monthNum": "11",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "ドリル",
+        "ｐ116～117"
+      ],
       "prevEntry": {
         "content": "13地球の公転",
         "page": "ｐ195-5まで",
@@ -11754,18 +11764,21 @@
       "weekNum": ""
     },
     "2026-11-28|8:25～9:55|minami|minami_j3_A_sci|2": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "14月と惑星の動きと見え方",
+      "page": "ｐ197□１、ｐ198-1",
+      "report": "１３の公転から月の動きのところまですすめた。金星はまだなにもやっていない。",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "44",
       "monthNum": "11",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "ドリル",
+        "ｐ104"
+      ],
       "prevEntry": {
         "content": "13地球の公転と天体",
         "page": "ｐ192まで",
@@ -11786,18 +11799,20 @@
       }
     },
     "2026-11-28|8:25～9:55|minami|minami_j3_S_soc|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "経済：クーリング・オフまで",
+      "page": "マイクリアp162",
+      "report": "本日から経済分野。p166の演習はやり切れず。次回、本校との調整が必要。",
       "recordingUrl": "",
       "teacher": "金城",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "44",
       "monthNum": "11",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "マイクリアp163〇こみ"
+      ],
       "prevEntry": {
         "content": "地方自治終了、演習",
         "page": "マイクリアp150～",
@@ -12112,22 +12127,22 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "内閣終了、裁判所の仕組みまで",
-        "page": "p144～",
+        "content": "地方自治",
+        "page": "",
         "homework": [
-          "ドリルp96-97〇こみ",
-          "マイクリアp1476⃣まるこみ"
+          "マイクリアp147全て〇込み",
+          "ドリルp98-99〇込み"
         ],
-        "report": "次回は司法権の独立から。",
+        "report": "本校と同じ進行。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "43",
+        "sessionNumber": "44",
         "monthNum": "11",
-        "weekNum": "3",
-        "date": "2026-11-16"
+        "weekNum": "4",
+        "date": "2026-11-28"
       }
     },
     "2026-11-30|6:35～8:05|minami|minami_j3_S_sci|2": {
@@ -12144,22 +12159,22 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "13地球の公転",
-        "page": "ｐ195-5まで",
+        "content": "14月と惑星の動きと見え方",
+        "page": "ｐ196-199",
         "homework": [
-          "ドリルｐ112-113",
-          "できたら"
+          "ドリル",
+          "ｐ116～117"
         ],
-        "report": "地球の公転と天体の動きや季節の変化まで。ビデオをみながら進めていった。",
+        "report": "月の動きや見え方、金星の見え方などを学習した",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "沖田",
+        "curriculumProgress": "＋0.5",
         "note": "",
-        "sessionNumber": "43",
+        "sessionNumber": "44",
         "monthNum": "11",
-        "weekNum": "3",
-        "date": "2026-11-16"
+        "weekNum": "4",
+        "date": "2026-11-28"
       }
     },
     "2026-11-30|8:25～9:55|hon|hon_j2_A_eng|1": {
@@ -12270,22 +12285,22 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "13地球の公転と天体",
-        "page": "ｐ192まで",
+        "content": "14月と惑星の動きと見え方",
+        "page": "ｐ197□１、ｐ198-1",
         "homework": [
-          "できればドリル",
-          "ｐ102"
+          "ドリル",
+          "ｐ104"
         ],
-        "report": "天体の年周運動について。ビデオも見せながらの説明をした。",
+        "report": "１３の公転から月の動きのところまですすめた。金星はまだなにもやっていない。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "なし",
+        "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "43",
+        "sessionNumber": "44",
         "monthNum": "11",
-        "weekNum": "3",
-        "date": "2026-11-16"
+        "weekNum": "4",
+        "date": "2026-11-28"
       }
     },
     "2026-11-30|8:25～9:55|minami|minami_j3_S_soc|5": {
@@ -12302,22 +12317,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "地方自治終了、演習",
-        "page": "マイクリアp150～",
+        "content": "経済：クーリング・オフまで",
+        "page": "マイクリアp162",
         "homework": [
-          "ドリルp100-101",
-          "余裕があればマイクリアp156-161"
+          "マイクリアp163〇こみ"
         ],
-        "report": "地方自治終了。演習も行った。次回から経済。",
+        "report": "本日から経済分野。p166の演習はやり切れず。次回、本校との調整が必要。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "",
+        "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "43",
+        "sessionNumber": "44",
         "monthNum": "11",
-        "weekNum": "3",
-        "date": "2026-11-16"
+        "weekNum": "4",
+        "date": "2026-11-28"
       }
     }
   }
