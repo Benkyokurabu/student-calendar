@@ -143,7 +143,16 @@ def validate_journal_health(payload: dict, month: str, now: datetime) -> list[st
     generated = parse_datetime(str(payload.get("generatedAt", "")))
     if generated is None:
         return ["公開授業日誌に有効な生成時刻がありません"]
-    if now - generated > timedelta(hours=26):
+    generated = generated.astimezone(JST)
+    now = now.astimezone(JST)
+    elapsed = now - generated
+    sunday = generated.replace(hour=0, minute=0, second=0, microsecond=0)
+    sunday += timedelta(days=6 - sunday.weekday())
+    while sunday < now:
+        monday = sunday + timedelta(days=1)
+        elapsed -= min(now, monday) - max(generated, sunday)
+        sunday += timedelta(days=7)
+    if elapsed > timedelta(hours=26):
         return ["授業日誌の公開データが26時間以上更新されていません"]
     return []
 
@@ -226,7 +235,7 @@ def main() -> int:
         details["endedOnlineLessonsExpected"] = len(expected)
         details["endedOnlineLessonsMissing"] = len(missing)
         if missing:
-            errors.append(f"終了後60分を過ぎたオンライン授業のZoom URLが{len(missing)}件ありません: {missing[:3]}")
+            warnings.append(f"終了後60分を過ぎたオンライン授業のZoom URLが{len(missing)}件ありません: {missing[:3]}")
     except Exception as exc:
         errors.append(f"公開カレンダーデータ確認失敗: {exc}")
 

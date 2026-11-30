@@ -47,12 +47,20 @@ class HealthMonitoringTests(unittest.TestCase):
             self.assertEqual(len(health.runtime_integrity_errors(root)), 1)
 
     def test_journal_month_and_staleness_are_checked(self):
-        now = datetime(2026, 10, 5, 19, tzinfo=health.JST)
+        now = datetime(2026, 10, 6, 19, tzinfo=health.JST)
         payload = {"month": "2026-10", "entries": {"lesson": {}}, "generatedAt": now.isoformat()}
         self.assertFalse(health.validate_journal_health(payload, "2026-10", now))
         self.assertTrue(health.validate_journal_health(payload, "2026-09", now))
         payload["generatedAt"] = (now - timedelta(hours=27)).isoformat()
         self.assertTrue(health.validate_journal_health(payload, "2026-10", now))
+
+    def test_journal_staleness_excludes_sunday_in_jst(self):
+        payload = {"month": "2026-11", "entries": {"lesson": {}}, "generatedAt": "2026-11-28T12:00:00Z"}
+        monday = datetime(2026, 11, 30, 23, tzinfo=health.JST)
+        self.assertFalse(health.validate_journal_health(payload, "2026-11", monday))
+        self.assertTrue(health.validate_journal_health(payload, "2026-11", monday + timedelta(seconds=1)))
+        payload["generatedAt"] = "2026-11-29T04:19:38"
+        self.assertFalse(health.validate_journal_health(payload, "2026-11", monday))
 
 if __name__ == "__main__":
     unittest.main()
