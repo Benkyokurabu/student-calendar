@@ -404,6 +404,7 @@
 
   <div id="dayDetailArea"></div>
 
+<script type="application/json" id="calendar-journal-copy">{"month":"2026-12","entries":{"2026-12-01|4:45～6:15|minami|minami_j3_S_jp|4":{"content":"詩、短歌","page":"要対p113-115","homework":["漢字p265-268"]},"2026-12-01|4:55～6:15|hon|hon_e4_A_jp|2":{"content":"漢字の知識","page":"P161","homework":["漢字帳P175-178"]},"2026-12-01|4:55～6:15|minami|minami_e5_A_arith|1":{"content":"単元テスト④","page":"","homework":["解きなおし","計算ｐ63まで"]},"2026-12-01|4:55～6:15|hon|hon_e6_S_eng|1":{"content":"UNIT11～13復習","page":"","homework":["UNIT11～13基本文復習"]},"2026-12-01|4:55～6:15|minami|minami_e6_S_arith|2":{"content":"復習","page":"プリント","homework":["テスト学習"]},"2026-12-01|6:35～8:05|hon|hon_j1_A_jp|3":{"content":"短歌","page":"新中学問題集ｐ７２～７３","homework":[]},"2026-12-01|6:35～8:05|hon|hon_j1_S_jp|4":{"content":"短歌・俳句","page":"P52-52","homework":["漢字帳P167-169"]},"2026-12-01|6:35～8:05|minami|minami_j2_A_math|1":{"content":"定理の逆～直角三角形の証明⑬","page":"p14～18","homework":["証明の際に仮定は必ず図の中に書き込むこと","p25～27"]},"2026-12-01|6:35～8:05|hon|hon_j2_B_eng|1":{"content":"比較③","page":"#36まで","homework":[]},"2026-12-01|6:35～8:05|minami|minami_j2_S_math|2":{"content":"等積変形","page":"ｐ61","homework":["ｐ55＃65、ｐ60","ｐ62"]},"2026-12-01|8:25～9:55|hon|hon_j2_A_jp|3":{"content":"短歌","page":"新中学問題集ｐ７４～７６","homework":["漢字帳ｐ１９７～２００"]},"2026-12-01|8:25～9:55|hon|hon_j3_A_eng|1":{"content":"長文、公立問題","page":"#11問２まで","homework":["P28、30（分詞）を右のページに解く"]},"2026-12-01|8:25～9:55|minami|minami_j3_B_math|1":{"content":"三平方の定理①②","page":"ｐ56まで","homework":["p56","ｐ53（解きなおし）"]},"2026-12-01|8:25～9:55|hon|hon_j3_S_eng|2":{"content":"L6","page":"P35まで","homework":["RT6茶水、黄色P144-145"]},"2026-12-01|8:25～9:55|minami|minami_j3_S_math|2":{"content":"入試対策①","page":"ｐ19⑬まで","homework":["ｐ19④～ｐ22⑤、計算１・２回","解きなおし"]},"2026-12-02|4:55～6:15|minami|minami_e4_A_arith|3":{"content":"変わり方","page":"P143","homework":["ドリルP140，141","計算P83～85"]},"2026-12-02|4:55～6:15|hon|hon_e5_A_jp|2":{"content":"物語文","page":"練成テキストｐ９２～９３","homework":["漢字帳ｐ１６９～１７２"]},"2026-12-02|4:55～6:15|hon|hon_e6_A_jp|1":{"content":"詩：技法、短歌・俳句","page":"p28-,68-","homework":["漢字p161-164"]},"2026-12-02|4:55～6:15|minami|minami_e6_A_arith|1":{"content":"まとめと演習","page":"ホープテストプリント","homework":["プリント残り","算数ドリルp82～83"]},"2026-12-02|6:35～8:05|hon|hon_j1_A_eng|1":{"content":"不規則動詞の過去形","page":"#４３まで","homework":["#４４，４５"]},"2026-12-02|6:35～8:05|minami|minami_j1_A_math|3":{"content":"おうぎ形の弧と面積","page":"ｐ64","homework":["ｐ65（ｐ67）"]},"2026-12-02|6:35～8:05|hon|hon_j1_B_eng|2":{"content":"過去形②／不規則動詞","page":"#37まで","homework":["#44、45","不規則動詞12個覚えてくる"]},"2026-12-02|6:35～8:05|minami|minami_j1_B_math|2":{"content":"扇形の中心角まで","page":"p58まで","homework":["p48～50","★以外"]},"2026-12-02|6:35～8:05|minami|minami_j3_A_math|1":{"content":"単元テスト④","page":"","homework":["解きなおし"]},"2026-12-02|8:25～9:55|minami|minami_j2_B_math|1":{"content":"要点11直角三角形の合同証明まで","page":"p20まで","homework":["p21～22"]},"2026-12-02|8:25～9:55|hon|hon_j2_S_eng|1":{"content":"受動態の書き替え","page":"#５６まで","homework":["#５７，５８、ｐ２３⑪～㉚","プリント（新中学問題集）ｐ１６５～１６６"]},"2026-12-02|8:25～9:55|hon|hon_j3_X_math|6":{"content":"2026大宮開成1回併願","page":"","homework":["中央大付属"]}}}</script>
 <script>
 (() => {
   // ====== 設定 ======
@@ -774,7 +775,7 @@
 
   // ====== 授業日誌 読み込み ======
   async function loadJournalSafe(ym, refresh = false) {
-    if (journalLoadedYM === ym && !refresh) return;
+    if (journalLoadedYM === ym && journalGeneratedAt && !refresh) return;
     const [monthly, latest] = await Promise.all([
       fetchNewestJsonAny([`journal_${ym}.json`, rawJsonUrl(`journal_${ym}.json`)]),
       fetchNewestJsonAny(["journal_latest.json", rawJsonUrl("journal_latest.json")]),
@@ -995,11 +996,12 @@
   function renderJournalRow(it) {
     const ek = buildEventKeyFromLesson(it);
     const entry = journalEntries[ek] || { content:"", page:"", homework:[], recordingUrl:"" };
-    const contentHtml = entry.content ? formatMultiline(entry.content) : `<span class="j-empty">${journalAvailable ? "－" : "未取得"}</span>`;
-    const pageHtml = entry.page ? formatMultiline(entry.page) : `<span class="j-empty">${journalAvailable ? "－" : "未取得"}</span>`;
+    const journalKnown = journalAvailable && (journalGeneratedAt || Object.hasOwn(journalEntries, ek));
+    const contentHtml = entry.content ? formatMultiline(entry.content) : `<span class="j-empty">${journalKnown ? "－" : "未取得"}</span>`;
+    const pageHtml = entry.page ? formatMultiline(entry.page) : `<span class="j-empty">${journalKnown ? "－" : "未取得"}</span>`;
 
     const hwArr = Array.isArray(entry.homework) ? entry.homework.filter(x => String(x||"").trim() !== "") : [];
-    const hwHtml = hwArr.length ? hwArr.map(x => formatMultiline(x)).join("<br>") : `<span class="j-empty">${journalAvailable ? "－" : "未取得"}</span>`;
+    const hwHtml = hwArr.length ? hwArr.map(x => formatMultiline(x)).join("<br>") : `<span class="j-empty">${journalKnown ? "－" : "未取得"}</span>`;
 
     const url = findRecordingUrlForLesson(it, entry);
     const recHtml = url ? `<a class="j-link" href="${escapeHtml(url)}" target="_blank" rel="noopener">録画を見る</a>` : `<span class="j-empty">${!publicationAvailable ? "公開状況を確認できません" : isRecordingBlocked(it) ? "公開待ち" : "－"}</span>`;
@@ -1030,6 +1032,14 @@
   async function loadMonthDetails(ym) {
     const generation = ++detailGeneration;
     publicationAvailable = false;
+    if (journalLoadedYM !== ym) {
+      const copy = JSON.parse(document.getElementById("calendar-journal-copy")?.textContent || "null");
+      if (copy?.month === ym) {
+        journalEntries = copy.entries;
+        journalLoadedYM = ym;
+        journalGeneratedAt = 0;
+      }
+    }
     journalAvailable = journalLoadedYM === ym;
     rebuildUI(); renderAll();
     hintArea.textContent = "授業スケジュールを表示しました。指導内容・宿題・録画の公開状況を確認しています…";
