@@ -76,9 +76,15 @@
     }
     try {
       const prefix = kind === "teacher" ? "teacher_schedule_" : "schedule_";
-      const archived = await request(`${prefix}${month}.json?ts=${Date.now()}`);
-      const rows = kind === "teacher" ? archived?.items : archived;
-      if (!validRows(rows, month)) throw new Error(`${month}の授業データを確認できません`);
+      const monthFile = `${prefix}${month}.json?ts=${Date.now()}`;
+      const readArchive = async path => {
+        const data = await request(path);
+        const rows = kind === "teacher" ? data?.items : data;
+        if (!validRows(rows, month)) throw new Error(`${month}の授業データを確認できません`);
+        return data;
+      };
+      const archived = await readArchive("calendar-archive/" + monthFile)
+        .catch(() => readArchive(monthFile));
       // A live response may have arrived while reading the archive. It stays authoritative.
       const snapshot = cache.get(month);
       const accepted = snapshot?.until > Date.now() ? snapshot.value : null;

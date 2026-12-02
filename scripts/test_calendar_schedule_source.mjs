@@ -26,8 +26,14 @@ const payload = { month, count: 1, schedule: [row], teacherSchedule: { year: 202
 {
   const { source, calls } = setup((url) => url.startsWith("https:") ? Promise.reject(new Error("offline")) : ok([row]));
   assert.equal((await source.load(month)).length, 1);
-  assert(calls[1].url.startsWith("schedule_2026-11.json"));
+  assert(calls[1].url.startsWith("calendar-archive/schedule_2026-11.json"));
   assert(!calls.some((call) => call.url.includes("latest")), "never substitute a different month's latest data");
+}
+{
+  const { source, calls } = setup(url => url.startsWith("https:") || url.startsWith("calendar-archive/")
+    ? {ok:false,status:404} : ok([row]));
+  assert.deepEqual(await source.load(month), [row]);
+  assert(calls[2].url.startsWith("schedule_2026-11.json"), "an earlier published archive remains readable");
 }
 {
   const { source, calls } = setup((url) => url.startsWith("https:") ? ok({ ...payload, count: 2 }) : ok([row]));
