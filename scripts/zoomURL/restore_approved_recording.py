@@ -48,6 +48,31 @@ def checked_candidate():
         generated = catalog.make_recording_json(month, schedule=schedule)
         rules = policy.load_rules()
     entry = generated["entries"].get(key) or {}
+    if not entry:
+        z = catalog.z
+        approved_event = approved[0]
+        meeting_ids = z.load_meeting_ids()
+        meeting_id = z.clean_meeting_id(z.meeting_id_for_event(approved_event, meeting_ids) or "")
+        overlapping = key in catalog.lessons_with_overlapping_meetings(schedule, meeting_ids)
+        lesson_start, lesson_end = z.parse_lesson_window(approved_event)
+        day = lesson_start.date()
+        with redirect_stdout(StringIO()):
+            client = z.ZoomClient()
+            same_day = client.list_account_recordings(day, day)
+            month_results = z.fetch_recordings_for_events(client, [approved_event], meeting_ids, month)
+        direct = [rec for meeting in same_day
+                  if z.clean_meeting_id(str(meeting.get("id") or meeting.get("meeting_id") or "")) == meeting_id
+                  for rec in z.flatten_recordings(meeting_id, meeting)]
+        def summarize(records):
+            return [{"startOffset": (rec.start_time - lesson_start).total_seconds() / 60,
+                     "endOffset": (rec.end_time - lesson_end).total_seconds() / 60 if rec.end_time else None,
+                     "completed": rec.recording_completed,
+                     "lessonTopic": z.recording_topic_matches_event(approved_event, rec.topic),
+                     "nonLessonTopic": bool(z.NON_LESSON_TOPIC_RE.search(rec.topic))}
+                    for rec in records if rec.start_time.date() == day]
+        print(json.dumps({"durationDiagnosis": {"overlapping": overlapping, "relevant":
+              approved_event in z.relevant_events(schedule, month, meeting_ids),
+              "monthly": summarize(month_results[meeting_id]), "daily": summarize(direct)}}))
     url = urlsplit(entry.get("url", ""))
     if (
         entry.get("recordingCompleted") is not True or url.scheme != "https"
