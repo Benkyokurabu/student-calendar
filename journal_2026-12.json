@@ -1,0 +1,2694 @@
+{
+  "month": "2026-12",
+  "entries": {
+    "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-01|4:45～6:15|minami|minami_j3_S_jp|4": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-01|4:55～6:15|hon|hon_e4_A_jp|2": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-01|4:55～6:15|hon|hon_e6_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-01|4:55～6:15|minami|minami_e5_A_arith|1": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-01|4:55～6:15|minami|minami_e6_S_arith|2": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-01|6:35～8:05|hon|hon_j1_A_jp|3": {
+      "teacher": "",
+      "sessionNumber": "37",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-01|6:35～8:05|hon|hon_j1_S_jp|4": {
+      "teacher": "",
+      "sessionNumber": "37",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-01|6:35～8:05|hon|hon_j2_B_eng|1": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-01|6:35～8:05|minami|minami_j1_A_jp|6": {
+      "teacher": "",
+      "sessionNumber": "37",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-01|6:35～8:05|minami|minami_j1_S_jp|5": {
+      "teacher": "",
+      "sessionNumber": "37",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-01|6:35～8:05|minami|minami_j2_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-01|6:35～8:05|minami|minami_j2_S_math|2": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-01|8:25～9:55|hon|hon_j2_A_jp|3": {
+      "teacher": "",
+      "sessionNumber": "37",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-01|8:25～9:55|hon|hon_j3_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-01|8:25～9:55|hon|hon_j3_S_eng|2": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-01|8:25～9:55|minami|minami_j2_A_jp|6": {
+      "teacher": "",
+      "sessionNumber": "37",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-01|8:25～9:55|minami|minami_j3_B_math|1": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-01|8:25～9:55|minami|minami_j3_S_math|2": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-02|4:55～6:15|hon|hon_e5_A_jp|2": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-02|4:55～6:15|hon|hon_e6_A_jp|1": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-02|4:55～6:15|minami|minami_e4_A_arith|3": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-02|4:55～6:15|minami|minami_e6_A_arith|1": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-02|6:35～8:05|hon|hon_j1_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "44",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-02|6:35～8:05|hon|hon_j1_B_eng|2": {
+      "teacher": "",
+      "sessionNumber": "44",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-02|6:35～8:05|hon|hon_j3_X_jp|4": {
+      "teacher": "",
+      "sessionNumber": "29",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-02|6:35～8:05|minami|minami_j1_A_math|3": {
+      "teacher": "",
+      "sessionNumber": "44",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-02|6:35～8:05|minami|minami_j1_B_math|2": {
+      "teacher": "",
+      "sessionNumber": "44",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-02|6:35～8:05|minami|minami_j3_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-02|6:35～8:05|minami|minami_j3_X_jp|5": {
+      "teacher": "",
+      "sessionNumber": "29",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-02|8:25～9:55|hon|hon_j2_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-02|8:25～9:55|hon|hon_j3_A_jp|4": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-02|8:25～9:55|hon|hon_j3_X_math|6": {
+      "teacher": "",
+      "sessionNumber": "29",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-02|8:25～9:55|minami|minami_j2_B_math|1": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-02|8:25～9:55|minami|minami_j3_A_jp|5": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-02|8:25～9:55|minami|minami_j3_X_math|4": {
+      "teacher": "",
+      "sessionNumber": "29",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-02|8:25～9:55|minami|minami_special_数学　　補講①|2": {
+      "teacher": "",
+      "sessionNumber": "",
+      "monthNum": "",
+      "weekNum": ""
+    },
+    "2026-12-03|4:55～6:15|hon|hon_e4_A_arith|3": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-03|4:55～6:15|hon|hon_e5_S_arith|2": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-03|4:55～6:15|hon|hon_e6_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-03|4:55～6:15|minami|minami_e4_A_jp|3": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-03|4:55～6:15|minami|minami_e5_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-03|4:55～6:15|minami|minami_e6_A_jp|1": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-03|6:35～8:05|hon|hon_j1_B_math|3": {
+      "teacher": "",
+      "sessionNumber": "45",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-03|6:35～8:05|hon|hon_j1_S_math|2": {
+      "teacher": "",
+      "sessionNumber": "45",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-03|6:35～8:05|hon|hon_j3_B_eng|1": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-03|6:35～8:05|hon|hon_j3_X_eng|6": {
+      "teacher": "",
+      "sessionNumber": "29",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-03|6:35～8:05|minami|minami_j1_S_eng|2": {
+      "teacher": "",
+      "sessionNumber": "45",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-03|6:35～8:05|minami|minami_j3_B_eng|1": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-03|6:35～8:05|minami|minami_j3_X_eng|4": {
+      "teacher": "",
+      "sessionNumber": "29",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-03|8:25～9:55|hon|hon_j2_A_math|2": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-03|8:25～9:55|hon|hon_j3_B_math|1": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-03|8:25～9:55|hon|hon_j3_S_eng|3": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-03|8:25～9:55|minami|minami_j2_B_eng|2": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-03|8:25～9:55|minami|minami_j3_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-04|4:45～6:15|hon|hon_j3_A_jp|4": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-04|4:45～6:15|minami|minami_j3_A_jp|5": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-04|4:55～6:15|hon|hon_e5_A_arith|3": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-04|4:55～6:15|hon|hon_e6_A_arith|2": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-04|4:55～6:15|hon|hon_e6_S_arith|1": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-04|4:55～6:15|minami|minami_e5_A_jp|3": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-04|4:55～6:15|minami|minami_e6_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-04|4:55～6:15|minami|minami_e6_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-04|6:35～8:05|hon|hon_j1_A_math|3": {
+      "teacher": "",
+      "sessionNumber": "45",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-04|6:35～8:05|hon|hon_j2_B_math|2": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-04|6:35～8:05|hon|hon_j2_S_math|1": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-04|6:35～8:05|hon|hon_j3_S_jp|4": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-04|6:35～8:05|minami|minami_j1_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "45",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-04|6:35～8:05|minami|minami_j1_B_eng|3": {
+      "teacher": "",
+      "sessionNumber": "45",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-04|6:35～8:05|minami|minami_j2_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-04|6:35～8:05|minami|minami_j3_S_jp|5": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-04|8:25～9:55|hon|hon_j3_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-04|8:25～9:55|hon|hon_j3_S_math|2": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-04|8:25～9:55|minami|minami_j2_S_eng|2": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-04|8:25～9:55|minami|minami_j3_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-05|2:55～4:25|hon|hon_j3_S_math|1": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-05|2:55～4:25|minami|minami_j3_B_math|2": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-05|2:55～4:25|minami|minami_j3_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-05|4:45～6:15|hon|hon_j3_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-05|4:45～6:15|minami|minami_j1_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "特",
+      "monthNum": "12",
+      "weekNum": ""
+    },
+    "2026-12-05|4:55～6:15|minami|minami_special_英語　　補講①|2": {
+      "teacher": "",
+      "sessionNumber": "",
+      "monthNum": "",
+      "weekNum": ""
+    },
+    "2026-12-05|6:35～8:05|hon|hon_j1_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "45",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-05|6:35～8:05|hon|hon_j2_B_math|1": {
+      "teacher": "",
+      "sessionNumber": "特",
+      "monthNum": "12",
+      "weekNum": ""
+    },
+    "2026-12-05|6:35～8:05|hon|hon_j3_A_soc|4": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-05|6:35～8:05|hon|hon_j3_S_sci|7": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-05|6:35～8:05|minami|minami_j1_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-05|6:35～8:05|minami|minami_j3_A_soc|5": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-05|6:35～8:05|minami|minami_j3_S_sci|2": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-05|8:25～9:55|hon|hon_j2_S_math|1": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-05|8:25～9:55|hon|hon_j3_A_sci|7": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-05|8:25～9:55|hon|hon_j3_S_soc|4": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-05|8:25～9:55|hon|hon_special_英語　　補講①|2": {
+      "teacher": "",
+      "sessionNumber": "",
+      "monthNum": "",
+      "weekNum": ""
+    },
+    "2026-12-05|8:25～9:55|minami|minami_j3_A_sci|2": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-05|8:25～9:55|minami|minami_j3_S_soc|5": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-07|4:55～6:15|hon|hon_e5_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-07|4:55～6:15|hon|hon_e6_X_jp|4": {
+      "teacher": "",
+      "sessionNumber": "11",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-07|4:55～6:15|minami|minami_e5_S_arith|1": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-07|4:55～6:15|minami|minami_e6_X_jp|5": {
+      "teacher": "",
+      "sessionNumber": "11",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-07|6:35～8:05|hon|hon_j1_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "44",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-07|6:35～8:05|hon|hon_j2_S_jp|3": {
+      "teacher": "",
+      "sessionNumber": "37",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-07|6:35～8:05|hon|hon_j3_A_soc|4": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-07|6:35～8:05|hon|hon_j3_S_sci|7": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-07|6:35～8:05|minami|minami_j1_S_math|1": {
+      "teacher": "",
+      "sessionNumber": "44",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-07|6:35～8:05|minami|minami_j2_S_jp|6": {
+      "teacher": "",
+      "sessionNumber": "37",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-07|6:35～8:05|minami|minami_j3_A_soc|5": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-07|6:35～8:05|minami|minami_j3_S_sci|2": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-07|8:25～9:55|hon|hon_j2_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-07|8:25～9:55|hon|hon_j2_X_eng|3": {
+      "teacher": "",
+      "sessionNumber": "11",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-07|8:25～9:55|hon|hon_j3_A_sci|7": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-07|8:25～9:55|hon|hon_j3_S_soc|4": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-07|8:25～9:55|minami|minami_j2_B_math|1": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-07|8:25～9:55|minami|minami_j2_X_eng|6": {
+      "teacher": "",
+      "sessionNumber": "11",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-07|8:25～9:55|minami|minami_j3_A_sci|2": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-07|8:25～9:55|minami|minami_j3_S_soc|5": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-08|4:55～6:15|hon|hon_e4_A_jp|2": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-08|4:55～6:15|hon|hon_e6_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-08|4:55～6:15|minami|minami_e5_A_arith|1": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-08|4:55～6:15|minami|minami_e6_S_arith|2": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-08|6:35～8:05|hon|hon_j1_A_jp|3": {
+      "teacher": "",
+      "sessionNumber": "38",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-08|6:35～8:05|hon|hon_j1_S_jp|4": {
+      "teacher": "",
+      "sessionNumber": "38",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-08|6:35～8:05|hon|hon_j2_B_eng|1": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-08|6:35～8:05|minami|minami_j1_A_jp|6": {
+      "teacher": "",
+      "sessionNumber": "38",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-08|6:35～8:05|minami|minami_j1_S_jp|5": {
+      "teacher": "",
+      "sessionNumber": "38",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-08|6:35～8:05|minami|minami_j2_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-08|6:35～8:05|minami|minami_j2_S_math|2": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-08|8:25～9:55|hon|hon_j2_A_jp|3": {
+      "teacher": "",
+      "sessionNumber": "38",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-08|8:25～9:55|hon|hon_j3_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-08|8:25～9:55|hon|hon_j3_B_eng|2": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-08|8:25～9:55|minami|minami_j2_A_jp|6": {
+      "teacher": "",
+      "sessionNumber": "38",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-08|8:25～9:55|minami|minami_j3_B_math|1": {
+      "teacher": "",
+      "sessionNumber": "52",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-08|8:25～9:55|minami|minami_j3_S_math|2": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-09|4:55～6:15|hon|hon_e5_A_jp|2": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-09|4:55～6:15|hon|hon_e6_A_jp|1": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-09|4:55～6:15|minami|minami_e4_A_arith|3": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-09|4:55～6:15|minami|minami_e6_A_arith|1": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-09|6:35～8:05|hon|hon_j1_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-09|6:35～8:05|hon|hon_j1_B_eng|2": {
+      "teacher": "",
+      "sessionNumber": "45",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-09|6:35～8:05|hon|hon_j3_X_jp|4": {
+      "teacher": "",
+      "sessionNumber": "30",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-09|6:35～8:05|minami|minami_j1_A_math|3": {
+      "teacher": "",
+      "sessionNumber": "45",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-09|6:35～8:05|minami|minami_j1_B_math|2": {
+      "teacher": "",
+      "sessionNumber": "45",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-09|6:35～8:05|minami|minami_j3_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-09|6:35～8:05|minami|minami_j3_X_jp|5": {
+      "teacher": "",
+      "sessionNumber": "30",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-09|8:25～9:55|hon|hon_j2_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-09|8:25～9:55|hon|hon_j3_A_jp|4": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-09|8:25～9:55|hon|hon_j3_X_math|6": {
+      "teacher": "",
+      "sessionNumber": "30",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-09|8:25～9:55|hon|hon_special_数学　　補講①|2": {
+      "teacher": "",
+      "sessionNumber": "",
+      "monthNum": "",
+      "weekNum": ""
+    },
+    "2026-12-09|8:25～9:55|minami|minami_j2_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-09|8:25～9:55|minami|minami_j2_B_math|2": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-09|8:25～9:55|minami|minami_j3_A_jp|5": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-09|8:25～9:55|minami|minami_j3_X_math|4": {
+      "teacher": "",
+      "sessionNumber": "30",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-10|4:55～6:15|hon|hon_e4_A_arith|3": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-10|4:55～6:15|hon|hon_e5_S_arith|2": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-10|4:55～6:15|hon|hon_e6_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-10|4:55～6:15|minami|minami_e4_A_jp|3": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-10|4:55～6:15|minami|minami_e5_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-10|4:55～6:15|minami|minami_e6_A_jp|1": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-10|6:35～8:05|hon|hon_j1_B_math|3": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-10|6:35～8:05|hon|hon_j1_S_math|2": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-10|6:35～8:05|hon|hon_j2_X_math|4": {
+      "teacher": "",
+      "sessionNumber": "11",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-10|6:35～8:05|hon|hon_j3_B_eng|1": {
+      "teacher": "",
+      "sessionNumber": "52",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-10|6:35～8:05|hon|hon_j3_X_eng|6": {
+      "teacher": "",
+      "sessionNumber": "30",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-10|6:35～8:05|minami|minami_j1_S_eng|2": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-10|6:35～8:05|minami|minami_j2_X_math|5": {
+      "teacher": "",
+      "sessionNumber": "11",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-10|6:35～8:05|minami|minami_j3_B_eng|1": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-10|6:35～8:05|minami|minami_j3_X_eng|4": {
+      "teacher": "",
+      "sessionNumber": "30",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-10|8:25～9:55|hon|hon_j2_A_math|2": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-10|8:25～9:55|hon|hon_j3_B_math|1": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-10|8:25～9:55|hon|hon_j3_S_eng|3": {
+      "teacher": "",
+      "sessionNumber": "52",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-10|8:25～9:55|minami|minami_j2_B_eng|2": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-10|8:25～9:55|minami|minami_j3_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-11|4:55～6:15|hon|hon_e4_X_jp|4": {
+      "teacher": "",
+      "sessionNumber": "11",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-11|4:55～6:15|hon|hon_e5_A_arith|3": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-11|4:55～6:15|hon|hon_e6_A_arith|2": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-11|4:55～6:15|hon|hon_e6_S_arith|1": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-11|4:55～6:15|minami|minami_e4_X_jp|5": {
+      "teacher": "",
+      "sessionNumber": "11",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-11|4:55～6:15|minami|minami_e5_A_jp|3": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-11|4:55～6:15|minami|minami_e6_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-11|4:55～6:15|minami|minami_e6_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-11|6:35～8:05|hon|hon_j1_A_math|3": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-11|6:35～8:05|hon|hon_j2_B_math|2": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-11|6:35～8:05|hon|hon_j2_S_math|1": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-11|6:35～8:05|hon|hon_j3_S_jp|4": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-11|6:35～8:05|minami|minami_j1_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-11|6:35～8:05|minami|minami_j1_B_eng|3": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-11|6:35～8:05|minami|minami_j2_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-11|6:35～8:05|minami|minami_j3_S_jp|5": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-11|8:25～9:55|hon|hon_j3_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "52",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-11|8:25～9:55|hon|hon_j3_S_math|2": {
+      "teacher": "",
+      "sessionNumber": "52",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-11|8:25～9:55|minami|minami_j2_S_eng|2": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-11|8:25～9:55|minami|minami_j3_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "52",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-12|2:55～4:25|minami|minami_j3_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "53",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-12|4:45～6:15|hon|hon_j3_S_math|1": {
+      "teacher": "",
+      "sessionNumber": "53",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-12|4:45～6:15|minami|minami_j3_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "52",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-12|4:55～6:15|hon|hon_special_英語　　補講②|2": {
+      "teacher": "",
+      "sessionNumber": "",
+      "monthNum": "",
+      "weekNum": ""
+    },
+    "2026-12-12|4:55～6:15|minami|minami_special_英語　　補講②|2": {
+      "teacher": "",
+      "sessionNumber": "",
+      "monthNum": "",
+      "weekNum": ""
+    },
+    "2026-12-12|6:35～8:05|hon|hon_j1_B_eng|3": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-12|6:35～8:05|hon|hon_j3_A_soc|2": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-12|6:35～8:05|hon|hon_j3_S_sci|1": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-12|6:35～8:05|minami|minami_j1_B_math|2": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-12|6:35～8:05|minami|minami_j3_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "52",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-12|8:25～9:55|hon|hon_j3_A_sci|2": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-12|8:25～9:55|hon|hon_j3_S_soc|1": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-12|8:25～9:55|hon|hon_special_数学　　補講②|3": {
+      "teacher": "",
+      "sessionNumber": "",
+      "monthNum": "",
+      "weekNum": ""
+    },
+    "2026-12-12|8:25～9:55|minami|minami_j3_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "53",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-12|8:25～9:55|minami|minami_special_数学　　補講②|2": {
+      "teacher": "",
+      "sessionNumber": "",
+      "monthNum": "",
+      "weekNum": ""
+    },
+    "2026-12-14|4:55～6:15|hon|hon_e4_X_arith|6": {
+      "teacher": "",
+      "sessionNumber": "11",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-14|4:55～6:15|hon|hon_e5_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-14|4:55～6:15|minami|minami_e4_X_arith|4": {
+      "teacher": "",
+      "sessionNumber": "11",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-14|4:55～6:15|minami|minami_e5_S_arith|1": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-14|6:35～8:05|hon|hon_j1_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "45",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-14|6:35～8:05|hon|hon_j2_S_jp|3": {
+      "teacher": "",
+      "sessionNumber": "38",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-14|6:35～8:05|minami|minami_j1_S_math|3": {
+      "teacher": "",
+      "sessionNumber": "45",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-14|6:35～8:05|minami|minami_j2_S_jp|6": {
+      "teacher": "",
+      "sessionNumber": "38",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-14|6:35～8:05|minami|minami_j3_A_soc|2": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-14|6:35～8:05|minami|minami_j3_S_sci|1": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-14|8:25～9:55|hon|hon_j2_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "2"
+    },
+    "2026-12-14|8:25～9:55|hon|hon_j3_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "52",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-14|8:25～9:55|minami|minami_j3_A_sci|2": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-14|8:25～9:55|minami|minami_j3_S_soc|1": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-15|4:55～6:15|hon|hon_e4_A_jp|2": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-15|4:55～6:15|hon|hon_e6_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-15|4:55～6:15|minami|minami_e5_A_arith|1": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-15|4:55～6:15|minami|minami_e6_S_arith|2": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-15|6:35～8:05|hon|hon_j1_A_jp|2": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-15|6:35～8:05|hon|hon_j1_S_jp|3": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-15|6:35～8:05|hon|hon_j2_B_eng|1": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-15|6:35～8:05|minami|minami_j1_A_jp|3": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-15|6:35～8:05|minami|minami_j2_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-15|6:35～8:05|minami|minami_j2_S_math|2": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-15|8:25～9:55|hon|hon_j2_A_jp|2": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-15|8:25～9:55|hon|hon_j3_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "53",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-15|8:25～9:55|minami|minami_j2_A_jp|3": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-15|8:25～9:55|minami|minami_j3_B_math|1": {
+      "teacher": "",
+      "sessionNumber": "53",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-15|8:25～9:55|minami|minami_j3_S_math|2": {
+      "teacher": "",
+      "sessionNumber": "52",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-16|4:45～6:15|hon|hon_j3_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "54",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-16|4:45～6:15|minami|minami_j3_B_math|1": {
+      "teacher": "",
+      "sessionNumber": "54",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-16|4:55～6:15|hon|hon_e5_A_jp|3": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-16|4:55～6:15|hon|hon_e6_A_jp|2": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-16|4:55～6:15|minami|minami_e4_A_arith|3": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-16|4:55～6:15|minami|minami_e6_A_arith|2": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-16|6:35～8:05|hon|hon_j1_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-16|6:35～8:05|hon|hon_j1_B_eng|2": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-16|6:35～8:05|hon|hon_j3_X_jp|4": {
+      "teacher": "",
+      "sessionNumber": "31",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-16|6:35～8:05|minami|minami_j1_A_math|3": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-16|6:35～8:05|minami|minami_j1_B_math|2": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-16|6:35～8:05|minami|minami_j3_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "53",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-16|6:35～8:05|minami|minami_j3_X_jp|5": {
+      "teacher": "",
+      "sessionNumber": "31",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-16|8:25～9:55|hon|hon_j2_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-16|8:25～9:55|hon|hon_j3_A_jp|4": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-16|8:25～9:55|hon|hon_j3_X_math|6": {
+      "teacher": "",
+      "sessionNumber": "31",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-16|8:25～9:55|minami|minami_j2_B_math|2": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-16|8:25～9:55|minami|minami_j2_S_math|1": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-16|8:25～9:55|minami|minami_j3_A_jp|5": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-16|8:25～9:55|minami|minami_j3_X_math|4": {
+      "teacher": "",
+      "sessionNumber": "31",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-17|4:55～6:15|hon|hon_e4_A_arith|3": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-17|4:55～6:15|hon|hon_e5_S_arith|2": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-17|4:55～6:15|hon|hon_e6_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-17|4:55～6:15|minami|minami_e4_A_jp|3": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-17|4:55～6:15|minami|minami_e5_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-17|4:55～6:15|minami|minami_e6_A_jp|1": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-17|6:35～8:05|hon|hon_j1_B_math|3": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-17|6:35～8:05|hon|hon_j1_S_math|2": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-17|6:35～8:05|hon|hon_j3_B_eng|1": {
+      "teacher": "",
+      "sessionNumber": "53",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-17|6:35～8:05|hon|hon_j3_X_eng|6": {
+      "teacher": "",
+      "sessionNumber": "31",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-17|6:35～8:05|minami|minami_j1_S_eng|2": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-17|6:35～8:05|minami|minami_j3_B_eng|1": {
+      "teacher": "",
+      "sessionNumber": "52",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-17|6:35～8:05|minami|minami_j3_X_eng|4": {
+      "teacher": "",
+      "sessionNumber": "31",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-17|8:25～9:55|hon|hon_j2_A_math|2": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-17|8:25～9:55|hon|hon_j3_B_math|1": {
+      "teacher": "",
+      "sessionNumber": "52",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-17|8:25～9:55|hon|hon_j3_S_eng|3": {
+      "teacher": "",
+      "sessionNumber": "53",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-17|8:25～9:55|minami|minami_j2_B_eng|2": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-17|8:25～9:55|minami|minami_j3_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "54",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-17|8:25～9:55|minami|minami_special_英語　　補講③|3": {
+      "teacher": "",
+      "sessionNumber": "",
+      "monthNum": "",
+      "weekNum": ""
+    },
+    "2026-12-18|4:55～6:15|hon|hon_e5_A_arith|3": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-18|4:55～6:15|hon|hon_e6_A_arith|2": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-18|4:55～6:15|hon|hon_e6_S_arith|1": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-18|4:55～6:15|minami|minami_e5_A_jp|3": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-18|4:55～6:15|minami|minami_e6_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-18|4:55～6:15|minami|minami_e6_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-18|6:35～8:05|hon|hon_j1_A_math|3": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-18|6:35～8:05|hon|hon_j2_B_math|2": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-18|6:35～8:05|hon|hon_j2_S_math|1": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-18|6:35～8:05|hon|hon_j3_S_jp|4": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-18|6:35～8:05|minami|minami_j1_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-18|6:35～8:05|minami|minami_j1_B_eng|3": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-18|6:35～8:05|minami|minami_j2_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-18|6:35～8:05|minami|minami_j3_S_jp|5": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-18|8:25～9:55|hon|hon_j3_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "53",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-18|8:25～9:55|hon|hon_j3_S_math|2": {
+      "teacher": "",
+      "sessionNumber": "54",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-18|8:25～9:55|minami|minami_j2_S_eng|2": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-18|8:25～9:55|minami|minami_j3_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "54",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-19|2:55～4:25|hon|hon_j3_B_math|1": {
+      "teacher": "",
+      "sessionNumber": "53",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-19|2:55～4:25|minami|minami_j3_S_jp|1": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-19|4:45～6:15|hon|hon_j3_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "55",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-19|4:45～6:15|minami|minami_j1_S_jp|2": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-19|4:45～6:15|minami|minami_j3_S_math|1": {
+      "teacher": "",
+      "sessionNumber": "53",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-19|4:55～6:15|hon|hon_e5_X_jp|6": {
+      "teacher": "",
+      "sessionNumber": "13",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-19|4:55～6:15|hon|hon_special_数学　　補講③|2": {
+      "teacher": "",
+      "sessionNumber": "",
+      "monthNum": "",
+      "weekNum": ""
+    },
+    "2026-12-19|4:55～6:15|minami|minami_e5_X_jp|4": {
+      "teacher": "",
+      "sessionNumber": "13",
+      "monthNum": "12",
+      "weekNum": "1"
+    },
+    "2026-12-19|6:35～8:05|hon|hon_j3_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "54",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-19|6:35～8:05|minami|minami_j1_A_math|2": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-19|6:35～8:05|minami|minami_j3_B_eng|1": {
+      "teacher": "",
+      "sessionNumber": "53",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-19|8:25～9:55|hon|hon_j3_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "55",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-19|8:25～9:55|hon|hon_special_英語　　補講③|2": {
+      "teacher": "",
+      "sessionNumber": "",
+      "monthNum": "",
+      "weekNum": ""
+    },
+    "2026-12-19|8:25～9:55|minami|minami_j2_S_jp|2": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-19|8:25～9:55|minami|minami_j3_A_jp|1": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-21|4:45～6:15|hon|hon_j3_A_jp|1": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-21|4:45～6:15|minami|minami_j3_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "54",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-21|4:55～6:15|hon|hon_e5_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-21|4:55～6:15|minami|minami_e5_S_arith|2": {
+      "teacher": "",
+      "sessionNumber": "41",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-21|6:35～8:05|hon|hon_j1_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-21|6:35～8:05|hon|hon_j2_S_jp|2": {
+      "teacher": "",
+      "sessionNumber": "39",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-21|6:35～8:05|hon|hon_j3_A_soc|4": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-21|6:35～8:05|hon|hon_j3_S_sci|7": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-21|6:35～8:05|minami|minami_j1_S_math|1": {
+      "teacher": "",
+      "sessionNumber": "46",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-21|6:35～8:05|minami|minami_j3_A_soc|5": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-21|6:35～8:05|minami|minami_j3_S_sci|2": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-21|8:25～9:55|hon|hon_j2_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "3"
+    },
+    "2026-12-21|8:25～9:55|hon|hon_j3_A_sci|7": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-21|8:25～9:55|hon|hon_j3_S_soc|4": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-21|8:25～9:55|minami|minami_j2_B_math|1": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-21|8:25～9:55|minami|minami_j3_A_sci|2": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-21|8:25～9:55|minami|minami_j3_S_soc|5": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-22|2:55～4:25|hon|hon_j3_B_eng|1": {
+      "teacher": "",
+      "sessionNumber": "54",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-22|2:55～4:25|hon|hon_j3_S_eng|2": {
+      "teacher": "",
+      "sessionNumber": "54",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-22|4:55～6:15|hon|hon_e4_A_jp|2": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-22|4:55～6:15|hon|hon_e6_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-22|4:55～6:15|minami|minami_e5_A_arith|1": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-22|4:55～6:15|minami|minami_e6_S_arith|2": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-22|6:35～8:05|hon|hon_j1_A_jp|3": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-22|6:35～8:05|hon|hon_j1_S_jp|4": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-22|6:35～8:05|hon|hon_j2_B_eng|1": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-22|6:35～8:05|minami|minami_j1_A_jp|6": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-22|6:35～8:05|minami|minami_j1_S_jp|5": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-22|6:35～8:05|minami|minami_j2_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-22|6:35～8:05|minami|minami_j2_S_math|2": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-22|8:25～9:55|hon|hon_j2_A_jp|3": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-22|8:25～9:55|hon|hon_j2_S_eng|2": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-22|8:25～9:55|hon|hon_j3_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "56",
+      "monthNum": "12",
+      "weekNum": "7"
+    },
+    "2026-12-22|8:25～9:55|minami|minami_j2_A_jp|6": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-22|8:25～9:55|minami|minami_j3_B_math|1": {
+      "teacher": "",
+      "sessionNumber": "55",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-22|8:25～9:55|minami|minami_j3_S_math|2": {
+      "teacher": "",
+      "sessionNumber": "54",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-23|2:55～4:25|hon|hon_j3_B_eng|2": {
+      "teacher": "",
+      "sessionNumber": "55",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-23|2:55～4:25|hon|hon_j3_S_jp|1": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-23|2:55～4:25|minami|minami_special_数学　　補講③|1": {
+      "teacher": "",
+      "sessionNumber": "",
+      "monthNum": "",
+      "weekNum": ""
+    },
+    "2026-12-23|4:45～6:15|hon|hon_j1_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-23|4:45～6:15|minami|minami_j3_B_math|1": {
+      "teacher": "",
+      "sessionNumber": "56",
+      "monthNum": "12",
+      "weekNum": "7"
+    },
+    "2026-12-23|4:55～6:15|hon|hon_e5_A_jp|3": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-23|4:55～6:15|hon|hon_e6_A_jp|2": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-23|4:55～6:15|minami|minami_e4_A_arith|3": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-23|4:55～6:15|minami|minami_e6_A_arith|2": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-23|6:35～8:05|hon|hon_j1_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-23|6:35～8:05|hon|hon_j1_B_eng|2": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-23|6:35～8:05|hon|hon_j3_X_jp|4": {
+      "teacher": "",
+      "sessionNumber": "32",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-23|6:35～8:05|minami|minami_j1_A_math|3": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-23|6:35～8:05|minami|minami_j1_B_math|2": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-23|6:35～8:05|minami|minami_j3_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "55",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-23|6:35～8:05|minami|minami_j3_X_jp|5": {
+      "teacher": "",
+      "sessionNumber": "32",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-23|8:25～9:55|hon|hon_j2_B_eng|1": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-23|8:25～9:55|hon|hon_j2_S_eng|2": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-23|8:25～9:55|hon|hon_j3_A_jp|4": {
+      "teacher": "",
+      "sessionNumber": "52",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-23|8:25～9:55|hon|hon_j3_X_math|6": {
+      "teacher": "",
+      "sessionNumber": "32",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-23|8:25～9:55|minami|minami_j2_B_math|2": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-23|8:25～9:55|minami|minami_j2_S_math|1": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-23|8:25～9:55|minami|minami_j3_A_jp|5": {
+      "teacher": "",
+      "sessionNumber": "52",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-23|8:25～9:55|minami|minami_j3_X_math|4": {
+      "teacher": "",
+      "sessionNumber": "32",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-24|2:55～4:25|hon|hon_special_数学　　補講④|2": {
+      "teacher": "",
+      "sessionNumber": "",
+      "monthNum": "",
+      "weekNum": ""
+    },
+    "2026-12-24|2:55～4:25|minami|minami_j3_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "55",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-24|4:55～6:15|hon|hon_e4_A_arith|3": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-24|4:55～6:15|hon|hon_e5_S_arith|2": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-24|4:55～6:15|hon|hon_e6_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-24|4:55～6:15|minami|minami_e4_A_jp|3": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-24|4:55～6:15|minami|minami_e5_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-24|4:55～6:15|minami|minami_e6_A_jp|1": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-24|6:35～8:05|hon|hon_j1_B_math|3": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-24|6:35～8:05|hon|hon_j1_S_math|2": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-24|6:35～8:05|hon|hon_j3_B_eng|1": {
+      "teacher": "",
+      "sessionNumber": "56",
+      "monthNum": "12",
+      "weekNum": "7"
+    },
+    "2026-12-24|6:35～8:05|hon|hon_j3_X_eng|6": {
+      "teacher": "",
+      "sessionNumber": "32",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-24|6:35～8:05|minami|minami_j1_S_eng|2": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-24|6:35～8:05|minami|minami_j3_B_eng|1": {
+      "teacher": "",
+      "sessionNumber": "54",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-24|6:35～8:05|minami|minami_j3_X_eng|4": {
+      "teacher": "",
+      "sessionNumber": "32",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-24|8:25～9:55|hon|hon_j2_A_math|2": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-24|8:25～9:55|hon|hon_j3_B_math|1": {
+      "teacher": "",
+      "sessionNumber": "54",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-24|8:25～9:55|hon|hon_j3_S_eng|3": {
+      "teacher": "",
+      "sessionNumber": "55",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-24|8:25～9:55|minami|minami_j2_B_eng|2": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-24|8:25～9:55|minami|minami_j3_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "55",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-25|2:55～4:25|hon|hon_e5_A_arith|2": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-25|2:55～4:25|hon|hon_j3_B_math|1": {
+      "teacher": "",
+      "sessionNumber": "55",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-25|2:55～4:25|minami|minami_j3_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "56",
+      "monthNum": "12",
+      "weekNum": "7"
+    },
+    "2026-12-25|2:55～4:25|minami|minami_j3_B_eng|2": {
+      "teacher": "",
+      "sessionNumber": "55",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-25|4:45～6:15|hon|hon_j3_B_math|1": {
+      "teacher": "",
+      "sessionNumber": "56",
+      "monthNum": "12",
+      "weekNum": "7"
+    },
+    "2026-12-25|4:55～6:15|hon|hon_e6_A_arith|3": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-25|4:55～6:15|hon|hon_e6_S_arith|2": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-25|4:55～6:15|minami|minami_e5_A_jp|3": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-25|4:55～6:15|minami|minami_e6_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-25|4:55～6:15|minami|minami_e6_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-25|6:35～8:05|hon|hon_j1_A_math|3": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-25|6:35～8:05|hon|hon_j2_B_math|2": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-25|6:35～8:05|hon|hon_j2_S_math|1": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-25|6:35～8:05|hon|hon_j3_S_jp|4": {
+      "teacher": "",
+      "sessionNumber": "52",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-25|6:35～8:05|minami|minami_j1_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-25|6:35～8:05|minami|minami_j1_B_eng|3": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-25|6:35～8:05|minami|minami_j2_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-25|6:35～8:05|minami|minami_j3_S_jp|5": {
+      "teacher": "",
+      "sessionNumber": "52",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-25|8:25～9:55|hon|hon_j3_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "56",
+      "monthNum": "12",
+      "weekNum": "7"
+    },
+    "2026-12-25|8:25～9:55|hon|hon_j3_S_math|2": {
+      "teacher": "",
+      "sessionNumber": "55",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-25|8:25～9:55|minami|minami_j2_S_eng|2": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-25|8:25～9:55|minami|minami_j3_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "56",
+      "monthNum": "12",
+      "weekNum": "7"
+    },
+    "2026-12-26|2:55～4:25|hon|hon_j3_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "57",
+      "monthNum": "12",
+      "weekNum": "8"
+    },
+    "2026-12-26|2:55～4:25|minami|minami_j3_B_eng|1": {
+      "teacher": "",
+      "sessionNumber": "56",
+      "monthNum": "12",
+      "weekNum": "7"
+    },
+    "2026-12-26|2:55～4:25|minami|minami_j3_S_math|2": {
+      "teacher": "",
+      "sessionNumber": "55",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-26|4:45～6:15|hon|hon_j1_B_eng|2": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-26|4:45～6:15|hon|hon_j3_S_math|1": {
+      "teacher": "",
+      "sessionNumber": "56",
+      "monthNum": "12",
+      "weekNum": "7"
+    },
+    "2026-12-26|4:45～6:15|minami|minami_j1_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-26|6:35～8:05|hon|hon_j1_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-26|6:35～8:05|hon|hon_j2_B_math|1": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-26|6:35～8:05|hon|hon_j3_A_soc|6": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-26|6:35～8:05|hon|hon_j3_S_sci|7": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-26|6:35～8:05|minami|minami_j1_B_eng|1": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-26|6:35～8:05|minami|minami_j3_A_soc|4": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-26|6:35～8:05|minami|minami_j3_S_sci|2": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-26|8:25～9:55|hon|hon_j2_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-26|8:25～9:55|hon|hon_j3_A_sci|7": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-26|8:25～9:55|hon|hon_j3_S_soc|6": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-26|8:25～9:55|hon|hon_special_英語　　補講④|2": {
+      "teacher": "",
+      "sessionNumber": "",
+      "monthNum": "",
+      "weekNum": ""
+    },
+    "2026-12-26|8:25～9:55|minami|minami_j3_A_sci|2": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-26|8:25～9:55|minami|minami_j3_S_soc|4": {
+      "teacher": "",
+      "sessionNumber": "50",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-26|8:25～9:55|minami|minami_special_英語　　補講④|1": {
+      "teacher": "",
+      "sessionNumber": "",
+      "monthNum": "",
+      "weekNum": ""
+    },
+    "2026-12-28|2:55～4:25|hon|hon_j3_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "56",
+      "monthNum": "12",
+      "weekNum": "7"
+    },
+    "2026-12-28|2:55～4:25|minami|minami_j3_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "56",
+      "monthNum": "12",
+      "weekNum": "7"
+    },
+    "2026-12-28|2:55～4:25|minami|minami_j3_S_math|2": {
+      "teacher": "",
+      "sessionNumber": "56",
+      "monthNum": "12",
+      "weekNum": "7"
+    },
+    "2026-12-28|4:55～6:15|hon|hon_e5_A_eng|2": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-28|4:55～6:15|minami|minami_e5_S_arith|1": {
+      "teacher": "",
+      "sessionNumber": "42",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-28|4:55～6:15|minami|minami_special_数学　　補講④|2": {
+      "teacher": "",
+      "sessionNumber": "",
+      "monthNum": "",
+      "weekNum": ""
+    },
+    "2026-12-28|6:35～8:05|hon|hon_j1_S_eng|1": {
+      "teacher": "",
+      "sessionNumber": "48",
+      "monthNum": "12",
+      "weekNum": "5"
+    },
+    "2026-12-28|6:35～8:05|hon|hon_j2_S_jp|3": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-28|6:35～8:05|hon|hon_j3_A_soc|4": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "7"
+    },
+    "2026-12-28|6:35～8:05|hon|hon_j3_S_sci|7": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-28|6:35～8:05|minami|minami_j1_S_math|1": {
+      "teacher": "",
+      "sessionNumber": "47",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-28|6:35～8:05|minami|minami_j2_S_jp|6": {
+      "teacher": "",
+      "sessionNumber": "40",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-28|6:35～8:05|minami|minami_j3_A_soc|5": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-28|6:35～8:05|minami|minami_j3_S_sci|2": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-28|8:25～9:55|hon|hon_j2_A_eng|1": {
+      "teacher": "",
+      "sessionNumber": "49",
+      "monthNum": "12",
+      "weekNum": "4"
+    },
+    "2026-12-28|8:25～9:55|hon|hon_j3_A_sci|7": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-28|8:25～9:55|hon|hon_j3_S_soc|4": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "7"
+    },
+    "2026-12-28|8:25～9:55|minami|minami_j2_A_math|1": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-28|8:25～9:55|minami|minami_j3_A_sci|2": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "6"
+    },
+    "2026-12-28|8:25～9:55|minami|minami_j3_S_soc|5": {
+      "teacher": "",
+      "sessionNumber": "51",
+      "monthNum": "12",
+      "weekNum": "6"
+    }
+  },
+  "generatedAt": "2026-12-03T19:23:14+09:00"
+}
