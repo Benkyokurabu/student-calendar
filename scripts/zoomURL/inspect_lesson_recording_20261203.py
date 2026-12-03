@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import sys
 from urllib.error import HTTPError
+from urllib.parse import quote, urlencode
 
 sys.path.insert(0, str(Path("scripts/zoomURL").resolve()))
 import zoom_recording_urls as zoom
@@ -70,3 +71,63 @@ print(json.dumps({
                           "minVideoMinutes":zoom.MIN_RECORDING_DURATION_MINUTES,"minOverlapMinutes":zoom.MIN_LESSON_OVERLAP_MINUTES,
                           "maxEarlyEndMinutes":zoom.MAX_EARLY_END_MINUTES,"maxLateEndMinutes":zoom.MAX_LATE_END_MINUTES}
 }))
+
+def zoom_read(path, query=None):
+    url = "https://api.zoom.us/v2/" + path
+    if query:
+        url += "?" + urlencode(query)
+    return zoom.http_json("GET", url, headers={"Authorization": "Bearer " + client.access_token()})
+
+def live_videos(meeting):
+    return [
+        {"startedAt": zoom.parse_zoom_time(f["recording_start"]).isoformat() if f.get("recording_start") else None,
+         "endedAt": zoom.parse_zoom_time(f["recording_end"]).isoformat() if f.get("recording_end") else None,
+         "status": f.get("status"), "fileType": f.get("file_type")}
+        for f in meeting.get("recording_files", []) if f.get("file_type") == "MP4"
+    ]
+
+detail = []
+trash = {}
+for occurrence in same_room:
+    uuid = occurrence.get("uuid")
+    if not uuid:
+        detail.append({"occurrenceAvailable": False})
+        continue
+    host = occurrence.get("host_id")
+    encoded = quote(uuid, safe="")
+    if uuid.startswith("/") or "//" in uuid:
+        encoded = quote(encoded, safe="")
+    try:
+        record = zoom_read("meetings/" + encoded + "/recordings")
+        detail.append({"occurrenceAvailable": True, "videoFiles": live_videos(record)})
+    except HTTPError as error:
+        detail.append({"occurrenceHTTP": error.code})
+    if not host:
+        trash["hostEstablished"] = False
+        continue
+    for kind in ("meeting_recordings", "recording_file"):
+        page_count = 0
+        matching = 0
+        potentially_matching = 0
+        query = {"trash": "true", "trash_type":kind, "meeting_id":meeting_id, "page_size":100}
+        try:
+            while page_count < 5:
+                page = zoom_read("users/"+quote(host,safe="")+"/recordings",query)
+                page_count += 1
+                for seen in page.get("meetings") or []:
+                    if zoom.clean_meeting_id(str(seen.get("id") or seen.get("meeting_id") or "")) != meeting_id and seen.get("uuid") != uuid:
+                        continue
+                    event_times = [zoom.parse_zoom_time(str(seen.get("start_time") or ""))]
+                    event_times.extend(zoom.parse_zoom_time(str(f.get("recording_start") or "")) for f in seen.get("recording_files") or [])
+                    if any(start - timedelta(minutes=30) <= ts <= end for ts in event_times if ts):
+                        matching += 1
+                    elif not any(event_times):
+                        potentially_matching += 1
+                token = page.get("next_page_token")
+                if not token:
+                    break
+                query["next_page_token"] = token
+            trash[kind] = {"checked":not bool(token), "matching":matching,"missingTime":potentially_matching}
+        except HTTPError as error:
+            trash[kind] = {"checked":False,"httpStatus":error.code}
+print(json.dumps({"detailCheck":True,"recordingOccurrences":detail,"trash":trash}))
