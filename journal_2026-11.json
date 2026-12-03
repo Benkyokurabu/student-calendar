@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "generatedAt": "2026-11-29T04:19:38",
+  "generatedAt": "2026-12-03T22:39:57",
   "entries": {
     "2026-11-01|4:55～6:15|hon|hon_special_★中学部／理社オンライン期末対策　（詳しくは、後日お知らせいたします。）|1": {
       "content": "",
@@ -1775,7 +1775,7 @@
       "recordingUrl": "",
       "teacher": "金子",
       "absence": "月森",
-      "curriculumProgress": "",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "35",
       "monthNum": "11",
@@ -4921,7 +4921,7 @@
       "recordingUrl": "",
       "teacher": "金子",
       "absence": "なし",
-      "curriculumProgress": "",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "36",
       "monthNum": "11",
@@ -4940,7 +4940,7 @@
         "recordingUrl": "",
         "teacher": "金子",
         "absence": "月森",
-        "curriculumProgress": "",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "35",
         "monthNum": "11",
@@ -7808,7 +7808,7 @@
         "recordingUrl": "",
         "teacher": "金子",
         "absence": "なし",
-        "curriculumProgress": "",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "36",
         "monthNum": "11",
@@ -9714,7 +9714,7 @@
       "recordingUrl": "",
       "teacher": "鈴木",
       "absence": "伊東・内田・金子・永田\n柴田・沼倉",
-      "curriculumProgress": "",
+      "curriculumProgress": "－0.5",
       "note": "",
       "sessionNumber": "49",
       "monthNum": "11",
@@ -10428,7 +10428,7 @@
       "recordingUrl": "",
       "teacher": "金子",
       "absence": "なし",
-      "curriculumProgress": "±",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "38",
       "monthNum": "11",
@@ -10803,7 +10803,7 @@
       "monthNum": "11",
       "weekNum": "4",
       "homework": [
-        "黄色p140,141",
+        "黄色p142,143",
         "緑p30～35(35分で)"
       ],
       "prevEntry": {
@@ -11621,7 +11621,7 @@
     "2026-11-28|6:35～8:05|hon|hon_j1_B_eng|2": {
       "content": "過去形①",
       "page": "＃３２まで",
-      "report": "",
+      "report": "疑問詞の最終確認を行い、過去形の導入。edをつけて、原形→過去形の発音練習を実施。副詞はyesterdayのみ導入。次回はlast,agoも指導予定。かなりゆっくりめのペースで行った。",
       "recordingUrl": "",
       "teacher": "金子",
       "absence": "田口",
@@ -11861,18 +11861,20 @@
       "weekNum": ""
     },
     "2026-11-30|4:55～6:15|hon|hon_e5_A_eng|2": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "Unit9までのまとめ",
+      "page": "Travelp53途中まで",
+      "report": "宿題にしていた単語は高田が一つだけミス。ほかは西川も含め満点。Unit9までの暗唱分を整序作文形式でプリントにして取り組ませたが、やはり大竹と高田はミスがあったり、時間がかかったり。Travelのp52からも行い、p53Let's readの5行まで。withはここで解説した。",
       "recordingUrl": "",
       "teacher": "真下",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "齊藤",
+      "curriculumProgress": "＋1",
       "note": "",
       "sessionNumber": "38",
       "monthNum": "11",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "プリントをもう一度ノートにやる"
+      ],
       "prevEntry": {
         "content": "Unit9Let's",
         "page": "Travelp50/ワークp30大問６まで",
@@ -11924,18 +11926,21 @@
       }
     },
     "2026-11-30|6:35～8:05|hon|hon_j1_S_eng|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "過去形",
+      "page": "L5p42まで",
+      "report": "宿題の疑問文と答えを選ぶ問題では、大宮が主語の取り違いをしており、あらためて動詞の前が主語という事を確認。また疑問文の答え方で高橋由乃が代名詞で答えるという事を分かったいない様子があり、答えで使える代名詞も復習した。平岡は宿題個所も、授業内演習も指示をよく読んでいないミスがある。",
       "recordingUrl": "",
       "teacher": "真下",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "斎藤ゆきな",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "44",
       "monthNum": "11",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "#44,45",
+        "p42確テの不規則動詞すべて覚えてくる"
+      ],
       "prevEntry": {
         "content": "過去形",
         "page": "L5#40まで",
@@ -11956,9 +11961,9 @@
       }
     },
     "2026-11-30|6:35～8:05|hon|hon_j2_S_jp|3": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "論説文",
+      "page": "テキストP76-77",
+      "report": "ウチ・ソト・ヨソの関係についての文章。石原はただ一人、この関係性を読み込めていなかった上に謎の回答も多い。また、玉水は記述問題で珍しく書ききれていなかった。時間が余ったので、短歌に入り、みそ一文字について軽く行った。",
       "recordingUrl": "",
       "teacher": "高山",
       "absence": "",
@@ -11967,7 +11972,9 @@
       "sessionNumber": "36",
       "monthNum": "11",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "漢字帳P192-195"
+      ],
       "prevEntry": {
         "content": "論説文",
         "page": "テキストP74-75",
@@ -11987,18 +11994,20 @@
       }
     },
     "2026-11-30|6:35～8:05|hon|hon_j3_A_soc|4": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "地方自治終了,消費生活",
+      "page": "p150,p162",
+      "report": "本日で地方終了。経済に入った。青木が消極的で心配になる。考えれば明らかに分かる問題をすぐ分かりませんと発言する。",
       "recordingUrl": "",
       "teacher": "金城",
-      "absence": "",
+      "absence": "ナシ",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "45",
-      "monthNum": "11",
-      "weekNum": "5",
-      "homework": [],
+      "monthNum": "12",
+      "weekNum": "1",
+      "homework": [
+        "ドリルp100-101〇込み"
+      ],
       "prevEntry": {
         "content": "地方自治",
         "page": "",
@@ -12019,18 +12028,20 @@
       }
     },
     "2026-11-30|6:35～8:05|hon|hon_j3_S_sci|7": {
-      "content": "",
+      "content": "17エネルギー資源",
       "page": "",
-      "report": "",
+      "report": "エネルギー資源・自然環境・科学技術のところを学習した。",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
+      "absence": "近藤",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "45",
       "monthNum": "11",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "14月と惑星の動きと見え方",
         "page": "ｐ196-199",
@@ -12051,18 +12062,21 @@
       }
     },
     "2026-11-30|6:35～8:05|minami|minami_j1_S_math|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "重心など",
+      "page": "P80ほか",
+      "report": "重心まで解説してあとは補充問題１が残った。＃96筑波大付属の問題はヒントを与えた状態で宿題とした。井上はすでに正しい答えにたどり着いていたがやり方の説明はできず。米倉は少しのヒントで正解までたどり着いていた。",
       "recordingUrl": "",
       "teacher": "工藤",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "＋1",
       "note": "",
       "sessionNumber": "44",
       "monthNum": "11",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "＃112",
+        "（＃95～P78）"
+      ],
       "prevEntry": {
         "content": "点や糸の動ける範囲",
         "page": "P70まで",
@@ -12083,18 +12097,20 @@
       }
     },
     "2026-11-30|6:35～8:05|minami|minami_j2_S_jp|6": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "論説文",
+      "page": "テキストP76-77",
+      "report": "ウチ・ソト・ヨソの関係についての文章。石原はただ一人、この関係性を読み込めていなかった上に謎の回答も多い。また、玉水は記述問題で珍しく書ききれていなかった。時間が余ったので、短歌に入り、みそ一文字について軽く行った。",
       "recordingUrl": "",
       "teacher": "高山",
-      "absence": "",
+      "absence": "風間・林",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "36",
       "monthNum": "11",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "漢字帳P192-195"
+      ],
       "prevEntry": {
         "content": "論説文",
         "page": "テキストP74-75",
@@ -12114,9 +12130,9 @@
       }
     },
     "2026-11-30|6:35～8:05|minami|minami_j3_A_soc|5": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "地方自治終了,消費生活",
+      "page": "p150,p162",
+      "report": "本日で地方終了。経済に入った。青木が消極的で心配になる。考えれば明らかに分かる問題をすぐ分かりませんと発言する。",
       "recordingUrl": "",
       "teacher": "金城",
       "absence": "",
@@ -12125,7 +12141,9 @@
       "sessionNumber": "45",
       "monthNum": "11",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "ドリルp100-101〇込み"
+      ],
       "prevEntry": {
         "content": "地方自治",
         "page": "",
@@ -12146,9 +12164,9 @@
       }
     },
     "2026-11-30|6:35～8:05|minami|minami_j3_S_sci|2": {
-      "content": "",
+      "content": "17エネルギー資源",
       "page": "",
-      "report": "",
+      "report": "エネルギー資源・自然環境・科学技術のところを学習した。",
       "recordingUrl": "",
       "teacher": "鈴木",
       "absence": "",
@@ -12157,7 +12175,9 @@
       "sessionNumber": "45",
       "monthNum": "11",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "14月と惑星の動きと見え方",
         "page": "ｐ196-199",
@@ -12178,18 +12198,21 @@
       }
     },
     "2026-11-30|8:25～9:55|hon|hon_j2_A_eng|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "比較",
+      "page": "#38②まで",
+      "report": "宿題個所の#31は、テキストを伏せて英→和を答えさせたができなかったので、時間を与えて覚えさせた。同様に和→英も行い、宿題としてただ書くだけではなく、しっかり覚えながらやるべしと伝えた。p31確テは、一番大切なこと、彼のトーク、といったカタマリを意識ししていないミスが散見。作文系では言葉のカタマリをしっかりまとめよと指導した。",
       "recordingUrl": "",
       "teacher": "真下",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "笠松\n山田早退(オンライン、35分)",
+      "curriculumProgress": "－1",
       "note": "",
       "sessionNumber": "46",
       "monthNum": "11",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "#36,37,38③,39",
+        "p36の例文ウエを覚える"
+      ],
       "prevEntry": {
         "content": "比較",
         "page": "L5#28まで",
@@ -12209,18 +12232,21 @@
       }
     },
     "2026-11-30|8:25～9:55|hon|hon_j3_A_sci|7": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "17エネルギー資源",
+      "page": "ｐ211（10）まで",
+      "report": "金星の見え方から、エネルギー資源の途中まで進んだ。時価もこの続きから行う。",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "平居",
+      "curriculumProgress": "＋0.5",
       "note": "",
       "sessionNumber": "45",
       "monthNum": "11",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "ドリルｐ106",
+        "できる人"
+      ],
       "prevEntry": {
         "content": "14月と惑星の動きと見え方",
         "page": "ｐ197□１、ｐ198-1",
@@ -12241,18 +12267,21 @@
       }
     },
     "2026-11-30|8:25～9:55|hon|hon_j3_S_soc|4": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "流通・生産、株式会社",
+      "page": "p165",
+      "report": "株式会社まで終了。次回、p167-168の演習を扱ったら次の単元へ。",
       "recordingUrl": "",
       "teacher": "金城",
       "absence": "",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "45",
-      "monthNum": "11",
-      "weekNum": "5",
-      "homework": [],
+      "monthNum": "12",
+      "weekNum": "1",
+      "homework": [
+        "ドリルp102-104〇込み",
+        "マイクリアp166〇込み"
+      ],
       "prevEntry": {
         "content": "経済：クーリング・オフまで",
         "page": "マイクリアp162,166",
@@ -12272,9 +12301,9 @@
       }
     },
     "2026-11-30|8:25～9:55|minami|minami_j3_A_sci|2": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "17エネルギー資源",
+      "page": "ｐ211（10）まで",
+      "report": "金星の見え方から、エネルギー資源の途中まで進んだ。時価もこの続きから行う。",
       "recordingUrl": "",
       "teacher": "鈴木",
       "absence": "",
@@ -12283,7 +12312,10 @@
       "sessionNumber": "45",
       "monthNum": "11",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "ドリルｐ106",
+        "できる人"
+      ],
       "prevEntry": {
         "content": "14月と惑星の動きと見え方",
         "page": "ｐ197□１、ｐ198-1",
@@ -12304,9 +12336,9 @@
       }
     },
     "2026-11-30|8:25～9:55|minami|minami_j3_S_soc|5": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "流通・生産、株式会社",
+      "page": "p165",
+      "report": "株式会社まで終了。次回、p167-168の演習を扱ったら次の単元へ。",
       "recordingUrl": "",
       "teacher": "金城",
       "absence": "",
@@ -12315,7 +12347,10 @@
       "sessionNumber": "45",
       "monthNum": "11",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "ドリルp102-104〇込み",
+        "マイクリアp166〇込み"
+      ],
       "prevEntry": {
         "content": "経済：クーリング・オフまで",
         "page": "マイクリアp162",
