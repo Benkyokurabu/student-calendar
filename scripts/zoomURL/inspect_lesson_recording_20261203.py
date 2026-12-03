@@ -6,6 +6,7 @@ from pathlib import Path
 import sys
 from urllib.error import HTTPError
 from urllib.parse import quote, urlencode
+from urllib.request import Request, urlopen
 
 sys.path.insert(0, str(Path("scripts/zoomURL").resolve()))
 import zoom_recording_urls as zoom
@@ -76,12 +77,17 @@ def zoom_read(path, query=None):
     url = "https://api.zoom.us/v2/" + path
     if query:
         url += "?" + urlencode(query)
-    return zoom.http_json("GET", url, headers={"Authorization": "Bearer " + client.access_token()})
+    with urlopen(Request(url, headers={"Authorization": "Bearer " + client.access_token()}), timeout=20) as response:
+        return json.load(response)
+
+def stamp(raw):
+    value = zoom.parse_zoom_time(str(raw or ""))
+    return value.isoformat() if value else None
 
 def live_videos(meeting):
     return [
-        {"startedAt": zoom.parse_zoom_time(f["recording_start"]).isoformat() if f.get("recording_start") else None,
-         "endedAt": zoom.parse_zoom_time(f["recording_end"]).isoformat() if f.get("recording_end") else None,
+        {"startedAt": stamp(f.get("recording_start")),
+         "endedAt": stamp(f.get("recording_end")),
          "status": f.get("status"), "fileType": f.get("file_type")}
         for f in meeting.get("recording_files", []) if f.get("file_type") == "MP4"
     ]
@@ -102,6 +108,8 @@ for occurrence in same_room:
         detail.append({"occurrenceAvailable": True, "videoFiles": live_videos(record)})
     except HTTPError as error:
         detail.append({"occurrenceHTTP": error.code})
+    except Exception as error:
+        detail.append({"errorKind": type(error).__name__})
     if not host:
         trash["hostEstablished"] = False
         continue
@@ -130,4 +138,6 @@ for occurrence in same_room:
             trash[kind] = {"checked":not bool(token), "matching":matching,"missingTime":potentially_matching}
         except HTTPError as error:
             trash[kind] = {"checked":False,"httpStatus":error.code}
+        except Exception as error:
+            trash[kind] = {"checked":False,"errorKind":type(error).__name__}
 print(json.dumps({"detailCheck":True,"recordingOccurrences":detail,"trash":trash}))
