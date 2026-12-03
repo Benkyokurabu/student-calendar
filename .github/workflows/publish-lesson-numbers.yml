@@ -1,0 +1,80 @@
+name: Publish lesson numbers
+on:
+  schedule:
+    - cron: '47 19,22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: journal-cloud-write
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      JOURNAL_INPUT_LOCATION: ${{ vars.JOURNAL_INPUT_LOCATION || 'desktop' }}
+      GH_TOKEN: ${{ github.token }}
+      TZ: Asia/Tokyo
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: g10-live-20261120
+          path: publication
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify existing headers and publication boundaries
+        run: |
+          python -m pip install openpyxl==3.1.5 requests==2.32.5 lxml==6.1.0
+          python -m unittest discover -s publication/scripts -p test_journal_counter_headers.py
+          python -m unittest discover -s publication/scripts -p test_extract_journal_same_day.py
+          PYTHONPATH=publication/scripts python scripts/verify_stage_lesson_numbers.py
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone
+      - name: Verify current lesson numbers against read-only copies
+        working-directory: publication
+        env:
+          RCLONE_CONF_B64: ${{ secrets.RCLONE_CONF_B64 }}
+        run: |
+          set -euo pipefail
+          export RCLONE_CONFIG="$RUNNER_TEMP/rclone.conf"
+          umask 077
+          printf '%s' "$RCLONE_CONF_B64" | base64 -d > "$RCLONE_CONFIG"
+          unset RCLONE_CONF_B64
+          month=$(date +%Y-%m)
+          snapshot="$RUNNER_TEMP/lesson-numbers-$month"
+          test -f "schedule_$month.json"
+          PYTHONPATH="$PWD/scripts" python "$GITHUB_WORKSPACE/scripts/read_lesson_numbers.py" "$month" "$snapshot" --only-if-missing
+          if [ ! -f "$snapshot/lesson-numbers.json" ]; then
+            exit 0
+          fi
+          PYTHONPATH="$PWD/scripts" python "$GITHUB_WORKSPACE/scripts/stage_lesson_numbers.py" . "$snapshot"
+          git add -- "journal_$month.json" "journal_map_$month.json"
+      - name: Publish only the verified monthly data if it changed
+        working-directory: publication
+        run: |
+          set -euo pipefail
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Fill missing lesson numbers from verified journal originals'
+          git push origin HEAD:refs/heads/g10-live-20261120
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          month=$(date +%Y-%m)
+          site=https://benkyokurabu.github.io/student-calendar
+          for attempt in {1..18}; do
+            if curl -fsS --max-time 10 "$site/journal_$month.json?revision=$(git rev-parse HEAD)-$attempt" | cmp -s - "journal_$month.json" &&
+               curl -fsS --max-time 10 "$site/journal_map_$month.json?revision=$(git rev-parse HEAD)-$attempt" | cmp -s - "journal_map_$month.json"; then
+              echo "Published lesson numbers and index match the verified revision."
+              exit 0
+            fi
+            sleep 10
+          done
+          exit 1
