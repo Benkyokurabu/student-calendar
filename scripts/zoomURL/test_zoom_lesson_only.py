@@ -25,7 +25,7 @@ def recording(offset_minutes, duration_minutes=90, topic="本校 第1教室"):
         end_time=start + timedelta(minutes=duration_minutes),
         topic=topic,
         url="https://example.test/recording",
-        raw={},
+        raw={"start_time": lesson_start.isoformat()},
         recording_completed=True,
     )
 
@@ -48,6 +48,12 @@ class LessonOnlyRecordingTests(unittest.TestCase):
         self.assertIs(partial, z.match_recording(lesson(), [partial], 30, 30, allow_partial=True))
         self.assertIsNone(z.match_recording(lesson(), [partial, recording(2, 26)], 30, 30, allow_partial=True))
         self.assertIsNone(z.match_recording(lesson(), [recording(-1, 28)], 30, 30, allow_partial=True))
+
+    def test_late_recording_requires_the_meeting_to_have_started_on_time(self):
+        partial = recording(49, 28)
+        self.assertIs(partial, z.match_recording(lesson(), [partial], 30, 30, allow_partial=True))
+        partial.raw["start_time"] = partial.start_time.isoformat()
+        self.assertIsNone(z.match_recording(lesson(), [partial], 30, 30, allow_partial=True))
 
     def test_full_recording_takes_priority(self):
         full = recording(0)

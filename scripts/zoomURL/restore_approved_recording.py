@@ -82,9 +82,9 @@ def checked_candidate():
     if (
         entry.get("recordingCompleted") is not True or url.scheme != "https"
         or not url.hostname or not (url.hostname == "zoom.us" or url.hostname.endswith(".zoom.us"))
-        or url.username or url.password
+        or url.username or url.password or not url.path.startswith(("/rec/play/", "/rec/share/"))
         or not 20 <= entry.get("recordingDurationMinutes", 0) < 45
-        or not 0 <= entry.get("startOffsetMinutes", -1) <= 5
+        or not 47 <= entry.get("startOffsetMinutes", -1) <= 51
     ):
         print(json.dumps({"completed": entry.get("recordingCompleted"), "duration": entry.get("recordingDurationMinutes"),
                           "offset": entry.get("startOffsetMinutes")}))
@@ -111,7 +111,6 @@ def checked_candidate():
 try:
     key, entry, generated = checked_candidate()
     paths_to_write = []
-    month_existing = read(publication_root / paths[0])
     for path in map(publication_root.joinpath, paths):
         previous = read(path)
         if previous.get("month") != month:

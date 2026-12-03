@@ -503,8 +503,6 @@ def match_recording(
             continue
         if not recording_topic_matches_event(ev, recording.topic):
             continue
-        if not (search_start <= recording.start_time <= search_end):
-            continue
         if recording.end_time is None:
             # 終了時刻が分からず授業との重なりを証明できない録画は公開しない。
             continue
@@ -513,7 +511,8 @@ def match_recording(
         overlap_end = min(recording.end_time, lesson_end)
         overlap_minutes = max(0.0, (overlap_end - overlap_start).total_seconds() / 60)
         if (
-            duration_minutes >= MIN_RECORDING_DURATION_MINUTES
+            search_start <= recording.start_time <= search_end
+            and duration_minutes >= MIN_RECORDING_DURATION_MINUTES
             and overlap_minutes >= MIN_LESSON_OVERLAP_MINUTES
             and lesson_end - timedelta(minutes=MAX_EARLY_END_MINUTES)
             <= recording.end_time <= lesson_end + timedelta(minutes=MAX_LATE_END_MINUTES)
@@ -524,7 +523,10 @@ def match_recording(
             and recording.recording_completed
             and lesson_start <= recording.start_time < recording.end_time <= lesson_end
         ):
-            partial_candidates.append(recording)
+            # A lesson may begin on time even if the teacher starts recording later.
+            meeting_start = parse_zoom_time(str(recording.raw.get("start_time") or ""))
+            if meeting_start and search_start <= meeting_start <= search_end and meeting_start <= recording.start_time:
+                partial_candidates.append(recording)
     if not candidates:
         return partial_candidates[0] if len(partial_candidates) == 1 else None
     candidates.sort(key=lambda r: abs((r.start_time - lesson_start).total_seconds()))
