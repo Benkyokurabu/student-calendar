@@ -1,23 +1,61 @@
-name: Read one scheduled Zoom recording
+name: Verify and restore approved lesson recording
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [check, apply]
+        default: check
 permissions:
-  contents: read
+  contents: write
+  pages: write
 jobs:
-  inspect:
+  restore:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          ref: g10-live-20261120
+          path: publication
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m pip install openpyxl==3.1.5
-      - name: Read Zoom recording status without publishing
+      - name: Verify tests and unchanged live source baseline
+        shell: bash
+        run: |
+          set -euo pipefail
+          for path in scripts/zoomURL/{zoom_recording_urls,zoom_recording_url_list,test_zoom_lesson_only}.py; do
+            git show 216990e249d27c2b4cb40613a8c9df8a654d5271:"$path" | cmp - "publication/$path"
+          done
+          python -B -m unittest discover -s scripts/zoomURL -p 'test_zoom*.py'
+      - name: Check the specific recording and publication policy
         env:
+          MODE: ${{ inputs.mode }}
           ZOOM_ACCOUNT_ID: ${{ secrets.ZOOM_ACCOUNT_ID }}
           ZOOM_CLIENT_ID: ${{ secrets.ZOOM_CLIENT_ID }}
           ZOOM_CLIENT_SECRET: ${{ secrets.ZOOM_CLIENT_SECRET }}
-        run: python -B scripts/zoomURL/inspect_lesson_recording_20261203.py
+          BENTAN_API_BASE_URL: ${{ vars.BENTAN_API_BASE_URL }}
+        run: python -B scripts/zoomURL/restore_approved_recording.py "$MODE"
+      - name: Publish the verified target and matching logic
+        if: inputs.mode == 'apply'
+        working-directory: publication
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rev-parse HEAD
+          git add -- scripts/zoomURL/{zoom_recording_urls,zoom_recording_url_list,test_zoom_lesson_only}.py zoom_recording_urls_2026-12.json zoom_recording_urls_latest.json
+          git diff --cached --stat
+          git commit -m "Publish verified partial lesson recordings"
+          git push origin HEAD:refs/heads/g10-live-20261120
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+
