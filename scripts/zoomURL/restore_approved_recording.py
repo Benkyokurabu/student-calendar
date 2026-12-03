@@ -4,7 +4,7 @@ from hashlib import sha256
 from io import StringIO
 from pathlib import Path
 import json
-import re
+from unittest.mock import patch
 import shutil
 import sys
 from urllib.parse import urlsplit
@@ -44,35 +44,40 @@ def checked_candidate():
         if read(override).get("entries", {}).get(key, {}).get("hidden") is True:
             raise ValueError("Matched a local publication restriction")
 
-    with redirect_stdout(StringIO()):
-        generated = catalog.make_recording_json(month, schedule=schedule)
-        rules = policy.load_rules()
-    entry = generated["entries"].get(key) or {}
-    if not entry:
-        z = catalog.z
-        approved_event = approved[0]
-        meeting_ids = z.load_meeting_ids()
-        meeting_id = z.clean_meeting_id(z.meeting_id_for_event(approved_event, meeting_ids) or "")
-        overlapping = key in catalog.lessons_with_overlapping_meetings(schedule, meeting_ids)
-        lesson_start, lesson_end = z.parse_lesson_window(approved_event)
-        day = lesson_start.date()
+    release = publication_root / "recording_release.json"
+    if release.exists() and any(
+        key in rule.get("eventKeys", []) and rule.get("status") != "released"
+        for rule in read(release).get("rules", [])
+    ):
+        raise ValueError("Matched a calendar release restriction")
+    z = catalog.z
+    event = approved[0]
+    meeting_ids = z.load_meeting_ids()
+    meeting_id = z.clean_meeting_id(z.meeting_id_for_event(event, meeting_ids) or "")
+    if key in catalog.lessons_with_overlapping_meetings(schedule, meeting_ids):
+        raise ValueError("The approved lesson's Zoom meeting is shared by overlapping lessons")
+    if event not in z.relevant_events(schedule, month, meeting_ids):
+        raise ValueError("The approved lesson does not meet existing eligibility")
+    lesson_start, lesson_end = z.parse_lesson_window(event)
+    day = lesson_start.date()
+    try:
         with redirect_stdout(StringIO()):
-            client = z.ZoomClient()
-            same_day = client.list_account_recordings(day, day)
-            month_results = z.fetch_recordings_for_events(client, [approved_event], meeting_ids, month)
-        direct = [rec for meeting in same_day
-                  if z.clean_meeting_id(str(meeting.get("id") or meeting.get("meeting_id") or "")) == meeting_id
-                  for rec in z.flatten_recordings(meeting_id, meeting)]
-        def summarize(records):
-            return [{"startOffset": (rec.start_time - lesson_start).total_seconds() / 60,
-                     "endOffset": (rec.end_time - lesson_end).total_seconds() / 60 if rec.end_time else None,
-                     "completed": rec.recording_completed,
-                     "lessonTopic": z.recording_topic_matches_event(approved_event, rec.topic),
-                     "nonLessonTopic": bool(z.NON_LESSON_TOPIC_RE.search(rec.topic))}
-                    for rec in records if rec.start_time.date() == day]
-        print(json.dumps({"durationDiagnosis": {"overlapping": overlapping, "relevant":
-              approved_event in z.relevant_events(schedule, month, meeting_ids),
-              "monthly": summarize(month_results[meeting_id]), "daily": summarize(direct)}}))
+            same_day = z.ZoomClient().list_account_recordings(day, day)
+    except Exception as error:
+        print(json.dumps({"zoomDayRead": False, "kind": type(error).__name__, "http": getattr(error, "code", None)}))
+        raise
+    direct = [rec for meeting in same_day
+              if z.clean_meeting_id(str(meeting.get("id") or meeting.get("meeting_id") or "")) == meeting_id
+              for rec in z.flatten_recordings(meeting_id, meeting)]
+    print(json.dumps({"durationDiagnosis": [
+        {"startOffset": (r.start_time - lesson_start).total_seconds() / 60,
+         "endOffset": (r.end_time - lesson_end).total_seconds() / 60 if r.end_time else None,
+         "completed": r.recording_completed, "lessonTopic": z.recording_topic_matches_event(event, r.topic),
+         "nonLessonTopic": bool(z.NON_LESSON_TOPIC_RE.search(r.topic))}
+         for r in direct]}))
+    with patch.object(z, "fetch_recordings_for_events", return_value={meeting_id: direct}):
+        generated = catalog.make_recording_json(month, schedule=[event])
+    entry = generated["entries"].get(key) or {}
     url = urlsplit(entry.get("url", ""))
     if (
         entry.get("recordingCompleted") is not True or url.scheme != "https"
@@ -84,6 +89,11 @@ def checked_candidate():
         print(json.dumps({"completed": entry.get("recordingCompleted"), "duration": entry.get("recordingDurationMinutes"),
                           "offset": entry.get("startOffsetMinutes")}))
         raise ValueError("No verified partial recording for the target lesson")
+    try:
+        rules = policy.load_rules()
+    except Exception as error:
+        print(json.dumps({"policyRead": False, "kind": type(error).__name__, "http": getattr(error, "code", None)}))
+        raise
     target = {"date": "2026-12-03", "campus": "hon", "group": "hon_e4_A_arith"}
     for rule in rules:
         match = rule.get("match")
@@ -110,7 +120,7 @@ try:
             raise ValueError("Existing monthly publication is missing")
         if key in previous["entries"]:
             raise ValueError("Target already has an existing entry")
-        limited = dict(generated, entries={key: entry})
+        limited = dict(previous, generatedAt=generated["generatedAt"], entries={key: entry})
         merged = publication.merge_preserving_published_entries(limited, previous)
         publication.validate_payload(merged, month, previous)
         preserved = {k: v for k, v in merged["entries"].items() if k != key}
@@ -120,7 +130,6 @@ try:
     print(json.dumps({
         "verifiedTarget": True, "duration": entry["recordingDurationMinutes"],
         "offset": entry["startOffsetMinutes"],
-        "otherPotentialNewMatches": len(set(generated["entries"]) - set(month_existing["entries"]) - {key}),
         "archives": [path.name for path, _ in paths_to_write], "previousEntriesPreserved": True,
     }))
     if mode == "apply":
