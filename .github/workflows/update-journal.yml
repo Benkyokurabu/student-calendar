@@ -1,360 +1,41 @@
-name: Update Schedule & Journal
-
+name: Read December lesson numbers
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/update-journal.yml'
-      - 'scripts/check_journal_freshness.py'
-      - 'scripts/safe_journal_upload.py'
-      - 'scripts/test_safe_journal_upload.py'
-      - 'scripts/check_journal_publish_age.py'
-      - 'scripts/ci_extract_and_push.py'
-      - 'scripts/sync_journal_across_campus.py'
-      - 'scripts/test_sync_journal_across_campus.py'
-      - 'scripts/test_journal_month_failure.py'
-      - 'scripts/test_journal_month_rollover.py'
-      - 'scripts/extract_journal_to_json.py'
-      - 'scripts/test_extract_journal_same_day.py'
-      - 'scripts/test_journal_counter_headers.py'
-      - 'scripts/journal_input_controls.py'
-      - 'scripts/journal_slots.py'
-      - 'scripts/journal_month_week.py'
-      - 'scripts/test_journal_month_week_blank.py'
-      - 'scripts/test_journal_common_master.py'
-      - 'scripts/test_journal_special_colors.py'
-      - 'scripts/test_journal_slots.py'
-      - 'scripts/test_journal_input_controls.py'
-      - 'scripts/export_by_grade_subject.py'
-      - 'scripts/test_same_day_slot_order.py'
-      - 'scripts/TEMPLATE_MAIN.xlsx'
-      - 'scripts/TEMPLATE_MAIN_COMMON.xlsx'
-      - 'scripts/TEMPLATE_X.xlsx'
-      - 'scripts/build_teacher_calendar.py'
-      - 'scripts/test_build_teacher_calendar.py'
-  schedule:
-    # GitHub Actionsは正時に遅延・スキップしやすいため、正時を避けて朝の2回実行。
-    # JST 04:17 / 07:17
-    - cron: '17 19 * * *'
-    - cron: '17 22 * * *'
   workflow_dispatch:
-    inputs:
-      validate_only:
-        description: 'Verify live concurrency guards without changing journal originals or public JSON'
-        type: boolean
-        default: false
-
 permissions:
-  contents: write
-  id-token: write
-  issues: write
-
-concurrency:
-  group: journal-cloud-write
-  cancel-in-progress: false
-
-env:
-  BENTAN_PUBLICATION_BRANCH: g10-live-20261120
-  BENTAN_API_BASE_URL: ${{ vars.BENTAN_API_BASE_URL }}
-  JOURNAL_INPUT_LOCATION: ${{ vars.JOURNAL_INPUT_LOCATION || 'desktop' }}
-
+  contents: read
 jobs:
-  update:
-    # Code pushes run the independent regression workflow. They must never
-    # start original workbook maintenance during a teacher's lesson.
-    if: github.event_name != 'push'
+  read:
     runs-on: ubuntu-latest
-    # A next-month rollout rewrites many workbooks. The old 60-minute cap
-    # cancelled the job before the upload step, so a workbook that had been
-    # locked during the first run could never be repaired by later retries.
-    timeout-minutes: 120
-
+    timeout-minutes: 18
+    env:
+      JOURNAL_INPUT_LOCATION: ${{ vars.JOURNAL_INPUT_LOCATION || 'desktop' }}
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-        with:
-          ref: g10-live-20261120
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
-      - name: Detect missed previous publish
+      - name: Install existing journal dependencies
         run: |
-          python scripts/check_journal_publish_age.py \
-            --journal journal_latest.json \
-            --max-age-hours 26 \
-            --warning-file scripts/journal_publish_age_warning.txt
-
-      - name: Create issue when previous publish is too old
-        if: ${{ hashFiles('scripts/journal_publish_age_warning.txt') != '' }}
-        env:
-          GH_TOKEN: ${{ github.token }}
+          python -m pip install openpyxl==3.1.5 requests==2.32.5 lxml==6.1.0
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone
+      - name: Check journal slot and header handling
         run: |
-          if [ ! -s scripts/journal_publish_age_warning.txt ]; then
-            exit 0
-          fi
-          existing=$(gh issue list --state open --search "日誌の自動更新が26時間以上停止" --json number --jq 'length')
-          if [ "$existing" -eq 0 ]; then
-            gh issue create \
-              --title "【要確認】日誌の自動更新が26時間以上停止" \
-              --body "$(cat scripts/journal_publish_age_warning.txt)"
-          fi
-
-      - name: Install Python dependencies
-        run: pip install openpyxl
-
-      - name: Verify atomic journal upload and publication conflict handling
-        run: python -m unittest discover -s scripts -p test_safe_journal_upload.py -v
-        env:
-          BENTAN_PUBLICATION_BRANCH: main
-
-      - name: Verify journal dropdowns and unused-slot colors
-        run: python -m unittest discover -s scripts -p test_journal_input_controls.py -v
-        env:
-          BENTAN_PUBLICATION_BRANCH: main
-
-      - name: Verify workbook counter extraction
-        run: python -m unittest discover -s scripts -p test_journal_counter_headers.py -v
-        env:
-          BENTAN_PUBLICATION_BRANCH: main
-
-      - name: Verify retired month and week fields stay blank
-        run: python -m unittest discover -s scripts -p test_journal_month_week_blank.py -v
-        env:
-          BENTAN_PUBLICATION_BRANCH: main
-
-      - name: Verify common masters preserve existing records and lesson headers
-        run: python -m unittest discover -s scripts -p test_journal_common_master.py -v
-        env:
-          BENTAN_PUBLICATION_BRANCH: main
-
-      - name: Verify special-only columns retain unused-form shading
-        run: python -m unittest discover -s scripts -p test_journal_special_colors.py -v
-        env:
-          BENTAN_PUBLICATION_BRANCH: main
-
-      - name: Test consecutive journal lessons
-        run: python -m unittest discover -s scripts -p test_extract_journal_same_day.py -v
-        env:
-          BENTAN_PUBLICATION_BRANCH: main
-
-      - name: Verify teacher calendar shares student schedule data
-        run: python -m unittest discover -s scripts -p test_build_teacher_calendar.py -v
-        env:
-          BENTAN_PUBLICATION_BRANCH: main
-
-      - name: Test same-day workbook slot order
-        run: python -m unittest discover -s scripts -p test_same_day_slot_order.py -v
-        env:
-          BENTAN_PUBLICATION_BRANCH: main
-
-      - name: Verify 21 lesson slots and preservation
-        run: python -m unittest discover -s scripts -p test_journal_slots.py -v
-        env:
-          BENTAN_PUBLICATION_BRANCH: main
-
-      - name: Verify deferred migration safety
-        run: python -m unittest discover -s scripts -p test_retry_deferred_journal_slots.py -v
-        env:
-          BENTAN_PUBLICATION_BRANCH: main
-
-      - name: Verify month generation failures stop publication
-        run: python -m unittest discover -s scripts -p test_journal_month_failure.py -v
-        env:
-          BENTAN_PUBLICATION_BRANCH: main
-
-      - name: Verify previous-month journals remain current after rollover
-        run: python -m unittest discover -s scripts -p test_journal_month_rollover.py -v
-        env:
-          BENTAN_PUBLICATION_BRANCH: main
-
-      - name: Verify cross-campus journal field synchronization
-        run: python -m unittest discover -s scripts -p test_sync_journal_across_campus.py -v
-        env:
-          BENTAN_PUBLICATION_BRANCH: main
-
-      - name: Install rclone
-        run: |
-          curl -fsSL https://rclone.org/install.sh | sudo bash
-
-      - name: Configure rclone
+          python -m unittest discover -s scripts -p test_journal_counter_headers.py
+          python -m unittest discover -s scripts -p test_extract_journal_same_day.py
+      - name: Read approved originals into a temporary directory
         env:
           RCLONE_CONF_B64: ${{ secrets.RCLONE_CONF_B64 }}
         run: |
-          mkdir -p ~/.config/rclone
-          echo "$RCLONE_CONF_B64" | base64 -d > ~/.config/rclone/rclone.conf
-          echo "rclone config check:"
-          rclone listremotes
-
-      # First eligible scheduled run: 2026-09-12 04:17 JST. The script also
-      # enforces an absolute expiry and skips files already expanded.
-      - name: Retry three deferred 21-slot workbooks in the authorized window
-        if: github.event_name == 'schedule'
-        run: python scripts/retry_deferred_journal_slots.py
-
-      - name: Download schedule Excel from OneDrive
-        run: |
-          mkdir -p scripts/_schedule
-          source=$(python scripts/journal_source.py)
-          rclone copy "$source/" scripts/_schedule/ --include "*.xlsm" --max-depth 1
-          echo "--- Schedule files ---"
-          ls -la scripts/_schedule/
-
-      - name: Download journal Excel from OneDrive
-        run: |
-          mkdir -p scripts/_cloud_journal
-          for attempt in 1 2 3; do
-            echo "Journal download attempt ${attempt}/3"
-            if rclone sync "onedrive:●勉強クラブ共有/09　授業日誌" scripts/_cloud_journal/ \
-              --exclude "_backup*/**" --exclude "**/_backup*/**" \
-              --exclude "退避*/**" --exclude "**/退避/**" \
-              --transfers 8 --checkers 16 --fast-list; then
-              break
-            fi
-            if [ "$attempt" -eq 3 ]; then
-              echo "Journal download failed after 3 attempts"
-              exit 1
-            fi
-            delay=$((30 * 2 ** (attempt - 1)))
-            echo "Retrying after ${delay} seconds"
-            sleep "$delay"
-          done
-          echo "--- Journal files ---"
-          find scripts/_cloud_journal -name "*.xlsx" | wc -l
-
-      - name: Verify journal download freshness
-        run: |
-          for attempt in 1 2 3; do
-            echo "Freshness verification attempt ${attempt}/3"
-            if python scripts/check_journal_freshness.py \
-              --remote "onedrive:●勉強クラブ共有/09　授業日誌" \
-              --local-dir scripts/_cloud_journal \
-              --warning-file scripts/journal_freshness_warning.txt; then
-              break
-            fi
-            if [ "$attempt" -eq 3 ]; then
-              echo "Remote/local integrity mismatch remained after 3 attempts"
-              exit 1
-            fi
-            delay=$((20 * 2 ** (attempt - 1)))
-            sleep "$delay"
-            rclone sync "onedrive:●勉強クラブ共有/09　授業日誌" scripts/_cloud_journal/ \
-              --exclude "_backup*/**" --exclude "**/_backup*/**" \
-              --exclude "退避*/**" --exclude "**/退避/**" \
-              --transfers 8 --checkers 16 --fast-list
-          done
-          if [ -s scripts/journal_freshness_warning.txt ]; then
-            echo "Old workbooks were found but do not block publishing:"
-            cat scripts/journal_freshness_warning.txt
-          fi
-
-      - name: Freeze original journal bytes and immutable versions before maintenance
-        run: |
-          python scripts/safe_journal_upload.py capture \
-            --remote "onedrive:●勉強クラブ共有/09　授業日誌" \
-            --local-dir scripts/_cloud_journal \
-            --manifest scripts/_journal_original_manifest.json
-
-      - name: Copy schedule Excel to scripts folder
-        if: ${{ inputs.validate_only != true }}
-        run: |
-          cp scripts/_schedule/*.xlsm scripts/ 2>/dev/null || echo "No schedule xlsm found"
-          ls scripts/*.xlsm 2>/dev/null || true
-
-      - name: Download registered common master from OneDrive
-        if: ${{ inputs.validate_only != true }}
-        # An editing copy never has this name. Until registration, no file is
-        # downloaded and the existing per-workbook templates continue to work.
-        run: |
-          source=$(python scripts/journal_source.py)
-          rclone copy "$source/" scripts/ \
-            --include "/TEMPLATE_MAIN_COMMON.xlsx" --max-depth 1 \
-            --transfers 1 --checkers 1
-
-      - name: Run pipeline
-        if: ${{ inputs.validate_only != true }}
-        run: |
-          cd scripts
-          python ci_extract_and_push.py
-        env:
-          CI: true
-          PYTHONUNBUFFERED: '1'
-
-      # Any concurrent edit, lock, authentication error, or uncertain response
-      # stops this job before its generated JSON can replace the public data.
-      - name: Upload only unchanged original journal versions with atomic If-Match
-        if: ${{ inputs.validate_only != true }}
-        env:
-          JOURNAL_UPLOAD_PROBE_PARENTS: ${{ vars.JOURNAL_UPLOAD_PROBE_PARENTS }}
-        run: |
-          python scripts/safe_journal_upload.py apply \
-            --remote "onedrive:●勉強クラブ共有/09　授業日誌" \
-            --local-dir scripts/_cloud_journal \
-            --manifest scripts/_journal_original_manifest.json
-
-      - name: Verify live conditional writes without modifying originals
-        if: ${{ inputs.validate_only == true }}
-        env:
-          JOURNAL_UPLOAD_PROBE_PARENTS: ${{ vars.JOURNAL_UPLOAD_PROBE_PARENTS }}
-        run: |
-          python scripts/safe_journal_upload.py verify \
-            --remote "onedrive:●勉強クラブ共有/09　授業日誌" \
-            --local-dir scripts/_cloud_journal \
-            --manifest scripts/_journal_original_manifest.json
-
-      - name: Commit and push JSON files
-        if: ${{ inputs.validate_only != true }}
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-
-          # Copy generated JSON to repo root
-          for f in scripts/schedule_*.json scripts/journal_*.json scripts/journal_map_*.json; do
-            [ -f "$f" ] && cp "$f" .
-          done
-
-          python scripts/build_teacher_calendar.py
-          # Text and homework publishing never depends on the recording policy DB.
-          # New recording URLs are published by the separate Zoom workflow.
-          python scripts/recording_publication_filter.py --preserve-recordings
-
-          git add schedule_*.json journal_*.json journal_map_*.json teacher_schedule_*.json
-
-          if git diff --cached --quiet; then
-            echo "No changes to commit"
-          else
-            git commit -m "Update schedule & journal JSON (GitHub Actions)"
-            git pull --rebase origin "$BENTAN_PUBLICATION_BRANCH"
-            git push origin "HEAD:$BENTAN_PUBLICATION_BRANCH"
-          fi
-
-      - name: Create issue on failure
-        if: failure() || cancelled()
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          existing=$(gh issue list --state open --search "日誌パイプライン" --json number --jq 'length')
-          if [ "$existing" -gt "0" ]; then
-            echo "Failure issue already exists, skipping"
-            exit 0
-          fi
-          gh issue create \
-            --title "【要確認】日誌パイプラインが失敗しました（$(date -u -d '+9 hours' '+%Y-%m-%d')）" \
-            --body "$(cat <<'BODY'
-          GitHub Actionsの日誌更新パイプラインが失敗（またはタイムアウトでキャンセル）しました。
-          日誌JSONが更新されていない可能性があります。
-
-          ## 確認手順
-          1. [Actions ログ](https://github.com/Benkyokurabu/student-calendar/actions) でエラー内容を確認
-          2. よくある原因:
-             - **タイムアウト（60分超過）** → 月初の月シート作成が重い場合など。Actions画面から手動で再実行
-             - **rcloneトークン失効** → `rclone config reconnect onedrive:` で再認証
-             - **Excelファイルの破損** → OneDriveで該当ファイルを確認
-             - **一時的なネットワークエラー** → Actions画面から手動で再実行
-          3. 解決したらこのIssueをクローズ
-          BODY
-          )"
+          set -euo pipefail
+          export RCLONE_CONFIG="$RUNNER_TEMP/rclone.conf"
+          umask 077
+          printf '%s' "$RCLONE_CONF_B64" | base64 -d > "$RCLONE_CONFIG"
+          unset RCLONE_CONF_B64
+          python scripts/read_lesson_numbers.py 2026-12 "$RUNNER_TEMP/numbers"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: december-lesson-numbers
+          path: ${{ runner.temp }}/numbers/*.json
+          if-no-files-found: error
+          retention-days: 1
