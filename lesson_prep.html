@@ -14,6 +14,7 @@
     background: #fff; border-bottom: 2px solid #1976d2;
     padding: 12px 20px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
   }
+  .controls[hidden] { display: none; }
   .controls label { font-weight: bold; font-size: 14px; }
   .controls select, .controls input[type="date"] {
     font-size: 16px; padding: 6px 10px; border: 1px solid #ccc; border-radius: 4px;
@@ -46,7 +47,7 @@
   .card-label, .card-room { font-size: 20px; font-weight: bold; }
   .card-label { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: 0.65em; }
   .card-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; margin-left: auto; }
-  .recording-available { display: inline-block; font-size: 12px; font-weight: bold; white-space: nowrap; padding: 3px 7px; border: 1px solid #c8e6c9; border-radius: 4px; background: #e8f5e9; color: #1b5e20; }
+  .recording-available, .journal-open { display: inline-block; font-size: 12px; font-weight: bold; white-space: nowrap; padding: 3px 7px; border: 1px solid #c8e6c9; border-radius: 4px; background: #e8f5e9; color: #1b5e20; }
   .btn-copy-recording {
     font-size: 13px; padding: 5px 10px; background: #fff3cd; color: #333;
     border: 1px solid #f0c36d; border-radius: 4px; cursor: pointer;
@@ -130,7 +131,7 @@
   @media print {
     body { background: #fff; margin: 0; padding: 0; filter: grayscale(100%); -webkit-filter: grayscale(100%); }
     .controls { display: none !important; }
-    .btn-copy-recording { display: none !important; }
+    .btn-copy-recording, .journal-open, .recording-available { display: none !important; }
     .container { max-width: 100%; margin: 0; padding: 0; }
 
     @page {
@@ -334,8 +335,139 @@ async function forceRefresh(button) {
   }
 }
 
+let journalStaffOrigin = "";
+const JOURNAL_CAMPUSES = { hon: "本校", minami: "南教室" };
+const JOURNAL_SUBJECT_IDS = { arith: "math", math: "math", jp: "japanese", eng: "english", sci: "science", soc: "social" };
+
+function journalTarget(group) {
+  const match = /^(hon|minami)_([ej])([1-6])_([SABX])_(arith|math|jp|eng|sci|soc)$/.exec(group || "");
+  if (!match) return null;
+  const [, campus, school, grade, classCode, subject] = match;
+  if ((school === "e" && grade < "4") || (school === "j" && grade > "3")) return null;
+  return {
+    campus: JOURNAL_CAMPUSES[campus],
+    grade: (school === "e" ? "小" : "中") + grade,
+    subjectId: JOURNAL_SUBJECT_IDS[subject],
+    kind: classCode === "X" ? "X" : "通常"
+  };
+}
+
+function journalLinkForLesson(lesson) {
+  if (!journalStaffOrigin || lesson.isSpecialLesson) return "";
+  const groups = [...new Set(lesson._pairGroupKeys || [lesson.groupKey])].filter(journalTarget);
+  if (!groups.length) return "";
+  const url = new URL("/lesson_prep.html", journalStaffOrigin);
+  url.searchParams.set("journalDate", lesson.date);
+  for (const group of groups) url.searchParams.append("journal", group);
+  return url.href;
+}
+
+function journalWorkbookLink(value) {
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" && !url.username && !url.password && !url.port
+      && (["onedrive.live.com", "1drv.ms"].includes(url.hostname) || /(^|\.)sharepoint\.com$/.test(url.hostname))
+      ? url.href : null;
+  } catch { return null; }
+}
+
+function zoomRecordingLink(value) {
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" && !url.username && !url.password && !url.port
+      && /(^|\.)zoom\.us$/.test(url.hostname) ? url.href : "";
+  } catch { return ""; }
+}
+
+async function openRequestedJournal(params) {
+  const controls = document.querySelector(".controls");
+  controls.hidden = true;
+  const out = document.getElementById("output");
+  out.replaceChildren();
+  const heading = document.createElement("h1");
+  heading.textContent = "授業日誌";
+  const status = document.createElement("p");
+  status.setAttribute("role", "status");
+  out.append(heading, status);
+  const makeLink = (label, url) => {
+    const link = document.createElement("a");
+    link.textContent = label;
+    link.href = url;
+    link.rel = "noreferrer";
+    return link;
+  };
+  const date = /^(\d{4})-(0[1-9]|1[0-2])-(?:0[1-9]|[12]\d|3[01])$/.exec(params.get("journalDate") || "");
+  const targets = params.getAll("journal").map(journalTarget);
+  if (!journalStaffOrigin || location.origin !== journalStaffOrigin) {
+    status.textContent = "勉たんから授業日誌を開いてください。";
+    return;
+  }
+  if (!date || !targets.length || targets.length > 2 || targets.some(target => !target)
+      || (targets.length === 2 && (targets[0].campus === targets[1].campus
+        || ["grade", "subjectId", "kind"].some(key => targets[0][key] !== targets[1][key])))) {
+    status.textContent = "授業日誌を特定できませんでした。";
+    return;
+  }
+  status.textContent = "授業日誌を探しています…";
+  try {
+    const response = await fetch("/api/staff/journals", {cache: "no-store"});
+    if (response.status === 401) {
+      const login = new URL("/staff/login", location.origin);
+      login.searchParams.set("next", location.pathname + location.search);
+      status.textContent = "授業日誌を開くには勉たんへのログインが必要です。";
+      out.append(makeLink("先生ログインへ", login.href));
+      return;
+    }
+    if (!response.ok) throw Error("journal lookup failed");
+    const {year, files} = await response.json();
+    const academicYear = Number(date[1]) - (Number(date[2]) < 3 ? 1 : 0);
+    if (year !== academicYear || !Array.isArray(files)) {
+      status.textContent = "選択した年度の授業日誌は取得できませんでした。";
+      out.append(makeLink("授業日誌の一覧へ", "/staff/journals"));
+      return;
+    }
+    const links = targets.flatMap(target => {
+      const matches = files.filter(file => ["campus", "grade", "subjectId", "kind"].every(key => file[key] === target[key]));
+      const url = matches.length === 1 ? journalWorkbookLink(matches[0].url) : null;
+      return url ? [{campus: target.campus, url}] : [];
+    });
+    if (!links.length) {
+      status.textContent = "該当する授業日誌が見つかりませんでした。";
+      out.append(makeLink("授業日誌の一覧へ", "/staff/journals"));
+      return;
+    }
+    if (targets.length === 1) {
+      status.textContent = "OneDriveの授業日誌を開きます。";
+      const link = makeLink("日誌を開く", links[0].url);
+      out.append(link);
+      link.click();
+      return;
+    }
+    status.textContent = links.length === targets.length
+      ? "開く校舎の授業日誌を選んでください。"
+      : "確認できた校舎の授業日誌を開けます。";
+    const list = document.createElement("ul");
+    for (const link of links) {
+      const item = document.createElement("li");
+      item.append(makeLink(link.campus + "の日誌を開く", link.url));
+      list.append(item);
+    }
+    out.append(list);
+  } catch {
+    status.textContent = "授業日誌を取得できませんでした。";
+    const retry = document.createElement("button");
+    retry.type = "button";
+    retry.textContent = "再読み込み";
+    retry.addEventListener("click", () => location.reload());
+    out.append(retry);
+  }
+}
+
 async function init() {
   await globalThis.LessonPrepEmbedReady;
+  const params = new URLSearchParams(location.search);
+  journalStaffOrigin = (await globalThis.bentanEndpointOrigins?.().catch(() => null))?.staff || "";
+  if (params.has("journal")) return openRequestedJournal(params);
   const dp = document.getElementById("datePicker");
   const today = new Date();
   dp.value = globalThis.LessonPrepEmbed?.initialDate(today.toISOString().slice(0, 10)) || today.toISOString().slice(0, 10);
@@ -841,8 +973,10 @@ function render() {
     // 校舎・教室表記
     const roomStr = roomLabel(ev.room);
     const recording = findRecordingForLesson(ev);
-    const recordingStatus = recording?.url && recording.recordingCompleted === true
-      ? `<a class="recording-available" data-recording-available href="${escAttr(recording.url)}" target="_blank" rel="noopener noreferrer">動画を見る</a>` : '';
+    const journalLink = journalLinkForLesson(ev);
+    const recordingUrl = recording?.recordingCompleted === true ? zoomRecordingLink(recording.url) : "";
+    const recordingStatus = recordingUrl
+      ? `<a class="recording-available" data-recording-available href="${escAttr(recordingUrl)}" target="_blank" rel="noopener noreferrer">録画を確認する</a>` : '';
     const recordingButton = recording ? `<button type="button" class="btn-copy-recording" data-url="${escAttr(recording.url)}">録画URLをコピー</button>` : "";
 
     html += `
@@ -854,6 +988,7 @@ function render() {
           ${ev.time ? `<span class="card-time">${esc(ev.time)}</span>` : ""}
         </div>
         <div class="card-tools">
+          ${journalLink ? `<a class="journal-open" href="${escAttr(journalLink)}" target="_blank" rel="noopener noreferrer">日誌を開く</a>` : ""}
           ${recordingStatus}
           ${recordingButton}
           ${recording ? `<button type="button" class="btn-copy-recording btn-release-settings" data-key="${escAttr(makeKey(ev))}">公開設定</button>` : ""}
@@ -975,16 +1110,18 @@ document.addEventListener("click", async function(e) {
 
 /* ====== 起動 ====== */
 init();
-setInterval(refreshZoomRecordingsIfChanged, 30000);
-setInterval(() => { if (!document.hidden) void refreshJournalsIfChanged(); }, 60000);
-document.addEventListener("visibilitychange", () => { if (!document.hidden) void refreshJournalsIfChanged(); });
-CalendarScheduleSource.watch(() => document.getElementById("datePicker").value.slice(0, 7), "student", async (rows) => {
-  const month = document.getElementById("datePicker").value.slice(0, 7);
-  const previous = scheduleData.filter((event) => event.date.startsWith(month + "-"));
-  if (JSON.stringify(previous) === JSON.stringify(rows)) return;
-  scheduleData = rows.concat(scheduleData.filter((event) => !event.date.startsWith(month + "-")));
-  render();
-}, { silent: true });
+if (!new URLSearchParams(location.search).has("journal")) {
+  setInterval(refreshZoomRecordingsIfChanged, 30000);
+  setInterval(() => { if (!document.hidden) void refreshJournalsIfChanged(); }, 60000);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) void refreshJournalsIfChanged(); });
+  CalendarScheduleSource.watch(() => document.getElementById("datePicker").value.slice(0, 7), "student", async (rows) => {
+    const month = document.getElementById("datePicker").value.slice(0, 7);
+    const previous = scheduleData.filter((event) => event.date.startsWith(month + "-"));
+    if (JSON.stringify(previous) === JSON.stringify(rows)) return;
+    scheduleData = rows.concat(scheduleData.filter((event) => !event.date.startsWith(month + "-")));
+    render();
+  }, { silent: true });
+}
 </script>
 </body>
 </html>
