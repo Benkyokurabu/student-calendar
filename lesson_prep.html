@@ -42,9 +42,10 @@
     background: #1976d2; color: #fff; padding: 8px 14px;
     display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
   }
-  .card-date { font-size: 16px; font-weight: bold; }
-  .card-label { font-size: 20px; font-weight: bold; }
-  .card-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+  .sheet-date { margin: 0 0 8px; font-size: 16px; font-weight: bold; }
+  .card-label, .card-room { font-size: 20px; font-weight: bold; }
+  .card-label { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: 0.65em; }
+  .card-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; margin-left: auto; }
   .recording-available { display: inline-block; font-size: 12px; font-weight: bold; white-space: nowrap; padding: 3px 7px; border: 1px solid #c8e6c9; border-radius: 4px; background: #e8f5e9; color: #1b5e20; }
   .btn-copy-recording {
     font-size: 13px; padding: 5px 10px; background: #fff3cd; color: #333;
@@ -52,11 +53,6 @@
   }
   .btn-copy-recording:hover { background: #ffe8a1; }
   .btn-copy-recording.copied { background: #2e7d32; border-color: #2e7d32; color: #fff; }
-  .card-meta { font-size: 13px; opacity: 0.9; }
-  .card-session {
-    background: #e3f2fd; padding: 5px 14px; border-bottom: 1px solid #ccc;
-    font-size: 14px; color: #1565c0; font-weight: bold;
-  }
   .card-body { padding: 8px 14px; }
 
   .field { margin-bottom: 4px; padding-bottom: 3px; border-bottom: 1px solid #e0e0e0; }
@@ -151,25 +147,21 @@
     }
     .lesson-card:last-child { margin-bottom: 0; }
 
+    .sheet-date { margin: 0 0 1mm; font-size: 12px; line-height: 5mm; break-after: avoid; }
+    .sheet-date + .lesson-card { --print-date-space: 6mm; }
+
     /* 授業数に応じた高さ */
-    .count-1 .lesson-card { height: 238mm; }
-    .count-2 .lesson-card { height: 118mm; }
-    .count-3 .lesson-card { height: 78mm; }
-    .count-4 .lesson-card { height: 58mm; }
-    .count-5 .lesson-card { height: 46mm; }
+    .count-1 .lesson-card { height: calc(238mm - var(--print-date-space, 0mm)); }
+    .count-2 .lesson-card { height: calc(118mm - var(--print-date-space, 0mm)); }
+    .count-3 .lesson-card { height: calc(78mm - var(--print-date-space, 0mm)); }
+    .count-4 .lesson-card { height: calc(58mm - var(--print-date-space, 0mm)); }
+    .count-5 .lesson-card { height: calc(46mm - var(--print-date-space, 0mm)); }
 
     .card-header {
       background: #1976d2 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact;
       padding: 2px 8px; flex-shrink: 0;
     }
-    .card-date { font-size: 10px; }
-    .card-label { font-size: 14px; }
-    .card-meta { font-size: 9px; }
-
-    .card-session {
-      background: #e0e0e0 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact;
-      padding: 1px 8px; font-size: 10px; flex-shrink: 0;
-    }
+    .card-label, .card-room { font-size: 14px; }
 
     .card-body {
       padding: 2px 8px; flex: 1; overflow: hidden;
@@ -231,9 +223,8 @@
     /* 1-2個のとき文字を大きく */
     .count-1 .field-label, .count-2 .field-label { font-size: 11px; }
     .count-1 .field-value, .count-2 .field-value { font-size: 13px; line-height: 1.5; }
-    .count-1 .card-label, .count-2 .card-label { font-size: 18px; }
-    .count-1 .card-date, .count-2 .card-date { font-size: 13px; }
-    .count-1 .card-session, .count-2 .card-session { font-size: 12px; }
+    .count-1 .card-label, .count-2 .card-label,
+    .count-1 .card-room, .count-2 .card-room { font-size: 18px; }
 
   }
 </style>
@@ -798,8 +789,7 @@ function render() {
   // 時間順にソート
   myLessons.sort((a, b) => (a.time || "").localeCompare(b.time || ""));
 
-  let html = "";
-  const dateLabel = formatDate(dateVal);
+  let html = `<h2 class="sheet-date">${formatDate(dateVal)}</h2>`;
 
   for (const ev of myLessons) {
     // ペアの場合、両方のキーからセッション情報を探す
@@ -821,12 +811,6 @@ function render() {
       return Number.isFinite(n) ? String(n + offset) : s;
     }
     const sessionNum = addOffsetIfNumber(todayEntry.sessionNumber, augustTestOffset);
-    const monthNum   = todayEntry.monthNum || "";
-    const weekNum    = addOffsetIfNumber(todayEntry.weekNum, augustTestOffset);
-    const sessionText = [];
-    if (sessionNum) sessionText.push("第" + sessionNum + "回");
-    if (monthNum && weekNum) sessionText.push(monthNum + "月" + weekNum + "週");
-    else if (monthNum) sessionText.push(monthNum + "月");
 
     // 前回データ
     const pt = prev ? (prev.teacher || "") : "";
@@ -855,9 +839,7 @@ function render() {
     const nextCombined = joinInfo(next.date, next.time, next.teacher);
 
     // 校舎・教室表記
-    const campusName = ev.campus === "minami" ? "南教室" : "本校";
     const roomStr = roomLabel(ev.room);
-    const campusLabel = roomStr ? (campusName + "・" + roomStr) : campusName;
     const recording = findRecordingForLesson(ev);
     const recordingStatus = recording?.url && recording.recordingCompleted === true
       ? `<a class="recording-available" data-recording-available href="${escAttr(recording.url)}" target="_blank" rel="noopener noreferrer">動画を見る</a>` : '';
@@ -866,18 +848,18 @@ function render() {
     html += `
     <div class="lesson-card">
       <div class="card-header">
-        <div>
-          <div class="card-date">${dateLabel}</div>
-          <div class="card-meta">${ev.time || ""} ｜ ${campusLabel}</div>
+        <div class="card-label">
+          <span>${esc(shortLabel(ev))}</span>
+          ${sessionNum ? `<span class="card-session">第${esc(sessionNum)}回</span>` : ""}
+          ${ev.time ? `<span class="card-time">${esc(ev.time)}</span>` : ""}
         </div>
         <div class="card-tools">
-          <div class="card-label">${shortLabel(ev)}</div>
           ${recordingStatus}
           ${recordingButton}
           ${recording ? `<button type="button" class="btn-copy-recording btn-release-settings" data-key="${escAttr(makeKey(ev))}">公開設定</button>` : ""}
+          ${roomStr ? `<span class="card-room">${esc(roomStr)}</span>` : ""}
         </div>
       </div>
-      ${sessionText.length ? '<div class="card-session">' + sessionText.join("　") + '</div>' : ''}
       <div class="card-body">
         <div class="field-row section-start section-first">
           <div class="section-label">前回</div>
