@@ -96,9 +96,33 @@ def repo_dir() -> Optional[Path]:
     return None
 
 
+def lessons_with_overlapping_meetings(schedule: list[dict], meeting_ids: dict) -> set[str]:
+    windows_by_meeting = {}
+    for event in schedule:
+        meeting_id = z.clean_meeting_id(z.meeting_id_for_event(event, meeting_ids) or "")
+        window = z.parse_lesson_window(event)
+        if meeting_id and window:
+            windows_by_meeting.setdefault((event.get("date"), meeting_id), []).append(
+                (*window, event_key(event))
+            )
+
+    overlapping = set()
+    for windows in windows_by_meeting.values():
+        windows.sort()
+        for index, (start, end, key) in enumerate(windows):
+            for other_start, _, other_key in windows[index + 1:]:
+                if other_start >= end:
+                    break
+                if key != other_key:
+                    overlapping.update((key, other_key))
+    return overlapping
+
+
 def make_recording_json(month: str, *, schedule: list[dict] | None = None) -> Dict[str, Any]:
     meeting_ids = z.load_meeting_ids()
-    events = z.relevant_events(z.load_schedule(month) if schedule is None else schedule, month, meeting_ids)
+    schedule = z.load_schedule(month) if schedule is None else schedule
+    events = z.relevant_events(schedule, month, meeting_ids)
+    overlapping = lessons_with_overlapping_meetings(schedule, meeting_ids)
     client = z.ZoomClient()
     recordings_by_id = z.fetch_recordings_for_events(client, events, meeting_ids, month)
 
@@ -110,6 +134,7 @@ def make_recording_json(month: str, *, schedule: list[dict] | None = None) -> Di
             recordings_by_id.get(z.clean_meeting_id(meeting_id or ""), []),
             30,
             30,
+            allow_partial=event_key(ev) not in overlapping,
         )
         if rec is not None:
             local_matches[event_key(ev)] = (ev, rec)

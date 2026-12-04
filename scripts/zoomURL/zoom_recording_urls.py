@@ -479,7 +479,14 @@ def first_restart_segment(candidates: List[RecordingCandidate]) -> Optional[Reco
     return ordered[0] if ordered else None
 
 
-def match_recording(ev: dict, recordings: List[RecordingCandidate], tolerance_before: int, tolerance_after: int) -> Optional[RecordingCandidate]:
+def match_recording(
+    ev: dict,
+    recordings: List[RecordingCandidate],
+    tolerance_before: int,
+    tolerance_after: int,
+    *,
+    allow_partial: bool = False,
+) -> Optional[RecordingCandidate]:
     window = parse_lesson_window(ev)
     if window is None:
         return None
@@ -490,12 +497,11 @@ def match_recording(ev: dict, recordings: List[RecordingCandidate], tolerance_be
     search_start = lesson_start - timedelta(minutes=before)
     search_end = lesson_start + timedelta(minutes=after)
     candidates = []
+    partial_candidates = []
     for recording in recordings:
         if NON_LESSON_TOPIC_RE.search(recording.topic):
             continue
         if not recording_topic_matches_event(ev, recording.topic):
-            continue
-        if not (search_start <= recording.start_time <= search_end):
             continue
         if recording.end_time is None:
             # 終了時刻が分からず授業との重なりを証明できない録画は公開しない。
@@ -504,17 +510,25 @@ def match_recording(ev: dict, recordings: List[RecordingCandidate], tolerance_be
         overlap_start = max(recording.start_time, lesson_start)
         overlap_end = min(recording.end_time, lesson_end)
         overlap_minutes = max(0.0, (overlap_end - overlap_start).total_seconds() / 60)
-        if duration_minutes < MIN_RECORDING_DURATION_MINUTES:
-            continue
-        if overlap_minutes < MIN_LESSON_OVERLAP_MINUTES:
-            continue
-        if recording.end_time < lesson_end - timedelta(minutes=MAX_EARLY_END_MINUTES):
-            continue
-        if recording.end_time > lesson_end + timedelta(minutes=MAX_LATE_END_MINUTES):
-            continue
-        candidates.append(recording)
+        if (
+            search_start <= recording.start_time <= search_end
+            and duration_minutes >= MIN_RECORDING_DURATION_MINUTES
+            and overlap_minutes >= MIN_LESSON_OVERLAP_MINUTES
+            and lesson_end - timedelta(minutes=MAX_EARLY_END_MINUTES)
+            <= recording.end_time <= lesson_end + timedelta(minutes=MAX_LATE_END_MINUTES)
+        ):
+            candidates.append(recording)
+        elif (
+            allow_partial
+            and recording.recording_completed
+            and lesson_start <= recording.start_time < recording.end_time <= lesson_end
+        ):
+            # A lesson may begin on time even if the teacher starts recording later.
+            meeting_start = parse_zoom_time(str(recording.raw.get("start_time") or ""))
+            if meeting_start and search_start <= meeting_start <= search_end and meeting_start <= recording.start_time:
+                partial_candidates.append(recording)
     if not candidates:
-        return None
+        return partial_candidates[0] if len(partial_candidates) == 1 else None
     candidates.sort(key=lambda r: abs((r.start_time - lesson_start).total_seconds()))
     if len(candidates) != 1:
         return first_restart_segment(candidates)

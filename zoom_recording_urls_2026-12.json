@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-03T22:18:08.228745+09:00",
-  "matched": 31,
-  "missing": 401,
+  "generatedAt": "2026-12-04T06:18:09.244Z",
+  "matched": 32,
+  "missing": 400,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -211,8 +211,8 @@
       "sharedFromEventKey": "2026-12-01|8:25～9:55|hon|hon_j2_A_jp|3",
       "matchPolicy": "campus-room-file-overlap-v2",
       "startOffsetMinutes": 1.6,
-      "recordingDurationMinutes": 87.0,
-      "lessonOverlapMinutes": 87.0
+      "recordingDurationMinutes": 87,
+      "lessonOverlapMinutes": 87
     },
     "2026-12-01|8:25～9:55|hon|hon_j2_A_jp|3": {
       "url": "https://us06web.zoom.us/rec/play/Ap1fmimHlpNe7KrlNxGM6sEMyE5TRR6qO1C9sCuJh5Hu7yaauSyHEXR0x8sOfI5dpRS7av1bTGxgh9xV.exLO86gJu_hOjIVT",
@@ -234,8 +234,8 @@
       "recordingRoom": "3",
       "matchPolicy": "campus-room-file-overlap-v2",
       "startOffsetMinutes": 1.6,
-      "recordingDurationMinutes": 87.0,
-      "lessonOverlapMinutes": 87.0
+      "recordingDurationMinutes": 87,
+      "lessonOverlapMinutes": 87
     },
     "2026-12-01|8:25～9:55|hon|hon_j3_A_eng|1": {
       "url": "https://us06web.zoom.us/rec/play/IWxoWDy8foXFOPfbfpBo1Wxb1nOMMRJp5a88JidSdC9crFVRTH2lCzI5lfkeev_fDEtV8u5OEq1HBqeP.kXMj29rJ8-4Yu52b",
@@ -325,7 +325,7 @@
       "recordingCampus": "minami",
       "recordingRoom": "1",
       "matchPolicy": "campus-room-file-overlap-v2",
-      "startOffsetMinutes": -1.0,
+      "startOffsetMinutes": -1,
       "recordingDurationMinutes": 76.2,
       "lessonOverlapMinutes": 75.3
     },
@@ -371,7 +371,7 @@
       "recordingCampus": "hon",
       "recordingRoom": "2",
       "matchPolicy": "campus-room-file-overlap-v2",
-      "startOffsetMinutes": 7.0,
+      "startOffsetMinutes": 7,
       "recordingDurationMinutes": 82.6,
       "lessonOverlapMinutes": 82.6
     },
@@ -511,8 +511,8 @@
       "recordingRoom": "2",
       "matchPolicy": "campus-room-file-overlap-v2",
       "startOffsetMinutes": 0.2,
-      "recordingDurationMinutes": 79.0,
-      "lessonOverlapMinutes": 79.0
+      "recordingDurationMinutes": 79,
+      "lessonOverlapMinutes": 79
     },
     "2026-12-03|4:55～6:15|hon|hon_e6_A_eng|1": {
       "url": "https://us06web.zoom.us/rec/play/wdrf_0E_K58C_82P5o9fhmhyCJtH1U_g-ox7WON3j5e0QjcGwM0t6z9Va6TcdTjVM1nZuWRvKx420U7M.kXr_PqErmwu3Uznf",
@@ -627,7 +627,7 @@
       "matchPolicy": "campus-room-file-overlap-v2",
       "startOffsetMinutes": 25.9,
       "recordingDurationMinutes": 65.9,
-      "lessonOverlapMinutes": 64.0
+      "lessonOverlapMinutes": 64
     },
     "2026-12-03|6:35～8:05|hon|hon_j3_B_eng|1": {
       "url": "https://us06web.zoom.us/rec/play/cDp1slsu_YjWrWJuzfoyElG58iCt9vEzpiLtDtqDXu12UmsVDXurOwVGJCTDGEFuLqllteSmMRK9L1MU.n1ZprVAHNo5m8EBw",
@@ -649,7 +649,7 @@
       "recordingRoom": "1",
       "matchPolicy": "campus-room-file-overlap-v2",
       "startOffsetMinutes": 4.1,
-      "recordingDurationMinutes": 89.0,
+      "recordingDurationMinutes": 89,
       "lessonOverlapMinutes": 85.9
     },
     "2026-12-03|8:25～9:55|hon|hon_j2_A_math|2": {
@@ -718,8 +718,31 @@
       "recordingRoom": "1",
       "matchPolicy": "campus-room-file-overlap-v2",
       "startOffsetMinutes": 2.4,
-      "recordingDurationMinutes": 91.0,
+      "recordingDurationMinutes": 91,
       "lessonOverlapMinutes": 87.6
+    },
+    "2026-12-03|4:55～6:15|hon|hon_e4_A_arith|3": {
+      "url": "https://us06web.zoom.us/rec/play/cRcJcaAEvIbyQFauduyZcNC7WMfTqsSZpY3WVDkk2-VnSzQc8TCqGiYU7CailjcDJx_-kAMRTQo_8QMv.ftKDCrLnyKtW0374",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-03T17:43:56+09:00",
+      "meetingId": "5883099324",
+      "topic": "本校　第３教室のパーソナルミーティングルーム",
+      "date": "2026-12-03",
+      "time": "4:55～6:15",
+      "campus": "hon",
+      "room": "3",
+      "grade": "e4",
+      "class": "A",
+      "subject": "arith",
+      "label": "小４A 算数",
+      "teacher": "工藤",
+      "onlineLessonKey": "2026-12-03|4:55～6:15|e4|A|arith",
+      "recordingCampus": "hon",
+      "recordingRoom": "3",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 48.9,
+      "recordingDurationMinutes": 28.7,
+      "lessonOverlapMinutes": 28.7
     }
   }
 }
