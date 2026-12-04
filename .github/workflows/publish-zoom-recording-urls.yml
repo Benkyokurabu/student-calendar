@@ -4,11 +4,10 @@ on:
     inputs:
       mode:
         type: choice
-        options: [check, apply]
+        options: [check, stage]
         default: check
 permissions:
-  contents: write
-  pages: write
+  contents: read
 jobs:
   restore:
     runs-on: ubuntu-latest
@@ -42,20 +41,9 @@ jobs:
           ZOOM_CLIENT_SECRET: ${{ secrets.ZOOM_CLIENT_SECRET }}
           BENTAN_API_BASE_URL: ${{ vars.BENTAN_API_BASE_URL }}
         run: python -B scripts/zoomURL/restore_approved_recording.py "$MODE"
-      - name: Publish the verified target and matching logic
-        if: inputs.mode == 'apply'
-        working-directory: publication
-        env:
-          GH_TOKEN: ${{ github.token }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          git config user.name github-actions[bot]
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git rev-parse HEAD
-          git add -- scripts/zoomURL/{zoom_recording_urls,zoom_recording_url_list,test_zoom_lesson_only}.py zoom_recording_urls_2026-12.json zoom_recording_urls_latest.json
-          git diff --cached --stat
-          git commit -m "Publish verified partial lesson recordings"
-          git push origin HEAD:refs/heads/g10-live-20261120
-          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
-
+      - uses: actions/upload-artifact@v4
+        if: inputs.mode == 'stage'
+        with:
+          name: encrypted-one-lesson
+          path: encrypted-recording.json
+          retention-days: 1

@@ -6,6 +6,7 @@ from pathlib import Path
 import json
 from unittest.mock import patch
 import shutil
+import subprocess
 import sys
 from urllib.parse import urlsplit
 
@@ -89,6 +90,11 @@ def checked_candidate():
         print(json.dumps({"completed": entry.get("recordingCompleted"), "duration": entry.get("recordingDurationMinutes"),
                           "offset": entry.get("startOffsetMinutes")}))
         raise ValueError("No verified partial recording for the target lesson")
+    if mode == "stage":
+        subprocess.run(["node", "scripts/zoomURL/encrypt_target.mjs"],
+                       input=json.dumps({"key": key, "entry": entry}).encode("utf-8"), check=True)
+        print(json.dumps({"verifiedTarget": True, "encryptedForCampusPolicyCheck": True}))
+        raise SystemExit(0)
     try:
         rules = policy.load_rules()
     except Exception as error:
