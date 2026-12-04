@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-03T22:55:53",
+  "generatedAt": "2026-12-04T09:55:16.695044+00:00",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "content": "詩、短歌",
@@ -167,7 +167,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-24"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80da-9c9b-d73a0942d345"
     },
     "2026-12-01|4:55～6:15|minami|minami_e6_S_arith|2": {
       "content": "復習",
@@ -971,7 +973,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-25"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80b4-8ee1-e27d7591ebbc"
     },
     "2026-12-02|6:35～8:05|minami|minami_j3_X_jp|5": {
       "content": "26芝柏第２回1⃣終了、2⃣",
@@ -1922,7 +1926,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-27"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80af-bee6-fc431a917940"
     },
     "2026-12-04|4:55～6:15|hon|hon_e6_A_arith|2": {
       "content": "",
@@ -2363,7 +2369,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-27"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8030-a001-f206395abb1d"
     },
     "2026-12-04|8:25～9:55|hon|hon_j3_S_math|2": {
       "content": "",
@@ -2877,7 +2885,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-27"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8065-bd02-efae9c4644d3"
     },
     "2026-12-05|8:25～9:55|hon|hon_j3_A_sci|7": {
       "content": "",
@@ -3659,7 +3669,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-01"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8072-a7e2-fc6df7e1e8f0"
     },
     "2026-12-08|4:55～6:15|minami|minami_e5_A_arith|1": {
       "content": "",
@@ -3722,7 +3734,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-01"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8073-b388-eeefffd42b44"
     },
     "2026-12-08|6:35～8:05|hon|hon_j1_A_jp|3": {
       "content": "",
@@ -4250,7 +4264,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-02"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-801e-96ab-eb0cf1257cd2"
     },
     "2026-12-09|6:35～8:05|hon|hon_j1_A_eng|1": {
       "content": "単元テスト④実施日",
@@ -4281,7 +4297,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-02"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8015-bdaf-e7f4c265baf0"
     },
     "2026-12-09|6:35～8:05|hon|hon_j1_B_eng|2": {
       "content": "",
@@ -4642,7 +4660,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-02"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-804d-b09d-dba50a4bf46b"
     },
     "2026-12-09|8:25～9:55|minami|minami_j3_A_jp|5": {
       "content": "",
@@ -4799,7 +4819,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-03"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8093-b664-cbddee735c53"
     },
     "2026-12-10|4:55～6:15|minami|minami_e4_A_jp|3": {
       "content": "",
@@ -4862,7 +4884,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-03"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8027-b54a-cb245a3c6cb3"
     },
     "2026-12-10|4:55～6:15|minami|minami_e6_A_jp|1": {
       "content": "",
@@ -4957,7 +4981,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-03"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8054-a6de-e36c7d1d45df"
     },
     "2026-12-10|6:35～8:05|hon|hon_j2_X_math|4": {
       "content": "",
@@ -5084,7 +5110,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-03"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8072-81e2-c085af81b69c"
     },
     "2026-12-10|6:35～8:05|minami|minami_j2_X_math|5": {
       "content": "",
@@ -5427,7 +5455,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-27"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-801b-9770-c3c791ad83f5"
     },
     "2026-12-11|4:55～6:15|hon|hon_e6_S_arith|1": {
       "content": "単元テスト④",
@@ -5459,7 +5489,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-27"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8012-9efa-c0e7b43b2bc8"
     },
     "2026-12-11|4:55～6:15|minami|minami_e4_X_jp|5": {
       "content": "",
@@ -5553,7 +5585,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-27"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80aa-94aa-c6a15e01678b"
     },
     "2026-12-11|4:55～6:15|minami|minami_e6_S_eng|1": {
       "content": "単元テスト④実施日",
@@ -5585,7 +5619,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-27"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8021-b637-f371771057a2"
     },
     "2026-12-11|6:35～8:05|hon|hon_j1_A_math|3": {
       "content": "単元テスト④",
@@ -5617,7 +5653,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-27"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8050-9082-dfbf98ddfa28"
     },
     "2026-12-11|6:35～8:05|hon|hon_j2_B_math|2": {
       "content": "単元テスト④",
@@ -5648,7 +5686,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-27"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-800a-90e3-e16682a7c508"
     },
     "2026-12-11|6:35～8:05|hon|hon_j2_S_math|1": {
       "content": "",
@@ -5740,7 +5780,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-27"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8085-ab9c-cc048a171427"
     },
     "2026-12-11|6:35～8:05|minami|minami_j1_B_eng|3": {
       "content": "",
@@ -5771,7 +5813,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-27"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-800e-aef9-f0f00b3d12f4"
     },
     "2026-12-11|6:35～8:05|minami|minami_j2_A_eng|1": {
       "content": "",
@@ -6111,7 +6155,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-02"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80d4-9a47-d124760580d0"
     },
     "2026-12-12|6:35～8:05|hon|hon_j3_A_soc|2": {
       "content": "",
@@ -6173,7 +6219,9 @@
         "monthNum": "11",
         "weekNum": "5",
         "date": "2026-11-30"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80c0-9fa1-f4432e944c42"
     },
     "2026-12-12|6:35～8:05|minami|minami_j1_B_math|2": {
       "content": "",
@@ -6266,7 +6314,9 @@
         "monthNum": "11",
         "weekNum": "5",
         "date": "2026-11-30"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80a3-bd90-e45b4ddc08e8"
     },
     "2026-12-12|8:25～9:55|hon|hon_j3_S_soc|1": {
       "content": "",
@@ -6420,7 +6470,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-30"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8046-837c-fa99c50f7807"
     },
     "2026-12-14|4:55～6:15|minami|minami_e4_X_arith|4": {
       "content": "",
@@ -6497,7 +6549,9 @@
         "monthNum": "11",
         "weekNum": "5",
         "date": "2026-11-30"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8099-b98c-ca28b075893f"
     },
     "2026-12-14|6:35～8:05|hon|hon_j2_S_jp|3": {
       "content": "",
@@ -6560,7 +6614,9 @@
         "monthNum": "11",
         "weekNum": "5",
         "date": "2026-11-30"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8061-a4d7-d19857f42b6f"
     },
     "2026-12-14|6:35～8:05|minami|minami_j2_S_jp|6": {
       "content": "",
@@ -6653,7 +6709,9 @@
         "monthNum": "11",
         "weekNum": "5",
         "date": "2026-11-30"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8092-88d4-c71d43d4a914"
     },
     "2026-12-14|8:25～9:55|hon|hon_j2_A_eng|2": {
       "content": "",
@@ -6748,7 +6806,9 @@
         "monthNum": "11",
         "weekNum": "5",
         "date": "2026-11-30"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80ad-a2bc-fa59a54afbbc"
     },
     "2026-12-14|8:25～9:55|minami|minami_j3_S_soc|1": {
       "content": "",
@@ -6811,7 +6871,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-01"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80c9-935e-d294d239320f"
     },
     "2026-12-15|4:55～6:15|hon|hon_e6_S_eng|1": {
       "content": "",
@@ -6930,7 +6992,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-01"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-801c-9587-e1829aa9a193"
     },
     "2026-12-15|6:35～8:05|hon|hon_j1_S_jp|3": {
       "content": "単元テストＳ④",
@@ -6961,7 +7025,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-01"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8049-a962-ead61d8cb600"
     },
     "2026-12-15|6:35～8:05|hon|hon_j2_B_eng|1": {
       "content": "",
@@ -7019,7 +7085,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-01"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-803a-bea7-c613bea165d9"
     },
     "2026-12-15|6:35～8:05|minami|minami_j2_A_math|1": {
       "content": "単元テスト④",
@@ -7051,7 +7119,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-01"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8055-ad87-e757887f17b8"
     },
     "2026-12-15|6:35～8:05|minami|minami_j2_S_math|2": {
       "content": "単元テスト④",
@@ -7083,7 +7153,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-01"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-806b-9cac-d7405269aeba"
     },
     "2026-12-15|8:25～9:55|hon|hon_j2_A_jp|2": {
       "content": "単元テストＡ④",
@@ -7114,7 +7186,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-01"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-807d-a953-d5a961cadf5a"
     },
     "2026-12-15|8:25～9:55|hon|hon_j3_A_eng|1": {
       "content": "",
@@ -7176,7 +7250,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-01"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-804a-9284-c1be682104f3"
     },
     "2026-12-15|8:25～9:55|minami|minami_j3_B_math|1": {
       "content": "",
@@ -7334,7 +7410,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-02"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8051-a7b6-df5767382025"
     },
     "2026-12-16|4:55～6:15|hon|hon_e6_A_jp|2": {
       "content": "単元テストＡ④",
@@ -7365,7 +7443,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-02"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80fb-979b-f7a074f01318"
     },
     "2026-12-16|4:55～6:15|minami|minami_e4_A_arith|3": {
       "content": "単元テスト④",
@@ -7397,7 +7477,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-02"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:423f0120-80a7-81ea-87fa-c5e32e727315"
     },
     "2026-12-16|4:55～6:15|minami|minami_e6_A_arith|2": {
       "content": "",
@@ -7547,7 +7629,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-02"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80a1-a8b0-df4dab365e75"
     },
     "2026-12-16|6:35～8:05|minami|minami_j1_B_math|2": {
       "content": "単元テスト④",
@@ -7576,7 +7660,9 @@
         "monthNum": "12",
         "weekNum": "2",
         "date": "2026-12-09"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8097-b6ed-c327e64585a2"
     },
     "2026-12-16|6:35～8:05|minami|minami_j3_A_math|1": {
       "content": "",
@@ -7884,7 +7970,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-03"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-806a-8948-c7a8df006d4e"
     },
     "2026-12-17|4:55～6:15|hon|hon_e5_S_arith|2": {
       "content": "",
@@ -7976,7 +8064,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-03"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:422f0120-80a7-80bf-aed1-fd5c01c22b97"
     },
     "2026-12-17|4:55～6:15|minami|minami_e5_A_eng|2": {
       "content": "",
@@ -8036,7 +8126,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-03"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8033-819a-e61521d3d622"
     },
     "2026-12-17|6:35～8:05|hon|hon_j1_B_math|3": {
       "content": "単元テスト④",
@@ -8068,7 +8160,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-03"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8027-8066-e73abbc1cd0d"
     },
     "2026-12-17|6:35～8:05|hon|hon_j1_S_math|2": {
       "content": "",
@@ -8284,7 +8378,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-03"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80ad-b4c4-dd1d23699fb6"
     },
     "2026-12-17|8:25～9:55|hon|hon_j3_B_math|1": {
       "content": "",
@@ -8378,7 +8474,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-03"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8080-8fb3-f7dad2ef1191"
     },
     "2026-12-17|8:25～9:55|minami|minami_j3_A_eng|1": {
       "content": "",
@@ -8542,7 +8640,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-27"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8079-a96a-fe99397e6dac"
     },
     "2026-12-18|4:55～6:15|minami|minami_e6_A_eng|2": {
       "content": "",
@@ -8809,7 +8909,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-27"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-804d-9057-df9d068cef85"
     },
     "2026-12-18|6:35～8:05|minami|minami_j3_S_jp|5": {
       "content": "",
@@ -8932,7 +9034,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-27"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80de-bf65-f17f76362e30"
     },
     "2026-12-18|8:25～9:55|minami|minami_j3_S_eng|1": {
       "content": "",
@@ -9088,7 +9192,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-01"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80eb-a5ec-cf4c0140ab67"
     },
     "2026-12-19|4:45～6:15|minami|minami_j3_S_math|1": {
       "content": "",
@@ -9359,7 +9465,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-30"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-803b-af39-deed3e910488"
     },
     "2026-12-19|8:25～9:55|minami|minami_j3_A_jp|1": {
       "content": "",
@@ -9558,7 +9666,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-30"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8043-bba2-c993e3cd805f"
     },
     "2026-12-21|6:35～8:05|hon|hon_j3_A_soc|4": {
       "content": "",
@@ -9746,7 +9856,9 @@
         "monthNum": "11",
         "weekNum": "5",
         "date": "2026-11-30"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-805b-9eee-c36f70d1d562"
     },
     "2026-12-21|8:25～9:55|hon|hon_j3_A_sci|7": {
       "content": "",
@@ -9935,7 +10047,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-03"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8079-8a87-fc6abdf7236d"
     },
     "2026-12-22|2:55～4:25|hon|hon_j3_S_eng|2": {
       "content": "単元テスト④実施日",
@@ -9967,7 +10081,9 @@
         "monthNum": "12",
         "weekNum": "2",
         "date": "2026-12-03"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-801c-857b-cbb75d6b4c4c"
     },
     "2026-12-22|4:55～6:15|hon|hon_e4_A_jp|2": {
       "content": "",
@@ -10173,7 +10289,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-01"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80c8-84bf-e62edc1982d7"
     },
     "2026-12-22|6:35～8:05|minami|minami_j1_A_jp|6": {
       "content": "",
@@ -10350,7 +10468,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-02"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8041-98a9-d9a249d35884"
     },
     "2026-12-22|8:25～9:55|hon|hon_j3_A_eng|1": {
       "content": "単元テスト④実施日",
@@ -10381,7 +10501,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-01"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80fc-b5b7-c0a533c5abec"
     },
     "2026-12-22|8:25～9:55|minami|minami_j2_A_jp|6": {
       "content": "",
@@ -10442,7 +10564,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-01"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80f3-a599-d24259ea9daa"
     },
     "2026-12-22|8:25～9:55|minami|minami_j3_S_math|2": {
       "content": "",
@@ -11219,7 +11343,9 @@
         "monthNum": "11",
         "weekNum": "4",
         "date": "2026-11-27"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80c2-877b-cb9503e6e95e"
     },
     "2026-12-24|4:55～6:15|hon|hon_e4_A_arith|3": {
       "content": "",
@@ -11280,7 +11406,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-03"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80f0-a97b-e63749bb0f6e"
     },
     "2026-12-24|4:55～6:15|hon|hon_e6_A_eng|1": {
       "content": "",
@@ -11575,7 +11703,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-03"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80cc-a822-dbfcbe925f17"
     },
     "2026-12-24|6:35～8:05|minami|minami_j3_X_eng|4": {
       "content": "",
@@ -11667,7 +11797,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-03"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80ee-8f69-cea93a978534"
     },
     "2026-12-24|8:25～9:55|hon|hon_j3_S_eng|3": {
       "content": "",
@@ -11757,7 +11889,9 @@
         "monthNum": "12",
         "weekNum": "1",
         "date": "2026-12-03"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-8013-9420-ccf8c456cf86"
     },
     "2026-12-25|2:55～4:25|hon|hon_e5_A_arith|2": {
       "content": "",
@@ -13111,7 +13245,9 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": []
+      "homework": [],
+      "hidden": true,
+      "recordingPublicationKey": "test:423f0120-80a7-817b-bc0d-edd056e45fb9"
     },
     "2026-12-28|4:55～6:15|minami|minami_special_数学　　補講④|2": {
       "content": "",
