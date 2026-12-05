@@ -942,6 +942,24 @@
     return null;
   }
 
+  // 2026-11-30 recovery until the published monthly feed is backfilled.
+  const nov30RecoveredRecordings = {
+  "2026-11-30|4:55～6:15|hon|hon_e5_A_eng|2": "https://us06web.zoom.us/rec/play/creBL63hao3jhmJDcBC18OXtD972x-QxUmpIVmfhTRf-FVw82PQPeNsOf_VPrENGA3a1ztm0mGLbq0QZ.oL7Ahl-lPO-2FPZq",
+  "2026-11-30|6:35～8:05|minami|minami_j1_S_math|1": "https://us06web.zoom.us/rec/play/P1F38GItNLXLAP3gviDgeFHclLM7bk5JURLe6HG_TkPwvVzEulB_-_a9dNXdmQxsjBPlH83USfUNLgMa.qL7tyYZcPqz2M4D2",
+  "2026-11-30|6:35～8:05|hon|hon_j1_S_eng|1": "https://us06web.zoom.us/rec/play/BpfcDi_thzRn7Li5vSYYlL-2h6kPP05EEI601xRUIx7mQyWW-hOvWJxolHjIx9whfdM5PvBDA5mewduz.RJNZLtd-rhUwneTa",
+  "2026-11-30|6:35～8:05|hon|hon_j2_S_jp|3": "https://us06web.zoom.us/rec/play/5wZjD2RYAaNijQkL86OsM3SXOm3GGBP5s06MX4_FHl7rhnkG70Oy-93_nIMcu7nUTA4hpkekf9Czzntl.Y3ByF9DDCWgALWX_",
+  "2026-11-30|6:35～8:05|minami|minami_j2_S_jp|6": "https://us06web.zoom.us/rec/play/5wZjD2RYAaNijQkL86OsM3SXOm3GGBP5s06MX4_FHl7rhnkG70Oy-93_nIMcu7nUTA4hpkekf9Czzntl.Y3ByF9DDCWgALWX_",
+  "2026-11-30|6:35～8:05|hon|hon_j3_A_soc|4": "https://us06web.zoom.us/rec/play/bdI-EJvixII2mb-JT_3MJNHYH3dP5zVqJ5hHXXxIwU52v6hUrwch5TjZV56taQ3TXGCWlLBVE5LFRoTi.eNd3YImJ_8tLUmHM",
+  "2026-11-30|6:35～8:05|minami|minami_j3_A_soc|5": "https://us06web.zoom.us/rec/play/bdI-EJvixII2mb-JT_3MJNHYH3dP5zVqJ5hHXXxIwU52v6hUrwch5TjZV56taQ3TXGCWlLBVE5LFRoTi.eNd3YImJ_8tLUmHM",
+  "2026-11-30|6:35～8:05|hon|hon_j3_S_sci|7": "https://us06web.zoom.us/rec/play/A8nLl1NwqEhqF2w9pKSnf6yXNCDp_mm_GAJ39c9qyvA1NJOJkkLHUWGJz56sfCb_sLmDBl2fTnNzx1F2.sdz7QbnFcJwRr9eJ",
+  "2026-11-30|6:35～8:05|minami|minami_j3_S_sci|2": "https://us06web.zoom.us/rec/play/A8nLl1NwqEhqF2w9pKSnf6yXNCDp_mm_GAJ39c9qyvA1NJOJkkLHUWGJz56sfCb_sLmDBl2fTnNzx1F2.sdz7QbnFcJwRr9eJ",
+  "2026-11-30|8:25～9:55|hon|hon_j2_A_eng|1": "https://us06web.zoom.us/rec/play/B-JeFxZ4aJc8eYg0ir0JZ0ue0FDPhi-jqzEmXOsBhRrlqzHk2J1AeWFUNkwOjgNm1oJ5oBgXutrXwnoo.gauHhzwIgCxm3C5Y",
+  "2026-11-30|8:25～9:55|hon|hon_j3_A_sci|7": "https://us06web.zoom.us/rec/play/7qetmVGHxW0R38sfnyFPvZwOA1CwGXhW3FVaoR-NvnjDkOAv33ioz9QA6S3u0bfBZllF6vocdRYxzHV6.iy6iF2fF0WGUiodq",
+  "2026-11-30|8:25～9:55|minami|minami_j3_A_sci|2": "https://us06web.zoom.us/rec/play/7qetmVGHxW0R38sfnyFPvZwOA1CwGXhW3FVaoR-NvnjDkOAv33ioz9QA6S3u0bfBZllF6vocdRYxzHV6.iy6iF2fF0WGUiodq",
+  "2026-11-30|8:25～9:55|hon|hon_j3_S_soc|4": "https://us06web.zoom.us/rec/play/gNk2i1bgqIdU7HBCIM_rqni6GiqUN8eKTfNPjkPJoenrmyaGJpLMcd2WtkLV7_jxxQBeiopq0xtGLbxk.iqETpLMrYPjOPA9P",
+  "2026-11-30|8:25～9:55|minami|minami_j3_S_soc|5": "https://us06web.zoom.us/rec/play/gNk2i1bgqIdU7HBCIM_rqni6GiqUN8eKTfNPjkPJoenrmyaGJpLMcd2WtkLV7_jxxQBeiopq0xtGLbxk.iqETpLMrYPjOPA9P"
+};
+
   function findRecordingUrlForLesson(it, entry) {
     if (!publicationAvailable) return emergencyRecordingUrl(it);
     if (isRecordingBlocked(it)) return "";
@@ -953,7 +971,7 @@
     const matched = zoomRecordingEntries[buildEventKeyFromLesson(it)];
     const recordingUrl = recordingUrlFromRecord(matched);
     if (recordingUrl) return recordingUrl;
-    return String(entry?.recordingUrl || "").trim();
+    return nov30RecoveredRecordings[buildEventKeyFromLesson(it)] || String(entry?.recordingUrl || "").trim();
   }
 
   function isRecordingBlocked(it) {
