@@ -27,7 +27,8 @@ on:
     - cron: '20,25,30,35 11 * * *'
     # JST 21:55-22:05, 22:10/15/20/25
     - cron: '55-59 12 * * *'
-    - cron: '0-5,10,15,20,25 13 * * *'
+    - cron: '0-5,10,15,20 13 * * *'
+    - cron: '25 13 * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -183,6 +184,7 @@ jobs:
           ZOOM_CLIENT_SECRET: ${{ secrets.ZOOM_CLIENT_SECRET }}
           DISPATCH_MODE: ${{ inputs.mode }}
           DISPATCH_MONTH: ${{ inputs.month }}
+          TRIGGER_CRON: ${{ github.event.schedule }}
         run: |
           args=()
           if [ -n "$DISPATCH_MONTH" ]; then
@@ -194,7 +196,22 @@ jobs:
             args+=(--dry-run)
           fi
 
-          python scripts/zoomURL/publish_zoom_recording_url_json.py "${args[@]}"
+          publisher=scripts/zoomURL/publish_zoom_recording_url_json.py
+          status=0
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$TRIGGER_CRON" = '25 13 * * *' ]; then
+            jst_today=$(TZ=Asia/Tokyo date +%F)
+            day=${jst_today##*-}
+            if (( 10#$day <= 7 )); then
+              previous_month=$(TZ=Asia/Tokyo date -d "${jst_today%-*}-01 -1 day" +%Y-%m)
+              if [ -f "schedule_${previous_month}.json" ]; then
+                python "$publisher" --month "$previous_month" || status=$?
+              fi
+            fi
+          fi
+
+          # Both months get an independent attempt even if the other one fails.
+          python "$publisher" "${args[@]}" || status=$?
+          exit "$status"
 
       - name: Record recovery on open incident
         if: success()
