@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-05T03:03:29",
+  "generatedAt": "2026-12-06T02:17:31",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "content": "詩、短歌",
@@ -2510,18 +2510,21 @@
       }
     },
     "2026-12-05|2:55～4:25|hon|hon_j3_S_math|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "平面図形",
+      "page": "P45まで",
+      "report": "自習問題の解説まではできなかったが一応カリキュラム通りには進むことができた。",
       "recordingUrl": "",
       "teacher": "工藤",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "P46～65",
+        "計算P6～8／解き直し"
+      ],
       "prevEntry": {
         "content": "角",
         "page": "P34まで",
@@ -2542,18 +2545,20 @@
       }
     },
     "2026-12-05|2:55～4:25|minami|minami_j3_B_math|2": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "三平方ｐ62",
+      "page": "要点４例１と＃80",
+      "report": "三平方の空間図形の例１円すいと＃80までを終了。例２はまだやっていない。",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "田中・長尾",
+      "curriculumProgress": "＋1",
       "note": "",
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "ｐ57"
+      ],
       "prevEntry": {
         "content": "三平方の定理①②",
         "page": "ｐ56まで",
@@ -2574,18 +2579,21 @@
       }
     },
     "2026-12-05|2:55～4:25|minami|minami_j3_S_eng|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "ＲＴ６お茶の水女子",
+      "page": "P36-37",
+      "report": "解釈しながら行った。女子・米倉・篠田・内田は全般的にできない。金子も力を落としている印象。永田が孤軍奮闘という具合だった。",
       "recordingUrl": "",
       "teacher": "高山",
-      "absence": "",
+      "absence": "具志堅",
       "curriculumProgress": "",
       "note": "P36、37長文の解説からお願いします。その後のリスニングは終わっています。／金子",
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "黄色P148の#4",
+        "緑＃５"
+      ],
       "prevEntry": {
         "content": "総合演習Ⅳ／長文Ⅵ／リスニング",
         "page": "",
@@ -2606,18 +2614,20 @@
       }
     },
     "2026-12-05|4:45～6:15|hon|hon_j3_A_math|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "３平面図形への利用",
+      "page": "P83＃15まで",
+      "report": "余裕があったのでゆっくり丁寧に進めた。山本が遅れをとる場面があったが基本的には皆大丈夫そう。",
       "recordingUrl": "",
       "teacher": "工藤",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "大嶋・宮田",
+      "curriculumProgress": "＋0.3",
       "note": "",
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "＃10，11"
+      ],
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
@@ -2635,18 +2645,20 @@
       }
     },
     "2026-12-05|4:45～6:15|minami|minami_j1_A_math|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "章の問題",
+      "page": "ｐ75要点24まで",
+      "report": "まとめ問題を練習した。小原・古山は遅刻で入ってきた。",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "特",
       "monthNum": "12",
       "weekNum": "特",
-      "homework": [],
+      "homework": [
+        "ｐ77"
+      ],
       "prevEntry": {
         "content": "おうぎ形の弧と面積",
         "page": "ｐ64",
@@ -2680,18 +2692,21 @@
       "weekNum": ""
     },
     "2026-12-05|6:35～8:05|hon|hon_j1_A_eng|2": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "過去形③／was,were",
+      "page": "#51②まで",
+      "report": "不規則動詞はそこそこよくできていた。続いてwas,wereの導入。単数はwas,複数はwere,例外がyouで伝えたところ、特に大きな間違いはなかった。疑問文、否定文は、現在形の文操作を復習してからの導入。岩本のみ文操作でミスをしてしまっていた。",
       "recordingUrl": "",
       "teacher": "金子",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "関谷、青木、姜山、高橋",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "45",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "#51③、＃52",
+        "HWG　UNIT６、道案内復習"
+      ],
       "prevEntry": {
         "content": "不規則動詞の過去形",
         "page": "#４３まで",
@@ -2711,18 +2726,20 @@
       }
     },
     "2026-12-05|6:35～8:05|hon|hon_j2_B_math|1": {
-      "content": "",
+      "content": "まとめ",
       "page": "",
-      "report": "",
+      "report": "三角形と四角形のP2～プリントを用意して進めていった。",
       "recordingUrl": "",
       "teacher": "工藤",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "塩原",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "特",
       "monthNum": "12",
       "weekNum": "特",
-      "homework": [],
+      "homework": [
+        "テスト勉強"
+      ],
       "prevEntry": {
         "content": "平行四辺形",
         "page": "p32まで",
@@ -2742,9 +2759,9 @@
       }
     },
     "2026-12-05|6:35～8:05|hon|hon_j3_A_soc|4": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "生産と消費／流通の合理化",
+      "page": "マイクリアp164",
+      "report": "軽く復習をいれたら、次回は株式会社。",
       "recordingUrl": "",
       "teacher": "金城",
       "absence": "",
@@ -2753,7 +2770,9 @@
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "マイクリアp163〇込み"
+      ],
       "prevEntry": {
         "content": "地方自治終了,消費生活",
         "page": "p150,p162",
@@ -2773,18 +2792,21 @@
       }
     },
     "2026-12-05|6:35～8:05|hon|hon_j3_S_sci|7": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "入試実践",
+      "page": "ｐ264-265.ｐ270",
+      "report": "入試実践ののこりと、入試対策テストの２まで終了した。",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "小出・沼倉",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "1",
-      "homework": [],
+      "homework": [
+        "なし",
+        "次回過去問練習"
+      ],
       "prevEntry": {
         "content": "17エネルギー資源",
         "page": "",
@@ -2804,18 +2826,20 @@
       }
     },
     "2026-12-05|6:35～8:05|minami|minami_j1_A_eng|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "be動詞の過去形",
+      "page": "＃４６まで",
+      "report": "宿題の確認、不規則動詞の過去形、be動詞の過去形の導入と進めたが、ここまでが限界。申し訳ありません。単元テスト実施日の変更も検討する。",
       "recordingUrl": "",
       "teacher": "高山",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "－0.5",
       "note": "",
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "#44/45/47/48"
+      ],
       "prevEntry": {
         "content": "過去形",
         "page": "L5p35まで",
@@ -2835,9 +2859,9 @@
       }
     },
     "2026-12-05|6:35～8:05|minami|minami_j3_A_soc|5": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "生産と消費／流通の合理化",
+      "page": "マイクリアp164",
+      "report": "軽く復習をいれたら、次回は株式会社。",
       "recordingUrl": "",
       "teacher": "金城",
       "absence": "",
@@ -2846,7 +2870,9 @@
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "1",
-      "homework": [],
+      "homework": [
+        "マイクリアp163〇込み"
+      ],
       "prevEntry": {
         "content": "地方自治終了,消費生活",
         "page": "p150,p162",
@@ -2866,9 +2892,9 @@
       }
     },
     "2026-12-05|6:35～8:05|minami|minami_j3_S_sci|2": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "入試実践",
+      "page": "ｐ264-265.ｐ270",
+      "report": "入試実践ののこりと、入試対策テストの２まで終了した。",
       "recordingUrl": "",
       "teacher": "鈴木",
       "absence": "",
@@ -2877,7 +2903,10 @@
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "1",
-      "homework": [],
+      "homework": [
+        "なし",
+        "次回過去問練習"
+      ],
       "prevEntry": {
         "content": "17エネルギー資源",
         "page": "",
@@ -2899,16 +2928,18 @@
     "2026-12-05|8:25～9:55|hon|hon_j2_S_math|1": {
       "content": "単元テスト④",
       "page": "",
-      "report": "",
+      "report": "テストを実施。テスト後の解説では全体的にはよくできていた印象だった。",
       "recordingUrl": "",
       "teacher": "工藤",
-      "absence": "",
+      "absence": "山田・鈴木・斎藤",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "解き直し"
+      ],
       "prevEntry": {
         "content": "等式の変形・面積比",
         "page": "ｐ60、65、67、76～79",
@@ -2931,18 +2962,20 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-8065-bd02-efae9c4644d3"
     },
     "2026-12-05|8:25～9:55|hon|hon_j3_A_sci|7": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "エネルギー資源",
+      "page": "ｐ215-3まで",
+      "report": "エネルギー資源のところを最後まで行った。次回はｐ257～進める。",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "長尾",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "1",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "17エネルギー資源",
         "page": "ｐ211（10）まで",
@@ -2963,18 +2996,20 @@
       }
     },
     "2026-12-05|8:25～9:55|hon|hon_j3_S_soc|4": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "労働問題、需要と供給",
+      "page": "マイクリアp168",
+      "report": "均衡価格まで。ただ、次回もう一同需要曲線と供給曲線の復習は行うつもり。そこで曲線のシフトも伝える。",
       "recordingUrl": "",
       "teacher": "金城",
-      "absence": "",
+      "absence": "小出、沼倉",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "7日の月曜にまとめて"
+      ],
       "prevEntry": {
         "content": "流通・生産、株式会社",
         "page": "p165",
@@ -3009,9 +3044,9 @@
       "weekNum": ""
     },
     "2026-12-05|8:25～9:55|minami|minami_j3_A_sci|2": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "エネルギー資源",
+      "page": "ｐ215-3まで",
+      "report": "エネルギー資源のところを最後まで行った。次回はｐ257～進める。",
       "recordingUrl": "",
       "teacher": "鈴木",
       "absence": "",
@@ -3020,7 +3055,9 @@
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "1",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "17エネルギー資源",
         "page": "ｐ211（10）まで",
@@ -3041,9 +3078,9 @@
       }
     },
     "2026-12-05|8:25～9:55|minami|minami_j3_S_soc|5": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "労働問題、需要と供給",
+      "page": "マイクリアp168",
+      "report": "均衡価格まで。ただ、次回もう一同需要曲線と供給曲線の復習は行うつもり。そこで曲線のシフトも伝える。",
       "recordingUrl": "",
       "teacher": "金城",
       "absence": "",
@@ -3052,7 +3089,9 @@
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "1",
-      "homework": [],
+      "homework": [
+        "7日の月曜にまとめて"
+      ],
       "prevEntry": {
         "content": "流通・生産、株式会社",
         "page": "p165",
@@ -3222,21 +3261,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "地方自治終了,消費生活",
-        "page": "p150,p162",
+        "content": "生産と消費／流通の合理化",
+        "page": "マイクリアp164",
         "homework": [
-          "ドリルp100-101〇込み"
+          "マイクリアp163〇込み"
         ],
-        "report": "本日で地方終了。経済に入った。青木が消極的で心配になる。考えれば明らかに分かる問題をすぐ分かりませんと発言する。",
+        "report": "軽く復習をいれたら、次回は株式会社。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "ナシ",
+        "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
+        "sessionNumber": "46",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-11-30"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-07|6:35～8:05|hon|hon_j3_S_sci|7": {
@@ -3253,21 +3292,22 @@
       "weekNum": "2",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "",
+        "content": "入試実践",
+        "page": "ｐ264-265.ｐ270",
         "homework": [
-          "なし"
+          "なし",
+          "次回過去問練習"
         ],
-        "report": "エネルギー資源・自然環境・科学技術のところを学習した。",
+        "report": "入試実践ののこりと、入試対策テストの２まで終了した。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "近藤",
-        "curriculumProgress": "",
+        "absence": "小出・沼倉",
+        "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-07|6:35～8:05|minami|minami_j1_S_math|1": {
@@ -3347,21 +3387,21 @@
       "weekNum": "2",
       "homework": [],
       "prevEntry": {
-        "content": "地方自治終了,消費生活",
-        "page": "p150,p162",
+        "content": "生産と消費／流通の合理化",
+        "page": "マイクリアp164",
         "homework": [
-          "ドリルp100-101〇込み"
+          "マイクリアp163〇込み"
         ],
-        "report": "本日で地方終了。経済に入った。青木が消極的で心配になる。考えれば明らかに分かる問題をすぐ分かりませんと発言する。",
+        "report": "軽く復習をいれたら、次回は株式会社。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-07|6:35～8:05|minami|minami_j3_S_sci|2": {
@@ -3378,21 +3418,22 @@
       "weekNum": "2",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "",
+        "content": "入試実践",
+        "page": "ｐ264-265.ｐ270",
         "homework": [
-          "なし"
+          "なし",
+          "次回過去問練習"
         ],
-        "report": "エネルギー資源・自然環境・科学技術のところを学習した。",
+        "report": "入試実践ののこりと、入試対策テストの２まで終了した。",
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-07|8:25～9:55|hon|hon_j2_A_eng|1": {
@@ -3473,22 +3514,21 @@
       "weekNum": "2",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "ｐ211（10）まで",
+        "content": "エネルギー資源",
+        "page": "ｐ215-3まで",
         "homework": [
-          "ドリルｐ106",
-          "できる人"
+          "なし"
         ],
-        "report": "金星の見え方から、エネルギー資源の途中まで進んだ。時価もこの続きから行う。",
+        "report": "エネルギー資源のところを最後まで行った。次回はｐ257～進める。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "平居",
-        "curriculumProgress": "＋0.5",
+        "absence": "長尾",
+        "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-07|8:25～9:55|hon|hon_j3_S_soc|4": {
@@ -3505,22 +3545,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "流通・生産、株式会社",
-        "page": "p165",
+        "content": "労働問題、需要と供給",
+        "page": "マイクリアp168",
         "homework": [
-          "ドリルp102-104〇込み",
-          "マイクリアp166〇込み"
+          "7日の月曜にまとめて"
         ],
-        "report": "株式会社まで終了。次回、p167-168の演習を扱ったら次の単元へ。",
+        "report": "均衡価格まで。ただ、次回もう一同需要曲線と供給曲線の復習は行うつもり。そこで曲線のシフトも伝える。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "",
+        "absence": "小出、沼倉",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
+        "sessionNumber": "46",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-11-30"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-07|8:25～9:55|minami|minami_j2_B_math|1": {
@@ -3600,22 +3639,21 @@
       "weekNum": "2",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "ｐ211（10）まで",
+        "content": "エネルギー資源",
+        "page": "ｐ215-3まで",
         "homework": [
-          "ドリルｐ106",
-          "できる人"
+          "なし"
         ],
-        "report": "金星の見え方から、エネルギー資源の途中まで進んだ。時価もこの続きから行う。",
+        "report": "エネルギー資源のところを最後まで行った。次回はｐ257～進める。",
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-07|8:25～9:55|minami|minami_j3_S_soc|5": {
@@ -3632,22 +3670,21 @@
       "weekNum": "2",
       "homework": [],
       "prevEntry": {
-        "content": "流通・生産、株式会社",
-        "page": "p165",
+        "content": "労働問題、需要と供給",
+        "page": "マイクリアp168",
         "homework": [
-          "ドリルp102-104〇込み",
-          "マイクリアp166〇込み"
+          "7日の月曜にまとめて"
         ],
-        "report": "株式会社まで終了。次回、p167-168の演習を扱ったら次の単元へ。",
+        "report": "均衡価格まで。ただ、次回もう一同需要曲線と供給曲線の復習は行うつもり。そこで曲線のシフトも伝える。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-08|4:55～6:15|hon|hon_e4_A_jp|2": {
@@ -4131,22 +4168,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "三平方の定理①②",
-        "page": "ｐ56まで",
+        "content": "三平方ｐ62",
+        "page": "要点４例１と＃80",
         "homework": [
-          "p56",
-          "ｐ53（解きなおし）"
+          "ｐ57"
         ],
-        "report": "要点３に入ろうとしたが、集中力を使い果たした子が何名か見受けられたので、要点②までにした。一応、宮本がかなり怪しいくらいで、大丈夫そうにみえる。そして、宿題に関してだがブイ、堀口、長山は宿題を忘れ来たので、少し叱った。計算はなかなか小尾が厳しい。もうしばらく続ける必要がある。",
+        "report": "三平方の空間図形の例１円すいと＃80までを終了。例２はまだやっていない。",
         "recordingUrl": "",
-        "teacher": "治彦",
-        "absence": "韮塚",
-        "curriculumProgress": "±0",
+        "teacher": "鈴木",
+        "absence": "田中・長尾",
+        "curriculumProgress": "＋1",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-01"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-08|8:25～9:55|minami|minami_j3_S_math|2": {
@@ -4323,21 +4359,22 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "不規則動詞の過去形",
-        "page": "#４３まで",
+        "content": "過去形③／was,were",
+        "page": "#51②まで",
         "homework": [
-          "#４４，４５"
+          "#51③、＃52",
+          "HWG　UNIT６、道案内復習"
         ],
-        "report": "今回は不規則動詞の過去形を扱った。初めに覚えさせてテストをしたが、福士以外は完璧に出来ていた。その後の演習では全体的にだいぶ時制の区別、特に三単現も区別がつくようになっていた。",
+        "report": "不規則動詞はそこそこよくできていた。続いてwas,wereの導入。単数はwas,複数はwere,例外がyouで伝えたところ、特に大きな間違いはなかった。疑問文、否定文は、現在形の文操作を復習してからの導入。岩本のみ文操作でミスをしてしまっていた。",
         "recordingUrl": "",
-        "teacher": "岩本",
-        "absence": "なし",
+        "teacher": "金子",
+        "absence": "関谷、青木、姜山、高橋",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "44",
+        "sessionNumber": "45",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "2",
+        "date": "2026-12-05"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-8015-bdaf-e7f4c265baf0"
@@ -4420,21 +4457,21 @@
       "weekNum": "2",
       "homework": [],
       "prevEntry": {
-        "content": "おうぎ形の弧と面積",
-        "page": "ｐ64",
+        "content": "章の問題",
+        "page": "ｐ75要点24まで",
         "homework": [
-          "ｐ65（ｐ67）"
+          "ｐ77"
         ],
-        "report": "おうぎ形の弧や面積、中心角を求めるところ練習した。本日は、初めに園田をしかった。",
+        "report": "まとめ問題を練習した。小原・古山は遅刻で入ってきた。",
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "44",
+        "sessionNumber": "特",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "特",
+        "date": "2026-12-05"
       }
     },
     "2026-12-09|6:35～8:05|minami|minami_j1_B_math|2": {
@@ -5709,21 +5746,21 @@
       "weekNum": "2",
       "homework": [],
       "prevEntry": {
-        "content": "平行四辺形",
-        "page": "p32まで",
+        "content": "まとめ",
+        "page": "",
         "homework": [
-          "なし"
+          "テスト勉強"
         ],
-        "report": "三角形の終了後、平行四辺形に入った。＃３４の証明のところまでで終了。早くできたものはｐ33もやらせた。明日はｐ33～進めてください。",
+        "report": "三角形と四角形のP2～プリントを用意して進めていった。",
         "recordingUrl": "",
-        "teacher": "鈴木",
+        "teacher": "工藤",
         "absence": "塩原",
-        "curriculumProgress": "＋1",
+        "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "47",
+        "sessionNumber": "特",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "特",
+        "date": "2026-12-05"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-800a-90e3-e16682a7c508"
@@ -5744,11 +5781,13 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "解き直し"
+        ],
+        "report": "テストを実施。テスト後の解説では全体的にはよくできていた印象だった。",
         "recordingUrl": "",
         "teacher": "工藤",
-        "absence": "",
+        "absence": "山田・鈴木・斎藤",
         "curriculumProgress": "",
         "note": "",
         "sessionNumber": "48",
@@ -5802,21 +5841,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "過去形",
-        "page": "L5p35まで",
+        "content": "be動詞の過去形",
+        "page": "＃４６まで",
         "homework": [
-          "L5#36から38"
+          "#44/45/47/48"
         ],
-        "report": "宿題個所のDilyLifeの英作部分はまたテキストを伏せて答えさせたが、定着が悪い。何度もやらせ、ここで時間を使った。その後過去形の続き。不規則動詞p35は時間を与え覚えさせ、テキストを伏せて答えさせた。明日が単テ前の最後だから欠席しないように、仮に欠席なら絶対に録画を見よと伝えた。",
+        "report": "宿題の確認、不規則動詞の過去形、be動詞の過去形の導入と進めたが、ここまでが限界。申し訳ありません。単元テスト実施日の変更も検討する。",
         "recordingUrl": "",
-        "teacher": "真下",
-        "absence": "狩野",
-        "curriculumProgress": "－1.5",
+        "teacher": "高山",
+        "absence": "なし",
+        "curriculumProgress": "－0.5",
         "note": "",
-        "sessionNumber": "45",
+        "sessionNumber": "46",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-05"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-8085-ab9c-cc048a171427"
@@ -5930,19 +5969,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "単元テスト④",
-        "page": "",
-        "homework": [],
-        "report": "",
+        "content": "３平面図形への利用",
+        "page": "P83＃15まで",
+        "homework": [
+          "＃10，11"
+        ],
+        "report": "余裕があったのでゆっくり丁寧に進めた。山本が遅れをとる場面があったが基本的には皆大丈夫そう。",
         "recordingUrl": "",
-        "teacher": "鈴木",
-        "absence": "",
-        "curriculumProgress": "",
+        "teacher": "工藤",
+        "absence": "大嶋・宮田",
+        "curriculumProgress": "＋0.3",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-11|8:25～9:55|hon|hon_j3_S_math|2": {
@@ -5959,22 +6000,22 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "角",
-        "page": "P34まで",
+        "content": "平面図形",
+        "page": "P45まで",
         "homework": [
-          "P36～45",
-          "（計算はP1～４まで終わらせておく。解き直しもしておく。→来週まで）"
+          "P46～65",
+          "計算P6～8／解き直し"
         ],
-        "report": "角のところを解説した後は、次回が明日だったので問題を解く時間とした。",
+        "report": "自習問題の解説まではできなかったが一応カリキュラム通りには進むことができた。",
         "recordingUrl": "",
         "teacher": "工藤",
         "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-11|8:25～9:55|minami|minami_j2_S_eng|2": {
@@ -6022,22 +6063,22 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "総合演習Ⅳ／長文Ⅵ／リスニング",
-        "page": "",
+        "content": "ＲＴ６お茶の水女子",
+        "page": "P36-37",
         "homework": [
-          "連語P149　英作文＃３",
-          "明日は14:55～授業があります。"
+          "黄色P148の#4",
+          "緑＃５"
         ],
-        "report": "文法演習の答え合わせから。髙橋は周りと比べてできていないので心配。長文の解説は後回しにして、後半はリスニングを行った。",
+        "report": "解釈しながら行った。女子・米倉・篠田・内田は全般的にできない。金子も力を落としている印象。永田が孤軍奮闘という具合だった。",
         "recordingUrl": "",
-        "teacher": "金子",
-        "absence": "なし",
-        "curriculumProgress": "－0.5",
-        "note": "",
-        "sessionNumber": "50",
+        "teacher": "高山",
+        "absence": "具志堅",
+        "curriculumProgress": "",
+        "note": "P36、37長文の解説からお願いします。その後のリスニングは終わっています。／金子",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-12|2:55～4:25|minami|minami_j3_S_eng|1": {
@@ -6054,22 +6095,22 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "総合演習Ⅳ／長文Ⅵ／リスニング",
-        "page": "",
+        "content": "ＲＴ６お茶の水女子",
+        "page": "P36-37",
         "homework": [
-          "連語P149　英作文＃３",
-          "明日は14:55～授業があります。"
+          "黄色P148の#4",
+          "緑＃５"
         ],
-        "report": "文法演習の答え合わせから。髙橋は周りと比べてできていないので心配。長文の解説は後回しにして、後半はリスニングを行った。",
+        "report": "解釈しながら行った。女子・米倉・篠田・内田は全般的にできない。金子も力を落としている印象。永田が孤軍奮闘という具合だった。",
         "recordingUrl": "",
-        "teacher": "金子",
-        "absence": "なし",
-        "curriculumProgress": "－0.5",
-        "note": "",
-        "sessionNumber": "50",
+        "teacher": "高山",
+        "absence": "具志堅",
+        "curriculumProgress": "",
+        "note": "P36、37長文の解説からお願いします。その後のリスニングは終わっています。／金子",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-12|4:45～6:15|hon|hon_j3_S_math|1": {
@@ -6086,22 +6127,22 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "角",
-        "page": "P34まで",
+        "content": "平面図形",
+        "page": "P45まで",
         "homework": [
-          "P36～45",
-          "（計算はP1～４まで終わらせておく。解き直しもしておく。→来週まで）"
+          "P46～65",
+          "計算P6～8／解き直し"
         ],
-        "report": "角のところを解説した後は、次回が明日だったので問題を解く時間とした。",
+        "report": "自習問題の解説まではできなかったが一応カリキュラム通りには進むことができた。",
         "recordingUrl": "",
         "teacher": "工藤",
         "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-12|4:45～6:15|minami|minami_j3_A_math|1": {
@@ -6211,21 +6252,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "地方自治終了,消費生活",
-        "page": "p150,p162",
+        "content": "生産と消費／流通の合理化",
+        "page": "マイクリアp164",
         "homework": [
-          "ドリルp100-101〇込み"
+          "マイクリアp163〇込み"
         ],
-        "report": "本日で地方終了。経済に入った。青木が消極的で心配になる。考えれば明らかに分かる問題をすぐ分かりませんと発言する。",
+        "report": "軽く復習をいれたら、次回は株式会社。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "ナシ",
+        "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
+        "sessionNumber": "46",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-11-30"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-12|6:35～8:05|hon|hon_j3_S_sci|1": {
@@ -6242,21 +6283,22 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "",
+        "content": "入試実践",
+        "page": "ｐ264-265.ｐ270",
         "homework": [
-          "なし"
+          "なし",
+          "次回過去問練習"
         ],
-        "report": "エネルギー資源・自然環境・科学技術のところを学習した。",
+        "report": "入試実践ののこりと、入試対策テストの２まで終了した。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "近藤",
-        "curriculumProgress": "",
+        "absence": "小出・沼倉",
+        "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80c0-9fa1-f4432e944c42"
@@ -6336,22 +6378,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "ｐ211（10）まで",
+        "content": "エネルギー資源",
+        "page": "ｐ215-3まで",
         "homework": [
-          "ドリルｐ106",
-          "できる人"
+          "なし"
         ],
-        "report": "金星の見え方から、エネルギー資源の途中まで進んだ。時価もこの続きから行う。",
+        "report": "エネルギー資源のところを最後まで行った。次回はｐ257～進める。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "平居",
-        "curriculumProgress": "＋0.5",
+        "absence": "長尾",
+        "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80a3-bd90-e45b4ddc08e8"
@@ -6370,22 +6411,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "流通・生産、株式会社",
-        "page": "p165",
+        "content": "労働問題、需要と供給",
+        "page": "マイクリアp168",
         "homework": [
-          "ドリルp102-104〇込み",
-          "マイクリアp166〇込み"
+          "7日の月曜にまとめて"
         ],
-        "report": "株式会社まで終了。次回、p167-168の演習を扱ったら次の単元へ。",
+        "report": "均衡価格まで。ただ、次回もう一同需要曲線と供給曲線の復習は行うつもり。そこで曲線のシフトも伝える。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "",
+        "absence": "小出、沼倉",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
+        "sessionNumber": "46",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-11-30"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-12|8:25～9:55|hon|hon_special_数学　　補講②|3": {
@@ -6699,21 +6739,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "地方自治終了,消費生活",
-        "page": "p150,p162",
+        "content": "生産と消費／流通の合理化",
+        "page": "マイクリアp164",
         "homework": [
-          "ドリルp100-101〇込み"
+          "マイクリアp163〇込み"
         ],
-        "report": "本日で地方終了。経済に入った。青木が消極的で心配になる。考えれば明らかに分かる問題をすぐ分かりませんと発言する。",
+        "report": "軽く復習をいれたら、次回は株式会社。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-14|6:35～8:05|minami|minami_j3_S_sci|1": {
@@ -6730,21 +6770,22 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "",
+        "content": "入試実践",
+        "page": "ｐ264-265.ｐ270",
         "homework": [
-          "なし"
+          "なし",
+          "次回過去問練習"
         ],
-        "report": "エネルギー資源・自然環境・科学技術のところを学習した。",
+        "report": "入試実践ののこりと、入試対策テストの２まで終了した。",
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-8092-88d4-c71d43d4a914"
@@ -6826,22 +6867,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "ｐ211（10）まで",
+        "content": "エネルギー資源",
+        "page": "ｐ215-3まで",
         "homework": [
-          "ドリルｐ106",
-          "できる人"
+          "なし"
         ],
-        "report": "金星の見え方から、エネルギー資源の途中まで進んだ。時価もこの続きから行う。",
+        "report": "エネルギー資源のところを最後まで行った。次回はｐ257～進める。",
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80ad-a2bc-fa59a54afbbc"
@@ -6860,22 +6900,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "流通・生産、株式会社",
-        "page": "p165",
+        "content": "労働問題、需要と供給",
+        "page": "マイクリアp168",
         "homework": [
-          "ドリルp102-104〇込み",
-          "マイクリアp166〇込み"
+          "7日の月曜にまとめて"
         ],
-        "report": "株式会社まで終了。次回、p167-168の演習を扱ったら次の単元へ。",
+        "report": "均衡価格まで。ただ、次回もう一同需要曲線と供給曲線の復習は行うつもり。そこで曲線のシフトも伝える。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-15|4:55～6:15|hon|hon_e4_A_jp|2": {
@@ -7304,22 +7343,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "三平方の定理①②",
-        "page": "ｐ56まで",
+        "content": "三平方ｐ62",
+        "page": "要点４例１と＃80",
         "homework": [
-          "p56",
-          "ｐ53（解きなおし）"
+          "ｐ57"
         ],
-        "report": "要点３に入ろうとしたが、集中力を使い果たした子が何名か見受けられたので、要点②までにした。一応、宮本がかなり怪しいくらいで、大丈夫そうにみえる。そして、宿題に関してだがブイ、堀口、長山は宿題を忘れ来たので、少し叱った。計算はなかなか小尾が厳しい。もうしばらく続ける必要がある。",
+        "report": "三平方の空間図形の例１円すいと＃80までを終了。例２はまだやっていない。",
         "recordingUrl": "",
-        "teacher": "治彦",
-        "absence": "韮塚",
-        "curriculumProgress": "±0",
+        "teacher": "鈴木",
+        "absence": "田中・長尾",
+        "curriculumProgress": "＋1",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-01"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-15|8:25～9:55|minami|minami_j3_S_math|2": {
@@ -7399,22 +7437,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "三平方の定理①②",
-        "page": "ｐ56まで",
+        "content": "三平方ｐ62",
+        "page": "要点４例１と＃80",
         "homework": [
-          "p56",
-          "ｐ53（解きなおし）"
+          "ｐ57"
         ],
-        "report": "要点３に入ろうとしたが、集中力を使い果たした子が何名か見受けられたので、要点②までにした。一応、宮本がかなり怪しいくらいで、大丈夫そうにみえる。そして、宿題に関してだがブイ、堀口、長山は宿題を忘れ来たので、少し叱った。計算はなかなか小尾が厳しい。もうしばらく続ける必要がある。",
+        "report": "三平方の空間図形の例１円すいと＃80までを終了。例２はまだやっていない。",
         "recordingUrl": "",
-        "teacher": "治彦",
-        "absence": "韮塚",
-        "curriculumProgress": "±0",
+        "teacher": "鈴木",
+        "absence": "田中・長尾",
+        "curriculumProgress": "＋1",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-01"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-16|4:55～6:15|hon|hon_e5_A_jp|3": {
@@ -7650,21 +7687,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "おうぎ形の弧と面積",
-        "page": "ｐ64",
+        "content": "章の問題",
+        "page": "ｐ75要点24まで",
         "homework": [
-          "ｐ65（ｐ67）"
+          "ｐ77"
         ],
-        "report": "おうぎ形の弧や面積、中心角を求めるところ練習した。本日は、初めに園田をしかった。",
+        "report": "まとめ問題を練習した。小原・古山は遅刻で入ってきた。",
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "44",
+        "sessionNumber": "特",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "特",
+        "date": "2026-12-05"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80a1-a8b0-df4dab365e75"
@@ -8812,11 +8849,13 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "解き直し"
+        ],
+        "report": "テストを実施。テスト後の解説では全体的にはよくできていた印象だった。",
         "recordingUrl": "",
         "teacher": "工藤",
-        "absence": "",
+        "absence": "山田・鈴木・斎藤",
         "curriculumProgress": "",
         "note": "",
         "sessionNumber": "48",
@@ -8994,19 +9033,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "単元テスト④",
-        "page": "",
-        "homework": [],
-        "report": "",
+        "content": "３平面図形への利用",
+        "page": "P83＃15まで",
+        "homework": [
+          "＃10，11"
+        ],
+        "report": "余裕があったのでゆっくり丁寧に進めた。山本が遅れをとる場面があったが基本的には皆大丈夫そう。",
         "recordingUrl": "",
-        "teacher": "鈴木",
-        "absence": "",
-        "curriculumProgress": "",
+        "teacher": "工藤",
+        "absence": "大嶋・宮田",
+        "curriculumProgress": "＋0.3",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-18|8:25～9:55|hon|hon_j3_S_math|2": {
@@ -9023,22 +9064,22 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "角",
-        "page": "P34まで",
+        "content": "平面図形",
+        "page": "P45まで",
         "homework": [
-          "P36～45",
-          "（計算はP1～４まで終わらせておく。解き直しもしておく。→来週まで）"
+          "P46～65",
+          "計算P6～8／解き直し"
         ],
-        "report": "角のところを解説した後は、次回が明日だったので問題を解く時間とした。",
+        "report": "自習問題の解説まではできなかったが一応カリキュラム通りには進むことができた。",
         "recordingUrl": "",
         "teacher": "工藤",
         "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-18|8:25～9:55|minami|minami_j2_S_eng|2": {
@@ -9088,22 +9129,22 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "総合演習Ⅳ／長文Ⅵ／リスニング",
-        "page": "",
+        "content": "ＲＴ６お茶の水女子",
+        "page": "P36-37",
         "homework": [
-          "連語P149　英作文＃３",
-          "明日は14:55～授業があります。"
+          "黄色P148の#4",
+          "緑＃５"
         ],
-        "report": "文法演習の答え合わせから。髙橋は周りと比べてできていないので心配。長文の解説は後回しにして、後半はリスニングを行った。",
+        "report": "解釈しながら行った。女子・米倉・篠田・内田は全般的にできない。金子も力を落としている印象。永田が孤軍奮闘という具合だった。",
         "recordingUrl": "",
-        "teacher": "金子",
-        "absence": "なし",
-        "curriculumProgress": "－0.5",
-        "note": "",
-        "sessionNumber": "50",
+        "teacher": "高山",
+        "absence": "具志堅",
+        "curriculumProgress": "",
+        "note": "P36、37長文の解説からお願いします。その後のリスニングは終わっています。／金子",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-19|2:55～4:25|hon|hon_j3_B_math|1": {
@@ -9354,19 +9395,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "単元テスト④",
-        "page": "",
-        "homework": [],
-        "report": "",
+        "content": "３平面図形への利用",
+        "page": "P83＃15まで",
+        "homework": [
+          "＃10，11"
+        ],
+        "report": "余裕があったのでゆっくり丁寧に進めた。山本が遅れをとる場面があったが基本的には皆大丈夫そう。",
         "recordingUrl": "",
-        "teacher": "鈴木",
-        "absence": "",
-        "curriculumProgress": "",
+        "teacher": "工藤",
+        "absence": "大嶋・宮田",
+        "curriculumProgress": "＋0.3",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-19|6:35～8:05|minami|minami_j1_A_math|2": {
@@ -9443,19 +9486,21 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "単元テスト④",
-        "page": "",
-        "homework": [],
-        "report": "",
+        "content": "３平面図形への利用",
+        "page": "P83＃15まで",
+        "homework": [
+          "＃10，11"
+        ],
+        "report": "余裕があったのでゆっくり丁寧に進めた。山本が遅れをとる場面があったが基本的には皆大丈夫そう。",
         "recordingUrl": "",
-        "teacher": "鈴木",
-        "absence": "",
-        "curriculumProgress": "",
+        "teacher": "工藤",
+        "absence": "大嶋・宮田",
+        "curriculumProgress": "＋0.3",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-19|8:25～9:55|hon|hon_special_英語　　補講③|2": {
@@ -9720,21 +9765,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "地方自治終了,消費生活",
-        "page": "p150,p162",
+        "content": "生産と消費／流通の合理化",
+        "page": "マイクリアp164",
         "homework": [
-          "ドリルp100-101〇込み"
+          "マイクリアp163〇込み"
         ],
-        "report": "本日で地方終了。経済に入った。青木が消極的で心配になる。考えれば明らかに分かる問題をすぐ分かりませんと発言する。",
+        "report": "軽く復習をいれたら、次回は株式会社。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "ナシ",
+        "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
+        "sessionNumber": "46",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-11-30"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-21|6:35～8:05|hon|hon_j3_S_sci|7": {
@@ -9751,21 +9796,22 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "",
+        "content": "入試実践",
+        "page": "ｐ264-265.ｐ270",
         "homework": [
-          "なし"
+          "なし",
+          "次回過去問練習"
         ],
-        "report": "エネルギー資源・自然環境・科学技術のところを学習した。",
+        "report": "入試実践ののこりと、入試対策テストの２まで終了した。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "近藤",
-        "curriculumProgress": "",
+        "absence": "小出・沼倉",
+        "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-21|6:35～8:05|minami|minami_j1_S_math|1": {
@@ -9814,21 +9860,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "地方自治終了,消費生活",
-        "page": "p150,p162",
+        "content": "生産と消費／流通の合理化",
+        "page": "マイクリアp164",
         "homework": [
-          "ドリルp100-101〇込み"
+          "マイクリアp163〇込み"
         ],
-        "report": "本日で地方終了。経済に入った。青木が消極的で心配になる。考えれば明らかに分かる問題をすぐ分かりませんと発言する。",
+        "report": "軽く復習をいれたら、次回は株式会社。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-21|6:35～8:05|minami|minami_j3_S_sci|2": {
@@ -9845,21 +9891,22 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "",
+        "content": "入試実践",
+        "page": "ｐ264-265.ｐ270",
         "homework": [
-          "なし"
+          "なし",
+          "次回過去問練習"
         ],
-        "report": "エネルギー資源・自然環境・科学技術のところを学習した。",
+        "report": "入試実践ののこりと、入試対策テストの２まで終了した。",
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-21|8:25～9:55|hon|hon_j2_A_eng|1": {
@@ -9910,22 +9957,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "ｐ211（10）まで",
+        "content": "エネルギー資源",
+        "page": "ｐ215-3まで",
         "homework": [
-          "ドリルｐ106",
-          "できる人"
+          "なし"
         ],
-        "report": "金星の見え方から、エネルギー資源の途中まで進んだ。時価もこの続きから行う。",
+        "report": "エネルギー資源のところを最後まで行った。次回はｐ257～進める。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "平居",
-        "curriculumProgress": "＋0.5",
+        "absence": "長尾",
+        "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-21|8:25～9:55|hon|hon_j3_S_soc|4": {
@@ -9942,22 +9988,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "流通・生産、株式会社",
-        "page": "p165",
+        "content": "労働問題、需要と供給",
+        "page": "マイクリアp168",
         "homework": [
-          "ドリルp102-104〇込み",
-          "マイクリアp166〇込み"
+          "7日の月曜にまとめて"
         ],
-        "report": "株式会社まで終了。次回、p167-168の演習を扱ったら次の単元へ。",
+        "report": "均衡価格まで。ただ、次回もう一同需要曲線と供給曲線の復習は行うつもり。そこで曲線のシフトも伝える。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "",
+        "absence": "小出、沼倉",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
+        "sessionNumber": "46",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-11-30"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-21|8:25～9:55|minami|minami_j2_B_math|1": {
@@ -10003,22 +10048,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "ｐ211（10）まで",
+        "content": "エネルギー資源",
+        "page": "ｐ215-3まで",
         "homework": [
-          "ドリルｐ106",
-          "できる人"
+          "なし"
         ],
-        "report": "金星の見え方から、エネルギー資源の途中まで進んだ。時価もこの続きから行う。",
+        "report": "エネルギー資源のところを最後まで行った。次回はｐ257～進める。",
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-21|8:25～9:55|minami|minami_j3_S_soc|5": {
@@ -10035,22 +10079,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "流通・生産、株式会社",
-        "page": "p165",
+        "content": "労働問題、需要と供給",
+        "page": "マイクリアp168",
         "homework": [
-          "ドリルp102-104〇込み",
-          "マイクリアp166〇込み"
+          "7日の月曜にまとめて"
         ],
-        "report": "株式会社まで終了。次回、p167-168の演習を扱ったら次の単元へ。",
+        "report": "均衡価格まで。ただ、次回もう一同需要曲線と供給曲線の復習は行うつもり。そこで曲線のシフトも伝える。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-22|2:55～4:25|hon|hon_j3_B_eng|1": {
@@ -10584,22 +10627,21 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "三平方の定理①②",
-        "page": "ｐ56まで",
+        "content": "三平方ｐ62",
+        "page": "要点４例１と＃80",
         "homework": [
-          "p56",
-          "ｐ53（解きなおし）"
+          "ｐ57"
         ],
-        "report": "要点３に入ろうとしたが、集中力を使い果たした子が何名か見受けられたので、要点②までにした。一応、宮本がかなり怪しいくらいで、大丈夫そうにみえる。そして、宿題に関してだがブイ、堀口、長山は宿題を忘れ来たので、少し叱った。計算はなかなか小尾が厳しい。もうしばらく続ける必要がある。",
+        "report": "三平方の空間図形の例１円すいと＃80までを終了。例２はまだやっていない。",
         "recordingUrl": "",
-        "teacher": "治彦",
-        "absence": "韮塚",
-        "curriculumProgress": "±0",
+        "teacher": "鈴木",
+        "absence": "田中・長尾",
+        "curriculumProgress": "＋1",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-01"
+        "weekNum": "2",
+        "date": "2026-12-05"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80f3-a599-d24259ea9daa"
@@ -11363,22 +11405,22 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "総合演習Ⅳ／長文Ⅵ／リスニング",
-        "page": "",
+        "content": "ＲＴ６お茶の水女子",
+        "page": "P36-37",
         "homework": [
-          "連語P149　英作文＃３",
-          "明日は14:55～授業があります。"
+          "黄色P148の#4",
+          "緑＃５"
         ],
-        "report": "文法演習の答え合わせから。髙橋は周りと比べてできていないので心配。長文の解説は後回しにして、後半はリスニングを行った。",
+        "report": "解釈しながら行った。女子・米倉・篠田・内田は全般的にできない。金子も力を落としている印象。永田が孤軍奮闘という具合だった。",
         "recordingUrl": "",
-        "teacher": "金子",
-        "absence": "なし",
-        "curriculumProgress": "－0.5",
-        "note": "",
-        "sessionNumber": "50",
+        "teacher": "高山",
+        "absence": "具志堅",
+        "curriculumProgress": "",
+        "note": "P36、37長文の解説からお願いします。その後のリスニングは終わっています。／金子",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-05"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80c2-877b-cb9503e6e95e"
@@ -12293,11 +12335,13 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "解き直し"
+        ],
+        "report": "テストを実施。テスト後の解説では全体的にはよくできていた印象だった。",
         "recordingUrl": "",
         "teacher": "工藤",
-        "absence": "",
+        "absence": "山田・鈴木・斎藤",
         "curriculumProgress": "",
         "note": "",
         "sessionNumber": "48",
@@ -12469,19 +12513,21 @@
       "weekNum": "7",
       "homework": [],
       "prevEntry": {
-        "content": "単元テスト④",
-        "page": "",
-        "homework": [],
-        "report": "",
+        "content": "３平面図形への利用",
+        "page": "P83＃15まで",
+        "homework": [
+          "＃10，11"
+        ],
+        "report": "余裕があったのでゆっくり丁寧に進めた。山本が遅れをとる場面があったが基本的には皆大丈夫そう。",
         "recordingUrl": "",
-        "teacher": "鈴木",
-        "absence": "",
-        "curriculumProgress": "",
+        "teacher": "工藤",
+        "absence": "大嶋・宮田",
+        "curriculumProgress": "＋0.3",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-25|8:25～9:55|hon|hon_j3_S_math|2": {
@@ -12498,22 +12544,22 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "角",
-        "page": "P34まで",
+        "content": "平面図形",
+        "page": "P45まで",
         "homework": [
-          "P36～45",
-          "（計算はP1～４まで終わらせておく。解き直しもしておく。→来週まで）"
+          "P46～65",
+          "計算P6～8／解き直し"
         ],
-        "report": "角のところを解説した後は、次回が明日だったので問題を解く時間とした。",
+        "report": "自習問題の解説まではできなかったが一応カリキュラム通りには進むことができた。",
         "recordingUrl": "",
         "teacher": "工藤",
         "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-25|8:25～9:55|minami|minami_j2_S_eng|2": {
@@ -12588,19 +12634,21 @@
       "weekNum": "8",
       "homework": [],
       "prevEntry": {
-        "content": "単元テスト④",
-        "page": "",
-        "homework": [],
-        "report": "",
+        "content": "３平面図形への利用",
+        "page": "P83＃15まで",
+        "homework": [
+          "＃10，11"
+        ],
+        "report": "余裕があったのでゆっくり丁寧に進めた。山本が遅れをとる場面があったが基本的には皆大丈夫そう。",
         "recordingUrl": "",
-        "teacher": "鈴木",
-        "absence": "",
-        "curriculumProgress": "",
+        "teacher": "工藤",
+        "absence": "大嶋・宮田",
+        "curriculumProgress": "＋0.3",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-26|2:55～4:25|minami|minami_j3_B_eng|1": {
@@ -12707,22 +12755,22 @@
       "weekNum": "7",
       "homework": [],
       "prevEntry": {
-        "content": "角",
-        "page": "P34まで",
+        "content": "平面図形",
+        "page": "P45まで",
         "homework": [
-          "P36～45",
-          "（計算はP1～４まで終わらせておく。解き直しもしておく。→来週まで）"
+          "P46～65",
+          "計算P6～8／解き直し"
         ],
-        "report": "角のところを解説した後は、次回が明日だったので問題を解く時間とした。",
+        "report": "自習問題の解説まではできなかったが一応カリキュラム通りには進むことができた。",
         "recordingUrl": "",
         "teacher": "工藤",
         "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-26|4:45～6:15|minami|minami_j1_S_eng|1": {
@@ -12826,21 +12874,21 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "地方自治終了,消費生活",
-        "page": "p150,p162",
+        "content": "生産と消費／流通の合理化",
+        "page": "マイクリアp164",
         "homework": [
-          "ドリルp100-101〇込み"
+          "マイクリアp163〇込み"
         ],
-        "report": "本日で地方終了。経済に入った。青木が消極的で心配になる。考えれば明らかに分かる問題をすぐ分かりませんと発言する。",
+        "report": "軽く復習をいれたら、次回は株式会社。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "ナシ",
+        "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
+        "sessionNumber": "46",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-11-30"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-26|6:35～8:05|hon|hon_j3_S_sci|7": {
@@ -12857,21 +12905,22 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "",
+        "content": "入試実践",
+        "page": "ｐ264-265.ｐ270",
         "homework": [
-          "なし"
+          "なし",
+          "次回過去問練習"
         ],
-        "report": "エネルギー資源・自然環境・科学技術のところを学習した。",
+        "report": "入試実践ののこりと、入試対策テストの２まで終了した。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "近藤",
-        "curriculumProgress": "",
+        "absence": "小出・沼倉",
+        "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-26|6:35～8:05|minami|minami_j1_B_eng|1": {
@@ -12917,21 +12966,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "地方自治終了,消費生活",
-        "page": "p150,p162",
+        "content": "生産と消費／流通の合理化",
+        "page": "マイクリアp164",
         "homework": [
-          "ドリルp100-101〇込み"
+          "マイクリアp163〇込み"
         ],
-        "report": "本日で地方終了。経済に入った。青木が消極的で心配になる。考えれば明らかに分かる問題をすぐ分かりませんと発言する。",
+        "report": "軽く復習をいれたら、次回は株式会社。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-26|6:35～8:05|minami|minami_j3_S_sci|2": {
@@ -12948,21 +12997,22 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "",
+        "content": "入試実践",
+        "page": "ｐ264-265.ｐ270",
         "homework": [
-          "なし"
+          "なし",
+          "次回過去問練習"
         ],
-        "report": "エネルギー資源・自然環境・科学技術のところを学習した。",
+        "report": "入試実践ののこりと、入試対策テストの２まで終了した。",
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-26|8:25～9:55|hon|hon_j2_A_math|1": {
@@ -13008,22 +13058,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "ｐ211（10）まで",
+        "content": "エネルギー資源",
+        "page": "ｐ215-3まで",
         "homework": [
-          "ドリルｐ106",
-          "できる人"
+          "なし"
         ],
-        "report": "金星の見え方から、エネルギー資源の途中まで進んだ。時価もこの続きから行う。",
+        "report": "エネルギー資源のところを最後まで行った。次回はｐ257～進める。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "平居",
-        "curriculumProgress": "＋0.5",
+        "absence": "長尾",
+        "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-26|8:25～9:55|hon|hon_j3_S_soc|6": {
@@ -13040,22 +13089,21 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "流通・生産、株式会社",
-        "page": "p165",
+        "content": "労働問題、需要と供給",
+        "page": "マイクリアp168",
         "homework": [
-          "ドリルp102-104〇込み",
-          "マイクリアp166〇込み"
+          "7日の月曜にまとめて"
         ],
-        "report": "株式会社まで終了。次回、p167-168の演習を扱ったら次の単元へ。",
+        "report": "均衡価格まで。ただ、次回もう一同需要曲線と供給曲線の復習は行うつもり。そこで曲線のシフトも伝える。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "",
+        "absence": "小出、沼倉",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
+        "sessionNumber": "46",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-11-30"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-26|8:25～9:55|hon|hon_special_英語　　補講④|2": {
@@ -13086,22 +13134,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "ｐ211（10）まで",
+        "content": "エネルギー資源",
+        "page": "ｐ215-3まで",
         "homework": [
-          "ドリルｐ106",
-          "できる人"
+          "なし"
         ],
-        "report": "金星の見え方から、エネルギー資源の途中まで進んだ。時価もこの続きから行う。",
+        "report": "エネルギー資源のところを最後まで行った。次回はｐ257～進める。",
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-26|8:25～9:55|minami|minami_j3_S_soc|4": {
@@ -13118,22 +13165,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "流通・生産、株式会社",
-        "page": "p165",
+        "content": "労働問題、需要と供給",
+        "page": "マイクリアp168",
         "homework": [
-          "ドリルp102-104〇込み",
-          "マイクリアp166〇込み"
+          "7日の月曜にまとめて"
         ],
-        "report": "株式会社まで終了。次回、p167-168の演習を扱ったら次の単元へ。",
+        "report": "均衡価格まで。ただ、次回もう一同需要曲線と供給曲線の復習は行うつもり。そこで曲線のシフトも伝える。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-26|8:25～9:55|minami|minami_special_英語　　補講④|1": {
@@ -13373,21 +13419,21 @@
       "weekNum": "7",
       "homework": [],
       "prevEntry": {
-        "content": "地方自治終了,消費生活",
-        "page": "p150,p162",
+        "content": "生産と消費／流通の合理化",
+        "page": "マイクリアp164",
         "homework": [
-          "ドリルp100-101〇込み"
+          "マイクリアp163〇込み"
         ],
-        "report": "本日で地方終了。経済に入った。青木が消極的で心配になる。考えれば明らかに分かる問題をすぐ分かりませんと発言する。",
+        "report": "軽く復習をいれたら、次回は株式会社。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "ナシ",
+        "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
+        "sessionNumber": "46",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-11-30"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-28|6:35～8:05|hon|hon_j3_S_sci|7": {
@@ -13404,21 +13450,22 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "",
+        "content": "入試実践",
+        "page": "ｐ264-265.ｐ270",
         "homework": [
-          "なし"
+          "なし",
+          "次回過去問練習"
         ],
-        "report": "エネルギー資源・自然環境・科学技術のところを学習した。",
+        "report": "入試実践ののこりと、入試対策テストの２まで終了した。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "近藤",
-        "curriculumProgress": "",
+        "absence": "小出・沼倉",
+        "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-28|6:35～8:05|minami|minami_j1_S_math|1": {
@@ -13493,21 +13540,21 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "地方自治終了,消費生活",
-        "page": "p150,p162",
+        "content": "生産と消費／流通の合理化",
+        "page": "マイクリアp164",
         "homework": [
-          "ドリルp100-101〇込み"
+          "マイクリアp163〇込み"
         ],
-        "report": "本日で地方終了。経済に入った。青木が消極的で心配になる。考えれば明らかに分かる問題をすぐ分かりませんと発言する。",
+        "report": "軽く復習をいれたら、次回は株式会社。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-28|6:35～8:05|minami|minami_j3_S_sci|2": {
@@ -13524,21 +13571,22 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "",
+        "content": "入試実践",
+        "page": "ｐ264-265.ｐ270",
         "homework": [
-          "なし"
+          "なし",
+          "次回過去問練習"
         ],
-        "report": "エネルギー資源・自然環境・科学技術のところを学習した。",
+        "report": "入試実践ののこりと、入試対策テストの２まで終了した。",
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-28|8:25～9:55|hon|hon_j2_A_eng|1": {
@@ -13587,22 +13635,21 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "ｐ211（10）まで",
+        "content": "エネルギー資源",
+        "page": "ｐ215-3まで",
         "homework": [
-          "ドリルｐ106",
-          "できる人"
+          "なし"
         ],
-        "report": "金星の見え方から、エネルギー資源の途中まで進んだ。時価もこの続きから行う。",
+        "report": "エネルギー資源のところを最後まで行った。次回はｐ257～進める。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "平居",
-        "curriculumProgress": "＋0.5",
+        "absence": "長尾",
+        "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-28|8:25～9:55|hon|hon_j3_S_soc|4": {
@@ -13619,22 +13666,21 @@
       "weekNum": "7",
       "homework": [],
       "prevEntry": {
-        "content": "流通・生産、株式会社",
-        "page": "p165",
+        "content": "労働問題、需要と供給",
+        "page": "マイクリアp168",
         "homework": [
-          "ドリルp102-104〇込み",
-          "マイクリアp166〇込み"
+          "7日の月曜にまとめて"
         ],
-        "report": "株式会社まで終了。次回、p167-168の演習を扱ったら次の単元へ。",
+        "report": "均衡価格まで。ただ、次回もう一同需要曲線と供給曲線の復習は行うつもり。そこで曲線のシフトも伝える。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "",
+        "absence": "小出、沼倉",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
+        "sessionNumber": "46",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-11-30"
+        "weekNum": "2",
+        "date": "2026-12-05"
       }
     },
     "2026-12-28|8:25～9:55|minami|minami_j2_A_math|1": {
@@ -13680,22 +13726,21 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "17エネルギー資源",
-        "page": "ｐ211（10）まで",
+        "content": "エネルギー資源",
+        "page": "ｐ215-3まで",
         "homework": [
-          "ドリルｐ106",
-          "できる人"
+          "なし"
         ],
-        "report": "金星の見え方から、エネルギー資源の途中まで進んだ。時価もこの続きから行う。",
+        "report": "エネルギー資源のところを最後まで行った。次回はｐ257～進める。",
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     },
     "2026-12-28|8:25～9:55|minami|minami_j3_S_soc|5": {
@@ -13712,22 +13757,21 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "流通・生産、株式会社",
-        "page": "p165",
+        "content": "労働問題、需要と供給",
+        "page": "マイクリアp168",
         "homework": [
-          "ドリルp102-104〇込み",
-          "マイクリアp166〇込み"
+          "7日の月曜にまとめて"
         ],
-        "report": "株式会社まで終了。次回、p167-168の演習を扱ったら次の単元へ。",
+        "report": "均衡価格まで。ただ、次回もう一同需要曲線と供給曲線の復習は行うつもり。そこで曲線のシフトも伝える。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
-        "monthNum": "11",
-        "weekNum": "5",
-        "date": "2026-11-30"
+        "sessionNumber": "46",
+        "monthNum": "12",
+        "weekNum": "1",
+        "date": "2026-12-05"
       }
     }
   }
