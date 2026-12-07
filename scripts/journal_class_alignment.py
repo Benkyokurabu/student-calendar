@@ -49,6 +49,63 @@ def class_session_entries(sheet):
 def previous_class_sessions(sheet):
     return {k:entries[-1]['counter'] for k,entries in class_session_entries(sheet).items() if entries}
 
+
+def existing_month_slots(sheet, previous, classes):
+    """Plan a date update against the workbook's existing annual numbering."""
+    from collections import defaultdict
+    from export_by_grade_subject import _build_merged_slots, _GRAY_PLACEHOLDER
+
+    counters = _counter_rows(sheet)
+    order = ('S', 'A', 'B')
+    existing = class_session_entries(sheet)
+    prior = previous_class_sessions(previous) if previous is not None else {}
+    first = next((value for _, value in counters if isinstance(value, (int, float))), None)
+    starts = {}
+    for klass in order:
+        if not any(not event.special for event in classes[klass]):
+            continue
+        recorded = existing[klass][0]['counter'] if existing[klass] else None
+        expected = prior[klass] + 1 if klass in prior else (recorded or first)
+        if first is None or expected < first or (recorded is not None and recorded != expected):
+            raise ValueError(f'{klass}: existing first session {recorded}, expected {expected}')
+        starts[klass] = expected
+    offsets = {klass: int(start - first) for klass, start in starts.items()}
+    slots = _build_merged_slots(classes, list(order), offsets)
+    if len(slots) > len(counters):
+        raise ValueError('Schedule requires more lesson slots than the sheet contains')
+
+    existing_days = {klass: defaultdict(list) for klass in order}
+    planned_days = {klass: defaultdict(list) for klass in order}
+    next_session = dict(starts)
+    planned = []
+    for index, (left, counter) in enumerate(counters):
+        slot = slots[index] if index < len(slots) else {}
+        special = slot.get('_special', False)
+        if (counter == '特') != special:
+            raise ValueError(f'Column {left}: special lesson would change the existing layout')
+        events = {}
+        for klass, top in zip(order, (6, 26, 46)):
+            stored = sheet.cell(top + 5, left).value
+            if stored not in (None, ''):
+                existing_days[klass][(counter == '特', int(stored))].append(left)
+            event = slot.get(klass)
+            if event is _GRAY_PLACEHOLDER or event is None:
+                continue
+            if not special:
+                if counter != next_session[klass]:
+                    raise ValueError(f'{klass}: planned session {next_session[klass]} does not match column {left}')
+                next_session[klass] += 1
+            planned_days[klass][(special, int(event.day))].append(left)
+            events[klass] = event
+        planned.append((left, special, events))
+
+    for klass in order:
+        for lesson in existing_days[klass].keys() & planned_days[klass].keys():
+            if existing_days[klass][lesson] != planned_days[klass][lesson]:
+                raise ValueError(f'{klass}: existing lesson on day {lesson[1]} would move to a different column')
+    return planned
+
+
 def align_new_month(sheet,month,classes,explicit=None):
     from export_by_grade_subject import patch_counter_formulas
     from journal_slots import counter_address
