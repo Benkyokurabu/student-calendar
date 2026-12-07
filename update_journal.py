@@ -32,6 +32,7 @@
 from __future__ import annotations
 
 import argparse
+from datetime import date, timedelta
 import re
 import shutil
 import sys
@@ -45,7 +46,11 @@ try:
 except Exception:
     pass
 
-# export_by_grade_subject.py から、既に動いている読み取りロジックをそのまま使う
+# Use the same parser and slot planner as monthly creation. The legacy
+# exporter at the repository root does not support class carryovers.
+scripts = Path(__file__).resolve().parent / "scripts"
+if scripts.is_dir():
+    sys.path.insert(0, str(scripts))
 from export_by_grade_subject import (  # type: ignore
     GRADES,
     SUBJS,
@@ -54,10 +59,9 @@ from export_by_grade_subject import (  # type: ignore
     choose_target_sheets,
     collect_events,
     pick_schedule_in_same_folder,
-    _build_merged_slots,
-    mark_special_counters,
     write_class_label,
 )
+from journal_class_alignment import existing_month_slots
 
 ROW_STEP = 20
 FIRST_BLOCK_COL = 2
@@ -198,46 +202,26 @@ def update_main_workbook(path: Path, year: int, month: int, s_list: list, a_list
         wb.close()
         return False
 
-    total_slots = count_slots_in_sheet(ws)
+    prior_date = date(year, month, 1) - timedelta(days=1)
+    prior = find_month_sheet(wb, prior_date.year, prior_date.month)
     classes = {"S": s_list, "A": a_list, "B": b_list}
+    try:
+        planned = existing_month_slots(ws, prior, classes)
+    except ValueError as exc:
+        print(f"[要確認] 日誌の授業回を維持できないため更新保留: {path.name} / {ws.title} / {exc}")
+        wb.close()
+        return False
 
-    # _build_merged_slots で特スロット挿入を含む正しいスロット順を取得
-    merged_slots = _build_merged_slots(classes, CLASS_ORDER)
-
-    for si in range(total_slots):
-        col_left = FIRST_BLOCK_COL + BLOCK_WIDTH * si
-
-        # まず更新対象だけ全消し（本文は消さない）
+    for col_left, special, events in planned:
         for klass in CLASS_ORDER:
             top = BASE_TOP_MAIN + ROW_STEP * CLASS_INDEX[klass]
-            clear_update_fields(ws, top, col_left)
-            # ラベルもクリア
-            safe_write(ws, top + 1, col_left, "")
-
-        if si >= len(merged_slots):
-            continue
-
-        slot = merged_slots[si]
-        is_special = slot["_special"]
-
-        if is_special:
-            mark_special_counters(ws, col_left)
-
-        for klass in CLASS_ORDER:
-            top = BASE_TOP_MAIN + ROW_STEP * CLASS_INDEX[klass]
-            ev = slot.get(klass)
-
-            # ラベル書き込み
-            if ev is None:
-                label = ""
-            elif is_special:
-                label = "特"
+            event = events.get(klass)
+            if event is None:
+                write_class_label(ws, top, col_left, "")
+                clear_update_fields(ws, top, col_left)
             else:
-                label = klass
-            write_class_label(ws, top, col_left, label)
-
-            if ev is not None:
-                write_update_fields(ws, top, col_left, month, ev.day, ev.wday, ev.teacher or "")
+                write_class_label(ws, top, col_left, "特" if special else klass)
+                write_update_fields(ws, top, col_left, month, event.day, event.wday, event.teacher or "")
 
     backup_before_save(path)
     wb.save(path)
