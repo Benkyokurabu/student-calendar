@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-09T04:37:39.983520+09:00",
-  "matched": 86,
-  "missing": 346,
+  "generatedAt": "2026-12-09T20:11:54.869585+09:00",
+  "matched": 88,
+  "missing": 344,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -2000,6 +2000,54 @@
       "startOffsetMinutes": 6.7,
       "recordingDurationMinutes": 83.4,
       "lessonOverlapMinutes": 83.3
+    },
+    "2026-12-09|4:55～6:15|minami|minami_e4_A_arith|3": {
+      "url": "https://us06web.zoom.us/rec/play/Y1e8JSdTfpVsLammd0iorWk_o4-RIJdWGcAf34PYvitphXM_5HyOmTXSVayDHeSTJeeQtUUUwRvmO7Dy.gaRttNlUDSH8jWxO",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-09T17:01:44+09:00",
+      "meetingId": "3721287174",
+      "topic": "南校　第３教室のパーソナルミーティングルーム",
+      "date": "2026-12-09",
+      "time": "4:55～6:15",
+      "campus": "minami",
+      "room": "3",
+      "grade": "e4",
+      "class": "A",
+      "subject": "arith",
+      "label": "小４A 算数",
+      "teacher": "工藤",
+      "onlineLessonKey": "2026-12-09|4:55～6:15|e4|A|arith",
+      "recordingCampus": "minami",
+      "recordingRoom": "3",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 6.7,
+      "recordingDurationMinutes": 70.4,
+      "lessonOverlapMinutes": 70.4
+    },
+    "2026-12-09|4:55～6:15|minami|minami_e6_A_arith|1": {
+      "url": "",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-09T16:54:34+09:00",
+      "meetingId": "2921151272",
+      "topic": "南校　第１教室のパーソナルミーティングルーム",
+      "date": "2026-12-09",
+      "time": "4:55～6:15",
+      "campus": "minami",
+      "room": "1",
+      "grade": "e6",
+      "class": "A",
+      "subject": "arith",
+      "label": "小６A 算数",
+      "teacher": "森松",
+      "onlineLessonKey": "2026-12-09|4:55～6:15|e6|A|arith",
+      "recordingCampus": "minami",
+      "recordingRoom": "1",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": -0.4,
+      "recordingDurationMinutes": 76.1,
+      "lessonOverlapMinutes": 75.7,
+      "hidden": true,
+      "recordingPublicationKey": "2026-12-09|4:55～6:15|minami|minami_e6_A_arith|1"
     }
   }
 }
