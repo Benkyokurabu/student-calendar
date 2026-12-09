@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-09T05:26:42",
+  "generatedAt": "2026-12-09T12:40:28.485988+00:00",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "content": "詩、短歌",
@@ -10976,7 +10976,9 @@
         "monthNum": "12",
         "weekNum": "3",
         "date": "2026-12-16"
-      }
+      },
+      "hidden": true,
+      "recordingPublicationKey": "test:3e2f0120-80a7-80fb-979b-f7a074f01318"
     },
     "2026-12-23|4:55～6:15|minami|minami_e4_A_arith|3": {
       "content": "",
