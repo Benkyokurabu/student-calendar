@@ -8,7 +8,7 @@ const root=fileURLToPath(new URL('../',import.meta.url)),month='2026-11';
 const event=(ym=month)=>({date:ym+'-04',time:'4:55～6:15',campus:'minami',groupKey:'minami_e6_A_arith',grade:'e6',class:'A',subject:'arith',room:'1',teacher:'確認用職員'});
 const other=(ym=month)=>({...event(ym),time:'6:35～8:05',groupKey:'minami_j1_A_math',grade:'j1',subject:'math'});
 const key=ev=>[ev.date,ev.time,ev.campus,ev.groupKey,ev.room].join('|');
-const url='https://example.test/completed-video',corrected='https://example.test/corrected-video';
+const url='https://us02web.zoom.us/rec/play/completed-video',corrected='https://us02web.zoom.us/rec/play/corrected-video';
 const server=http.createServer(async(req,res)=>{
  try{const file=path.resolve(root,'.'+new URL(req.url,'http://local').pathname);if(!file.startsWith(root))throw Error('outside root');res.setHeader('Content-Type',path.extname(file)==='.js'?'text/javascript':'text/html');res.end(await fs.readFile(file));}
  catch{res.writeHead(404);res.end();}
@@ -18,7 +18,7 @@ const base=`http://127.0.0.1:${server.address().port}`,browser=await chromium.la
 try{
  for(const width of [390,1280])for(const scenario of ['completed','missing','wrong-date','wrong-time','wrong-class','legacy','processing','hidden','override-hidden','corrected','late']){
   const page=await browser.newPage({viewport:{width,height:950}}),errors=[];page.on('pageerror',error=>errors.push(error.message));
-  await page.context().route('https://example.test/**',route=>route.fulfill({contentType:'text/html',body:'<title>Recording destination</title>'}));
+  await page.context().route('https://us02web.zoom.us/rec/play/**',route=>route.fulfill({contentType:'text/html',body:'<title>Recording destination</title>'}));
   await page.clock.install({time:new Date('2026-11-04T12:00:00+09:00')});
   let available=scenario!=='late';
   await page.route('**/*',async route=>{

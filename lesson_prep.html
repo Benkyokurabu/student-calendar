@@ -976,7 +976,7 @@ function render() {
     const journalLink = journalLinkForLesson(ev);
     const recordingUrl = recording?.recordingCompleted === true ? zoomRecordingLink(recording.url) : "";
     const recordingStatus = recordingUrl
-      ? `<a class="recording-available" data-recording-available href="${escAttr(recordingUrl)}" target="_blank" rel="noopener noreferrer">録画を確認する</a>` : '';
+      ? `<a class="recording-available" data-recording-available href="${escAttr(recordingUrl)}" target="_blank" rel="noopener noreferrer">動画を見る</a>` : '';
     const recordingButton = recording ? `<button type="button" class="btn-copy-recording" data-url="${escAttr(recording.url)}">録画URLをコピー</button>` : "";
 
     html += `
