@@ -1,4 +1,4 @@
-name: Read two December lesson journal slots
+name: Read previous journal slots for today
 on:
   workflow_dispatch:
     inputs:
@@ -26,7 +26,7 @@ jobs:
             sudo apt-get update -qq
             sudo apt-get install -y -qq rclone
           fi
-      - name: Read the official schedule and the two matching journal slots
+      - name: Read the official schedule and the matching journal slots
         env:
           RCLONE_CONF_B64: ${{ secrets.RCLONE_CONF_B64 }}
         run: |
@@ -36,7 +36,7 @@ jobs:
           trap 'rm -f "$RCLONE_CONFIG" "$RUNNER_TEMP/lesson-source.json"' EXIT
           printf '%s' "$RCLONE_CONF_B64" | base64 -d > "$RCLONE_CONFIG"
           unset RCLONE_CONF_B64
-          python scripts/read_two_december_journal_slots.py
+          python scripts/read_all_previous_december_slots.py
           node --input-type=module <<'JS'
           import { constants, createCipheriv, publicEncrypt, randomBytes } from 'node:crypto';
           import { readFileSync, writeFileSync } from 'node:fs';

@@ -1,0 +1,77 @@
+[
+  {
+    "group": "minami_j3_S_eng",
+    "previous": "2026-12-11|8:25～9:55|minami|minami_j3_S_eng|1",
+    "today": "2026-12-12|2:55～4:25|minami|minami_j3_S_eng|1"
+  },
+  {
+    "group": "minami_j3_A_math",
+    "previous": "2026-12-09|6:35～8:05|minami|minami_j3_A_math|1",
+    "today": "2026-12-12|4:45～6:15|minami|minami_j3_A_math|1"
+  },
+  {
+    "group": "hon_j3_S_math",
+    "previous": "2026-12-11|8:25～9:55|hon|hon_j3_S_math|2",
+    "today": "2026-12-12|4:45～6:15|hon|hon_j3_S_math|1"
+  },
+  {
+    "group": "minami_special_英語　　補講②",
+    "previous": "2026-11-13|8:25～9:55|minami|minami_special_英語　　補講②|3",
+    "today": "2026-12-12|4:55～6:15|minami|minami_special_英語　　補講②|2"
+  },
+  {
+    "group": "hon_special_英語　　補講②",
+    "previous": "2026-11-10|8:25～9:55|hon|hon_special_英語　　補講②|2",
+    "today": "2026-12-12|4:55～6:15|hon|hon_special_英語　　補講②|2"
+  },
+  {
+    "group": "hon_j1_B_eng",
+    "previous": "2026-12-09|6:35～8:05|hon|hon_j1_B_eng|2",
+    "today": "2026-12-12|6:35～8:05|hon|hon_j1_B_eng|3"
+  },
+  {
+    "group": "minami_j1_B_math",
+    "previous": "2026-12-09|6:35～8:05|minami|minami_j1_B_math|2",
+    "today": "2026-12-12|6:35～8:05|minami|minami_j1_B_math|2"
+  },
+  {
+    "group": "minami_j3_A_eng",
+    "previous": "2026-12-10|8:25～9:55|minami|minami_j3_A_eng|1",
+    "today": "2026-12-12|6:35～8:05|minami|minami_j3_A_eng|1"
+  },
+  {
+    "group": "hon_j3_A_soc",
+    "previous": "2026-12-07|6:35～8:05|hon|hon_j3_A_soc|4",
+    "today": "2026-12-12|6:35～8:05|hon|hon_j3_A_soc|2"
+  },
+  {
+    "group": "hon_j3_S_sci",
+    "previous": "2026-12-07|6:35～8:05|hon|hon_j3_S_sci|7",
+    "today": "2026-12-12|6:35～8:05|hon|hon_j3_S_sci|1"
+  },
+  {
+    "group": "minami_special_数学　　補講②",
+    "previous": "2026-11-09|8:25～9:55|minami|minami_special_数学　　補講②|1",
+    "today": "2026-12-12|8:25～9:55|minami|minami_special_数学　　補講②|2"
+  },
+  {
+    "group": "hon_special_数学　　補講②",
+    "previous": "2026-11-12|8:25～9:55|hon|hon_special_数学　　補講②|4",
+    "today": "2026-12-12|8:25～9:55|hon|hon_special_数学　　補講②|3"
+  },
+  {
+    "group": "minami_j3_A_eng",
+    "previous": "2026-12-10|8:25～9:55|minami|minami_j3_A_eng|1",
+    "today": "2026-12-12|8:25～9:55|minami|minami_j3_A_eng|1"
+  },
+  {
+    "group": "hon_j3_A_sci",
+    "previous": "2026-12-07|8:25～9:55|hon|hon_j3_A_sci|7",
+    "today": "2026-12-12|8:25～9:55|hon|hon_j3_A_sci|2"
+  },
+  {
+    "group": "hon_j3_S_soc",
+    "previous": "2026-12-07|8:25～9:55|hon|hon_j3_S_soc|4",
+    "today": "2026-12-12|8:25～9:55|hon|hon_j3_S_soc|1"
+  }
+]
