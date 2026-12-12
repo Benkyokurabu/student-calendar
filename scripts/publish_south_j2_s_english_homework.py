@@ -65,10 +65,12 @@ def exact_workbook_homework(repo):
     return homework
 
 
-def apply(repo, homework):
-    file = repo / FILE
+def apply(repo, homework, journal_name):
+    file = repo / journal_name
     original = load_json(file)
     entries = original["entries"]
+    if journal_name == "journal_latest.json" and KEY not in entries:
+        return
     if KEY not in entries or not isinstance(entries[KEY].get("homework"), list):
         raise ValueError("published_lesson_missing")
     prior = entries[KEY]["homework"]
@@ -88,7 +90,10 @@ def apply(repo, homework):
 if __name__ == "__main__":
     try:
         repo = Path(sys.argv[1]).resolve()
-        apply(repo, exact_workbook_homework(repo))
+        homework = exact_workbook_homework(repo)
+        for journal_name in (FILE, "journal_latest.json"):
+            if (repo / journal_name).is_file():
+                apply(repo, homework, journal_name)
     except ValueError as error:
         code = str(error)
         print(json.dumps({"phase":"target_not_staged", "code":code if code.isascii() and code.replace("_","").isalnum() else "unverified"}))

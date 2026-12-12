@@ -59,23 +59,24 @@ jobs:
             printf '{"phase":"already_current","originalsWritten":0,"published":false}\n'
             exit 0
           fi
-          test "$(git diff --name-only)" = 'journal_2026-12.json'
+          test -z "$(git diff --name-only | grep -v -E '^journal_(2026-12|latest)[.]json$' || true)"
           python - <<'PY'
           import json, subprocess
           from pathlib import Path
-          name = 'journal_2026-12.json'
           key = '2026-12-04|8:25～9:55|minami|minami_j2_S_eng|2'
-          before = json.loads(subprocess.check_output(['git','show',f'HEAD:{name}']))
-          after = json.loads(Path(name).read_bytes())
-          old = before['entries'][key].pop('homework')
-          approved = after['entries'][key].pop('homework')
-          assert before == after and approved == [*old, '#44,45②,47から49']
+          for name in subprocess.check_output(['git','diff','--name-only'],text=True).splitlines():
+              assert name in {'journal_2026-12.json','journal_latest.json'}
+              before = json.loads(subprocess.check_output(['git','show',f'HEAD:{name}']))
+              after = json.loads(Path(name).read_bytes())
+              old = before['entries'][key].pop('homework')
+              approved = after['entries'][key].pop('homework')
+              assert before == after and approved == [*old, '#44,45②,47から49']
           print(json.dumps({'phase':'target_scope_confirmed','changedLessons':1,'changedFields':['homework'],'originalsWritten':0,'published':False}))
           PY
           git diff --check
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- journal_2026-12.json
+          git add -u -- journal_2026-12.json journal_latest.json
           git commit -m 'Publish the journal-confirmed December 4 South J2 S English assignment'
           git push origin HEAD:refs/heads/g10-live-20261120
           printf '{"phase":"published","changedLessons":1,"originalsWritten":0,"published":true}\n'
