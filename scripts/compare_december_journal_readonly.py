@@ -113,9 +113,19 @@ def run(root, month):
     unresolved = Counter()
     conflicts = []
     empty_public_fields = []
+    missing_homework_lines = []
     equal = 0
     for key in current.keys() & candidate.keys():
         changed_fields = [field for field in fields if current[key].get(field) != candidate[key].get(field)]
+        if "homework" in changed_fields and key in approved_keys and key in tracked_by_key and tracked_by_key[key]["date"] <= local_today:
+            before_homework = current[key].get("homework") or []
+            source_homework = candidate[key].get("homework") or []
+            safe = safely_approved_fields({name: candidate[key].get(name) for name in fields}, {})
+            if isinstance(before_homework,list) and isinstance(source_homework,list) and safe.get("homework") == source_homework:
+                missing = sum(1 for row in source_homework if row not in before_homework)
+                if missing:
+                    missing_homework_lines.append({"lessonKey":key,"publicLines":len(before_homework),
+                                                   "sourceLines":len(source_homework),"missingSourceLines":missing})
         if not changed_fields:
             equal += 1
             continue
@@ -146,7 +156,7 @@ def run(root, month):
             raise UploadSafetyError("Official timetable changed during full review")
     emit("compared", workbooksRead=len(needed), currentLessons=len(current), verifiedLessons=len(candidate),
          sameKeys=current.keys() == candidate.keys(), officialKeysChecked=len(approved_keys),
-         equalCurriculumLessons=equal, differences=unresolved, conflictingPublicKeys=conflicts, verifiedBlankKeys=empty_public_fields)
+         equalCurriculumLessons=equal, differences=unresolved, conflictingPublicKeys=conflicts, verifiedBlankKeys=empty_public_fields, missingHomeworkLines=missing_homework_lines)
     return 0
 
 

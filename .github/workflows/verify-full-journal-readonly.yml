@@ -2,6 +2,9 @@ name: Verify remaining differences for the complete December journal
 on:
   push:
     branches: [codex/read-current-month-journal-20261212]
+    paths:
+      - scripts/compare_december_journal_readonly.py
+      - .github/workflows/verify-full-journal-readonly.yml
 permissions:
   contents: read
 jobs:
@@ -11,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 6ec63d5a9f7b845230a7db3b3b9cabe7cfb0dca3
+          ref: g10-live-20261120
           persist-credentials: false
           path: publication
       - uses: actions/checkout@v4
