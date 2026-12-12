@@ -11,7 +11,7 @@ import threading
 
 from datetime import datetime
 from extract_journal_to_json import make_entry_key, workbook_filename_from_event
-from prepare_read_only_journal_publication import JST, is_regular, official_timetables
+from prepare_read_only_journal_publication import JST, is_regular, official_timetables, safely_approved_fields
 from read_only_journal_publication import verified_lesson_key_set
 from safe_journal_upload import GraphClient, GraphError, UploadSafetyError, listing_identities, read_original, remote_listing
 
@@ -112,6 +112,7 @@ def run(root, month):
     local_today = datetime.now(JST).date().isoformat()
     unresolved = Counter()
     conflicts = []
+    empty_public_fields = []
     equal = 0
     for key in current.keys() & candidate.keys():
         changed_fields = [field for field in fields if current[key].get(field) != candidate[key].get(field)]
@@ -136,6 +137,8 @@ def run(root, month):
                     conflicts.append({"lessonKey": key, "field": field, "sameNormalizedValue": canonical(old) == canonical(new)})
                 elif new:
                     unresolved["sourceOnly"] += 1
+                    approved = safely_approved_fields({name: candidate[key].get(name) for name in fields}, current[key])
+                    empty_public_fields.append({"lessonKey": key, "field": field, "publicFilterPassed": field in approved})
                 else:
                     unresolved["equivalentBlankRepresentations"] += 1
     for identity, etag in timetable_receipts.values():
@@ -143,7 +146,7 @@ def run(root, month):
             raise UploadSafetyError("Official timetable changed during full review")
     emit("compared", workbooksRead=len(needed), currentLessons=len(current), verifiedLessons=len(candidate),
          sameKeys=current.keys() == candidate.keys(), officialKeysChecked=len(approved_keys),
-         equalCurriculumLessons=equal, differences=unresolved, conflictingPublicKeys=conflicts)
+         equalCurriculumLessons=equal, differences=unresolved, conflictingPublicKeys=conflicts, verifiedBlankKeys=empty_public_fields)
     return 0
 
 
