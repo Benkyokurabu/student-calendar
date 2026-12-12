@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-12T13:30:35.705869+00:00",
+  "generatedAt": "2026-12-12T14:27:42.905361+00:00",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "content": "詩、短歌",
@@ -6292,8 +6292,8 @@
       }
     },
     "2026-12-12|2:55～4:25|minami|minami_j3_S_eng|1": {
-      "content": "",
-      "page": "",
+      "content": "春日部共栄",
+      "page": "2⃣4⃣完了",
       "report": "",
       "recordingUrl": "",
       "teacher": "高山",
@@ -6303,7 +6303,10 @@
       "sessionNumber": "53",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "春日共3⃣",
+        "英作＃６"
+      ],
       "prevEntry": {
         "content": "ＲＴ６お茶の水女子",
         "page": "P36-37",
@@ -6457,8 +6460,8 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-80d4-9a47-d124760580d0"
     },
     "2026-12-12|6:35～8:05|hon|hon_j3_A_soc|2": {
-      "content": "",
-      "page": "",
+      "content": "労働終了、需要と供給",
+      "page": "p168",
       "report": "",
       "recordingUrl": "",
       "teacher": "金城",
@@ -6468,7 +6471,9 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "マイクリアp1691⃣～3⃣"
+      ],
       "prevEntry": {
         "content": "株式会社",
         "page": "p164,p168",
@@ -6555,8 +6560,8 @@
       }
     },
     "2026-12-12|6:35～8:05|minami|minami_j3_A_eng|1": {
-      "content": "",
-      "page": "",
+      "content": "関係詞1⃣",
+      "page": "1⃣⑴まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "高山",
@@ -6566,7 +6571,10 @@
       "sessionNumber": "52",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "黄色：p117-118/P148#4",
+        "緑色：P34-39"
+      ],
       "prevEntry": {
         "content": "長文",
         "page": "＃８",
@@ -6622,8 +6630,8 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-80a3-bd90-e45b4ddc08e8"
     },
     "2026-12-12|8:25～9:55|hon|hon_j3_S_soc|1": {
-      "content": "",
-      "page": "",
+      "content": "財政政策、金融政策終了",
+      "page": "p170",
       "report": "",
       "recordingUrl": "",
       "teacher": "金城",
@@ -6633,7 +6641,10 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "マイクリアp171〇込み",
+        "ドリルp106-107〇込み"
+      ],
       "prevEntry": {
         "content": "需要と供給、日銀",
         "page": "p168,170",
