@@ -61,7 +61,7 @@ jobs:
           fi
           test -z "$(git diff --name-only | grep -v -E '^journal_(2026-12|latest)[.]json$' || true)"
           export PYTHONPATH="$GITHUB_WORKSPACE/verifier/scripts:$GITHUB_WORKSPACE/reader/scripts:$PWD/scripts"
-          python - <<'PY'
+          python -P - <<'PY'
           import json, subprocess
           from pathlib import Path
           from publish_three_december_journal_blanks import APPROVED
