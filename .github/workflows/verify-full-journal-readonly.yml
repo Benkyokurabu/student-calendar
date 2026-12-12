@@ -1,4 +1,4 @@
-name: Compare full journal month without publication
+name: Compare December journal without publication
 on:
   push:
     branches: [codex/read-current-month-journal-20261212]
@@ -7,12 +7,17 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 16
+    timeout-minutes: 9
     steps:
       - uses: actions/checkout@v4
         with:
           ref: g10-live-20261120
           persist-credentials: false
+          path: publication
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          path: verifier
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -23,56 +28,17 @@ jobs:
             sudo apt-get update -qq
             sudo apt-get install -y -qq rclone
           fi
-      - name: Inspect month and report only counts
+      - name: Compare only workbooks referenced by December lessons
+        working-directory: publication
         env:
           RCLONE_CONF_B64: ${{ secrets.RCLONE_CONF_B64 }}
         run: |
           set -euo pipefail
           umask 077
-          data="$(mktemp -d "$RUNNER_TEMP/journal-full-XXXXXXXX")"
+          data="$(mktemp -d "$RUNNER_TEMP/journal-december-XXXXXXXX")"
           trap 'rm -rf -- "$data"' EXIT
           export RCLONE_CONFIG="$data/rclone.conf"
           printf '%s' "$RCLONE_CONF_B64" | base64 -d > "$RCLONE_CONFIG"
           unset RCLONE_CONF_B64
-          month=2026-12
-          source='onedrive:●勉強クラブ共有/09　授業日誌'
-          mkdir -p "$data/originals" "$data/compare"
-          if ! rclone copy "$source" "$data/originals" --exclude '_backup*/**' --exclude '**/_backup*/**' \
-              --exclude '退避*/**' --exclude '**/退避/**' --transfers 4 --checkers 8 --fast-list > "$data/private-copy.log" 2>&1; then
-            echo '{"phase":"download","published":false,"originalsWritten":0}'
-            exit 1
-          fi
-          if ! python scripts/safe_journal_upload.py capture --remote "$source" \
-              --local-dir "$data/originals" --manifest "$data/phase1.json" > "$data/private-capture.log" 2>&1; then
-            if grep -q 'HTTP 504' "$data/private-capture.log"; then
-              echo '{"phase":"capture","observed":"read-timeout-504","published":false,"originalsWritten":0}'
-            elif grep -q 'Downloaded workbook does not match' "$data/private-capture.log"; then
-              echo '{"phase":"capture","observed":"workbook-changed","published":false,"originalsWritten":0}'
-            else
-              echo '{"phase":"capture","observed":"unconfirmed","published":false,"originalsWritten":0}'
-            fi
-            exit 1
-          fi
-          cp "schedule_$month.json" "$data/compare/"
-          cp "journal_$month.json" "$data/previous.json"
-          if ! python scripts/extract_journal_to_json.py --month "$month" --journal-dir "$data/originals" \
-              --repo-dir "$data/compare" > "$data/private-extract.log" 2>&1; then
-            echo '{"phase":"extract","published":false,"originalsWritten":0}'
-            exit 1
-          fi
-          python - "$data" <<'PY'
-          import json, sys
-          from pathlib import Path
-          root=Path(sys.argv[1])
-          published=json.loads((root/'previous.json').read_text())['entries']
-          compared=json.loads((root/'compare/journal_2026-12.json').read_text())['entries']
-          captured=json.loads((root/'phase1.json').read_text())['entries']
-          fields=('content','page','homework')
-          result={'phase':'compared','month':'2026-12','workbooksRead':len(captured),
-                  'currentLessons':len(published),'verifiedLessons':len(compared),
-                  'sameKeys':published.keys()==compared.keys(),
-                  'curriculumDifferenceCount':sum(any(published[key].get(field)!=compared[key].get(field) for field in fields)
-                                                for key in published.keys() & compared.keys()),
-                  'published':False,'originalsWritten':0}
-          print(json.dumps(result))
-          PY
+          export PYTHONPATH="$PWD/scripts"
+          python ../verifier/scripts/compare_december_journal_readonly.py "$data" 2026-12

@@ -1,0 +1,118 @@
+
+"""Compare the December publication with stable copies of its referenced workbooks."""
+import json
+from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path, PurePosixPath
+import subprocess
+import sys
+import threading
+
+from extract_journal_to_json import workbook_filename_from_event
+from safe_journal_upload import GraphClient, GraphError, UploadSafetyError, listing_identities, read_original, remote_listing
+
+REMOTE = "onedrive:●勉強クラブ共有/09　授業日誌"
+CLIENTS = threading.local()
+
+
+def needed_books(events, month):
+    return {
+        name for event in events if str(event.get("date", ""))[:7] == month
+        if (name := workbook_filename_from_event(event, int(month[:4]))) is not None
+    }
+
+
+def matching_books(needed, identities):
+    matched = defaultdict(list)
+    for relative, identity in identities.items():
+        name = PurePosixPath(relative).name
+        if name in needed:
+            matched[name].append(identity)
+    return {name: matches[0] for name, matches in matched.items() if len(matches) == 1}
+
+
+def client():
+    if not hasattr(CLIENTS, "graph"):
+        CLIENTS.graph = GraphClient.from_rclone()
+    return CLIENTS.graph
+
+
+def read_book(name, identity, destination):
+    try:
+        data, metadata = read_original(client(), *identity)
+        if metadata.get("name") != name:
+            return "name-changed"
+        (destination / name).write_bytes(data)
+        return "stable"
+    except GraphError as error:
+        return f"http-{error.status}"
+    except UploadSafetyError:
+        return "version-or-transport-unconfirmed"
+    except Exception:
+        return "read-unconfirmed"
+
+
+def emit(phase, **values):
+    print(json.dumps({"phase": phase, **values, "published": False, "originalsWritten": 0}), flush=True)
+
+
+def run(root, month):
+    publication = Path.cwd()
+    raw_schedule = (publication / f"schedule_{month}.json").read_bytes()
+    events = json.loads(raw_schedule)
+    needed = needed_books(events, month)
+    if not needed:
+        emit("select", observed="schedule-has-no-workbooks")
+        return 1
+    try:
+        found = matching_books(needed, listing_identities(remote_listing(REMOTE)))
+    except Exception:
+        emit("select", observed="workbook-index-unavailable", workbooksExpected=len(needed))
+        return 1
+    emit("selected", workbooksExpected=len(needed), referencedWorkbooks=len(found))
+    if set(found) != needed:
+        emit("select", observed="missing-or-ambiguous-workbook", workbooksExpected=len(needed), referencedWorkbooks=len(found))
+        return 1
+    originals = root / "originals"
+    originals.mkdir()
+    outcomes = Counter()
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        futures = [pool.submit(read_book, name, identity, originals) for name, identity in found.items()]
+        for future in futures:
+            outcomes[future.result()] += 1
+    emit("read", workbooksExpected=len(needed), workbooksRead=outcomes["stable"], outcomes=outcomes)
+    if outcomes["stable"] != len(needed):
+        emit("readIncomplete", observed="some-workbooks-unconfirmed", workbooksExpected=len(needed), workbooksRead=outcomes["stable"], outcomes=outcomes)
+        return 1
+
+    output = root / "compare"
+    output.mkdir()
+    (output / f"schedule_{month}.json").write_bytes(raw_schedule)
+    for name in (f"journal_map_{month}.json", "journal_map_latest.json"):
+        source = publication / name
+        if source.is_file():
+            (output / name).write_bytes(source.read_bytes())
+    with (root / "private-extract.log").open("wb") as log:
+        result = subprocess.run([sys.executable, "scripts/extract_journal_to_json.py", "--month", month,
+                                 "--journal-dir", str(originals), "--repo-dir", str(output)],
+                                stdout=log, stderr=subprocess.STDOUT, check=False)
+    if result.returncode:
+        emit("extract", observed="extraction-unconfirmed", workbooksRead=len(needed))
+        return 1
+    current = json.loads((publication / f"journal_{month}.json").read_bytes())["entries"]
+    candidate = json.loads((output / f"journal_{month}.json").read_bytes())["entries"]
+    fields = ("content", "page", "homework")
+    differences = sum(any(current[key].get(field) != candidate[key].get(field) for field in fields)
+                      for key in current.keys() & candidate.keys())
+    emit("compared", workbooksRead=len(needed), currentLessons=len(current), verifiedLessons=len(candidate),
+         sameKeys=current.keys() == candidate.keys(), curriculumDifferenceCount=differences)
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        status = run(Path(sys.argv[1]), sys.argv[2])
+    except Exception:
+        emit("comparison", observed="comparison-unconfirmed")
+        status = 1
+    sys.exit(status)
