@@ -1,0 +1,81 @@
+name: Publish confirmed South J2 S English homework
+on:
+  push:
+    branches: [codex/read-current-month-journal-20261212]
+    paths:
+      - scripts/publish_south_j2_s_english_homework.py
+      - .github/workflows/publish-south-j2-s-english-homework.yml
+permissions:
+  contents: write
+concurrency:
+  group: south-j2-s-english-homework-20261204
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: g10-live-20261120
+          path: publication
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          path: verifier
+      - uses: actions/checkout@v4
+        with:
+          ref: 8afce5c0ec65504c74b83c2c82c79ca6e88f6fbd
+          persist-credentials: false
+          path: reader
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install -q openpyxl==3.1.5
+          if ! command -v rclone >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq rclone
+          fi
+      - name: Read one verified lesson from OneDrive
+        working-directory: publication
+        env:
+          RCLONE_CONF_B64: ${{ secrets.RCLONE_CONF_B64 }}
+        run: |
+          set -euo pipefail
+          umask 077
+          private_dir="$(mktemp -d "$RUNNER_TEMP/j2-s-english-XXXXXXXX")"
+          trap 'rm -rf -- "$private_dir"' EXIT
+          export RCLONE_CONFIG="$private_dir/rclone.conf"
+          printf '%s' "$RCLONE_CONF_B64" | base64 -d > "$RCLONE_CONFIG"
+          unset RCLONE_CONF_B64
+          export PYTHONPATH="$GITHUB_WORKSPACE/reader/scripts:$PWD/scripts"
+          python ../verifier/scripts/publish_south_j2_s_english_homework.py "$PWD"
+      - name: Confirm that only the approved homework changed and publish
+        working-directory: publication
+        run: |
+          set -euo pipefail
+          if git diff --quiet; then
+            printf '{"phase":"already_current","originalsWritten":0,"published":false}\n'
+            exit 0
+          fi
+          test "$(git diff --name-only)" = 'journal_2026-12.json'
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          name = 'journal_2026-12.json'
+          key = '2026-12-04|8:25～9:55|minami|minami_j2_S_eng|2'
+          before = json.loads(subprocess.check_output(['git','show',f'HEAD:{name}']))
+          after = json.loads(Path(name).read_bytes())
+          old = before['entries'][key].pop('homework')
+          approved = after['entries'][key].pop('homework')
+          assert before == after and old != approved and approved
+          print(json.dumps({'phase':'target_scope_confirmed','changedLessons':1,'changedFields':['homework'],'originalsWritten':0,'published':False}))
+          PY
+          git diff --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- journal_2026-12.json
+          git commit -m 'Publish the journal-confirmed December 4 South J2 S English assignment'
+          git push origin HEAD:refs/heads/g10-live-20261120
+          printf '{"phase":"published","changedLessons":1,"originalsWritten":0,"published":true}\n'
