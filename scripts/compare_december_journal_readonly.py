@@ -96,20 +96,45 @@ def run(root, month, prepare_full_month=None):
         emit("readIncomplete", observed="some-workbooks-unconfirmed", workbooksExpected=len(needed), workbooksRead=outcomes["stable"], outcomes=outcomes)
         return 1
 
-    output = root / "compare"
-    output.mkdir()
-    (output / f"schedule_{month}.json").write_bytes(raw_schedule)
-    for name in (f"journal_map_{month}.json", "journal_map_latest.json"):
-        source = publication / name
-        if source.is_file():
-            (output / name).write_bytes(source.read_bytes())
-    with (root / "private-extract.log").open("wb") as log:
-        result = subprocess.run([sys.executable, "scripts/extract_journal_to_json.py", "--month", month,
-                                 "--journal-dir", str(originals), "--repo-dir", str(output)],
-                                stdout=log, stderr=subprocess.STDOUT, check=False)
-    if result.returncode:
-        emit("extract", observed="extraction-unconfirmed", workbooksRead=len(needed))
-        return 1
+    for attempt in range(3 if prepare_full_month else 1):
+        output = root / f"compare-{attempt}"
+        output.mkdir()
+        (output / f"schedule_{month}.json").write_bytes(raw_schedule)
+        for name in (f"journal_map_{month}.json", "journal_map_latest.json"):
+            source = publication / name
+            if source.is_file():
+                (output / name).write_bytes(source.read_bytes())
+        with (root / "private-extract.log").open("wb") as log:
+            result = subprocess.run([sys.executable, "scripts/extract_journal_to_json.py", "--month", month,
+                                     "--journal-dir", str(originals), "--repo-dir", str(output)],
+                                    stdout=log, stderr=subprocess.STDOUT, check=False)
+        if result.returncode:
+            emit("extract", observed="extraction-unconfirmed", workbooksRead=len(needed))
+            return 1
+        if not prepare_full_month:
+            break
+
+        def changed_since_read(workbook):
+            name, identity = workbook
+            return name if client().metadata(*identity).get("eTag") != verified_versions[identity] else None
+
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            changed = [name for name in pool.map(changed_since_read, found.items()) if name]
+        emit("verifiedWorkbookVersions", attempt=attempt+1, total=len(found), changedDuringRead=len(changed))
+        if not changed:
+            break
+        if attempt == 2:
+            emit("completeMonthNotStaged", code="workbooks_kept_changing")
+            return 2
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            refreshed = [(found[name], pool.submit(read_book, name, found[name], originals)) for name in changed]
+            for identity, reading in refreshed:
+                result = reading.result()
+                if not isinstance(result, tuple) or result[0] != "stable":
+                    emit("completeMonthNotStaged", code="changed_workbook_could_not_be_verified")
+                    return 2
+                verified_versions[identity] = result[1]
+
     current_document = json.loads((publication / f"journal_{month}.json").read_bytes())
     current = current_document["entries"]
     candidate_document = json.loads((output / f"journal_{month}.json").read_bytes())
@@ -167,10 +192,7 @@ def run(root, month, prepare_full_month=None):
          sameKeys=current.keys() == candidate.keys(), officialKeysChecked=len(approved_keys),
          equalCurriculumLessons=equal, differences=unresolved, conflictingPublicKeys=conflicts, verifiedBlankKeys=empty_public_fields, missingHomeworkLines=missing_homework_lines)
     if prepare_full_month:
-        freshness = lambda identity, version: client().metadata(*identity).get("eTag") == version
-        with ThreadPoolExecutor(max_workers=4) as pool:
-            if not all(pool.map(lambda pair: freshness(*pair), verified_versions.items())):
-                raise UploadSafetyError("Original workbook changed after full read")
+
         try:
             staged, summary = prepare_full_month(current_document, candidate_document, set(tracked_by_key),
                                                  approved_keys, local_today, safely_approved_fields, datetime.now(JST))
