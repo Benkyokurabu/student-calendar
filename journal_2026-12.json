@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-09T12:40:28.485988+00:00",
+  "generatedAt": "2026-12-12T13:30:35.705869+00:00",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "content": "詩、短歌",
@@ -6432,7 +6432,9 @@
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "過去形②／不規則動詞",
         "page": "#37まで",
@@ -6585,7 +6587,7 @@
       }
     },
     "2026-12-12|8:25～9:55|hon|hon_j3_A_sci|2": {
-      "content": "",
+      "content": "単元テスト④",
       "page": "",
       "report": "",
       "recordingUrl": "",
@@ -6596,7 +6598,9 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "６表・グラフ",
         "page": "ｐ260□２-１まで",
