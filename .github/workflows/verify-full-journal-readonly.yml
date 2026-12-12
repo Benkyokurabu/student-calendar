@@ -1,4 +1,4 @@
-name: Compare December journal without publication
+name: Verify safely fillable journal fields for all December classes
 on:
   push:
     branches: [codex/read-current-month-journal-20261212]
@@ -7,7 +7,7 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -18,6 +18,11 @@ jobs:
         with:
           persist-credentials: false
           path: verifier
+      - uses: actions/checkout@v4
+        with:
+          ref: 8afce5c0ec65504c74b83c2c82c79ca6e88f6fbd
+          persist-credentials: false
+          path: reader
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -28,7 +33,7 @@ jobs:
             sudo apt-get update -qq
             sudo apt-get install -y -qq rclone
           fi
-      - name: Compare only workbooks referenced by December lessons
+      - name: Verify each actual class against the official timetable and original
         working-directory: publication
         env:
           RCLONE_CONF_B64: ${{ secrets.RCLONE_CONF_B64 }}
@@ -40,5 +45,5 @@ jobs:
           export RCLONE_CONFIG="$data/rclone.conf"
           printf '%s' "$RCLONE_CONF_B64" | base64 -d > "$RCLONE_CONFIG"
           unset RCLONE_CONF_B64
-          export PYTHONPATH="$PWD/scripts"
-          python ../verifier/scripts/compare_december_journal_readonly.py "$data" 2026-12
+          export PYTHONPATH="$GITHUB_WORKSPACE/reader/scripts:$PWD/scripts"
+          python ../verifier/scripts/preview_month_journal_blanks.py "$PWD" "$data/verified-private-plan"
