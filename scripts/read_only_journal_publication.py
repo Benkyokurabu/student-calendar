@@ -61,8 +61,9 @@ def prepare_independent_publication(baseline, current_timetable, official_timeta
         if date.fromisoformat(lesson["date"]) > today:
             status[key] = "future-lesson"
             continue
-        if (not source or source.get("verified_version") is not True
-                or source.get("workbook") != workbook_filename_from_event(lesson, year)
+        expected_workbook = workbook_filename_from_event(lesson, year)
+        if (not expected_workbook or not source or source.get("verified_version") is not True
+                or source.get("workbook") != expected_workbook
                 or source.get("date_column_matches") is not True):
             status[key] = "original-unconfirmed"
             continue

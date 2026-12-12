@@ -1,17 +1,17 @@
-name: Read previous journal slots for today
+name: Verify the journal-only OneDrive reader
 on:
   workflow_dispatch:
     inputs:
       validate_only:
-        description: Compatibility with the registered dispatch entry point
+        required: false
         type: boolean
         default: true
 permissions:
   contents: read
 jobs:
-  read:
+  journal-read:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 18
     env:
       JOURNAL_INPUT_LOCATION: ${{ vars.JOURNAL_INPUT_LOCATION || 'desktop' }}
     steps:
@@ -19,47 +19,23 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install approved reader dependencies
+      - name: Install the existing dependencies
         run: |
-          python -m pip install openpyxl==3.1.5 requests==2.32.5 lxml==6.1.0
+          python -m pip install openpyxl==3.1.5
           if ! command -v rclone >/dev/null; then
             sudo apt-get update -qq
             sudo apt-get install -y -qq rclone
           fi
-      - name: Test independent publication decisions
+      - name: Check the separate read and merge rules
         run: python -m unittest discover -s scripts -p test_read_only_journal_publication.py
-      - name: Read the official schedule and the matching journal slots
+      - name: Plan journal publication from OneDrive without a write step
         env:
           RCLONE_CONF_B64: ${{ secrets.RCLONE_CONF_B64 }}
         run: |
           set -euo pipefail
           umask 077
-          export RCLONE_CONFIG="$RUNNER_TEMP/rclone.conf"
-          trap 'rm -f "$RCLONE_CONFIG" "$RUNNER_TEMP/lesson-source.json"' EXIT
+          export RCLONE_CONFIG="$RUNNER_TEMP/journal-readonly.conf"
+          trap 'rm -f "$RCLONE_CONFIG"' EXIT
           printf '%s' "$RCLONE_CONF_B64" | base64 -d > "$RCLONE_CONFIG"
           unset RCLONE_CONF_B64
-          python scripts/read_all_previous_december_slots.py
-          node --input-type=module <<'JS'
-          import { constants, createCipheriv, publicEncrypt, randomBytes } from 'node:crypto';
-          import { readFileSync, writeFileSync } from 'node:fs';
-          const key = randomBytes(32);
-          const iv = randomBytes(12);
-          const cipher = createCipheriv('aes-256-gcm', key, iv);
-          const path = file => process.env.RUNNER_TEMP + '/' + file;
-          const encrypted = Buffer.concat([cipher.update(readFileSync(path('lesson-source.json'))), cipher.final()]);
-          const wrapped = publicEncrypt({
-            key: readFileSync('lesson-recovery-public.pem'),
-            padding: constants.RSA_PKCS1_OAEP_PADDING,
-            oaepHash: 'sha256',
-          }, key);
-          const envelope = { key: wrapped, iv, tag: cipher.getAuthTag(), ciphertext: encrypted };
-          writeFileSync(path('lesson-source.encrypted.json'), JSON.stringify(
-            Object.fromEntries(Object.entries(envelope).map(([name, value]) => [name, value.toString('base64')])),
-          ));
-          JS
-      - uses: actions/upload-artifact@v4
-        with:
-          name: lesson-source-encrypted
-          path: ${{ runner.temp }}/lesson-source.encrypted.json
-          if-no-files-found: error
-          retention-days: 1
+          python scripts/prepare_read_only_journal_publication.py --output "$RUNNER_TEMP/journal-planning-only"
