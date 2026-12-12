@@ -1,8 +1,9 @@
-name: Rebuild the complete December journal from verified OneDrive copies
+name: Rebuild the complete December journal with rechecks of OneDrive copies
 on:
   push:
     branches: [codex/read-current-month-journal-20261212]
     paths:
+      - scripts/compare_december_journal_readonly.py
       - scripts/prepare_complete_december_public_journal.py
       - .github/workflows/refresh-complete-december-journal.yml
 permissions:
