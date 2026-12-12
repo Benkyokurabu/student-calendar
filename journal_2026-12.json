@@ -4472,8 +4472,8 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-8015-bdaf-e7f4c265baf0"
     },
     "2026-12-09|6:35～8:05|hon|hon_j1_B_eng|2": {
-      "content": "",
-      "page": "",
+      "content": "過去形③／was were",
+      "page": "#46まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "金子",
@@ -4483,7 +4483,10 @@
       "sessionNumber": "45",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "UNIT６、道案内の復習",
+        "次回は単元テスト④です。"
+      ],
       "prevEntry": {
         "content": "過去形②／不規則動詞",
         "page": "#37まで",
@@ -5510,7 +5513,7 @@
       }
     },
     "2026-12-10|8:25～9:55|minami|minami_j3_A_eng|1": {
-      "content": "",
+      "content": "文法演習・分詞",
       "page": "",
       "report": "",
       "recordingUrl": "",
@@ -5521,7 +5524,10 @@
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "黄色P115/116/P148の#3",
+        "緑#12"
+      ],
       "prevEntry": {
         "content": "長文",
         "page": "＃８",
@@ -6085,8 +6091,8 @@
       }
     },
     "2026-12-11|8:25～9:55|hon|hon_j3_S_math|2": {
-      "content": "",
-      "page": "",
+      "content": "空間図形まで",
+      "page": "P57まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "工藤",
@@ -6096,7 +6102,10 @@
       "sessionNumber": "52",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "#19①～⑯",
+        "計算P9,10"
+      ],
       "prevEntry": {
         "content": "平面図形",
         "page": "P45まで",
@@ -6148,8 +6157,8 @@
       }
     },
     "2026-12-11|8:25～9:55|minami|minami_j3_S_eng|1": {
-      "content": "",
-      "page": "",
+      "content": "埼玉・春日部共栄リスニング",
+      "page": "P51まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "金子",
@@ -6159,7 +6168,10 @@
       "sessionNumber": "52",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "春共長文□２",
+        "連語　英作＃５"
+      ],
       "prevEntry": {
         "content": "ＲＴ６お茶の水女子",
         "page": "P36-37",
