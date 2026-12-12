@@ -1,0 +1,90 @@
+name: Refresh lesson journals from verified OneDrive copies
+
+on:
+  schedule:
+    # 05:07 and 15:07 JST, ahead of the usual lesson-preparation checks.
+    - cron: '7 20 * * *'
+    - cron: '7 6 * * *'
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: Check the copies and publication scope without pushing journal JSON
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: read-only-lesson-journal-publication
+  cancel-in-progress: false
+
+env:
+  BENTAN_PUBLICATION_BRANCH: g10-live-20261120
+  JOURNAL_INPUT_LOCATION: ${{ vars.JOURNAL_INPUT_LOCATION || 'desktop' }}
+  BENTAN_API_BASE_URL: ${{ vars.BENTAN_API_BASE_URL }}
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Checkout the journal reader
+        uses: actions/checkout@v4
+        with:
+          path: reader
+          persist-credentials: false
+      - name: Checkout the publication baseline
+        uses: actions/checkout@v4
+        with:
+          ref: g10-live-20261120
+          path: publication
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install the existing journal dependencies
+        run: |
+          python -m pip install openpyxl==3.1.5
+          if ! command -v rclone >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq rclone
+          fi
+      - name: Verify read, merge, and publication guards
+        run: |
+          python -m unittest discover -s reader/scripts -p 'test_read_only_journal_*.py'
+          python -m unittest discover -s reader/scripts -p test_safe_journal_upload.py
+      - name: Compare the upcoming lessons with stable originals
+        env:
+          RCLONE_CONF_B64: ${{ secrets.RCLONE_CONF_B64 }}
+        run: |
+          set -euo pipefail
+          umask 077
+          export RCLONE_CONFIG="$RUNNER_TEMP/journal-readonly.conf"
+          trap 'rm -f "$RCLONE_CONFIG"' EXIT
+          printf '%s' "$RCLONE_CONF_B64" | base64 -d > "$RCLONE_CONFIG"
+          unset RCLONE_CONF_B64
+          python reader/scripts/prepare_read_only_journal_publication.py \
+            --repo "$GITHUB_WORKSPACE/publication" \
+            --output "$RUNNER_TEMP/journal-only-plan"
+      - name: Validate and stage only approved curriculum fields
+        run: |
+          python reader/scripts/promote_read_only_journal_candidate.py \
+            --repo "$GITHUB_WORKSPACE/publication" \
+            --plan "$RUNNER_TEMP/journal-only-plan"
+      - name: Publish against the same verified calendar revision
+        if: github.event_name == 'schedule' || inputs.preview == false
+        working-directory: publication
+        run: |
+          set -euo pipefail
+          if git diff --quiet; then
+            echo 'No additional curriculum fields to publish.'
+            exit 0
+          fi
+          git diff --check
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -u -- 'journal_*.json'
+          git commit -m 'Refresh lesson journals from verified OneDrive copies'
+          # A concurrent publication rejects this push. The next run reads the
+          # new calendar and originals instead of overwriting a fresh revision.
+          git push origin "HEAD:refs/heads/$BENTAN_PUBLICATION_BRANCH"

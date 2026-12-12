@@ -11,6 +11,7 @@ import json
 import os
 import subprocess
 import sys
+import time
 import uuid
 from pathlib import Path, PurePosixPath
 from urllib.parse import quote
@@ -63,6 +64,17 @@ class GraphClient:
         return cls(config(), refresh=refresh)
 
     def request(self, method, route, body=None, headers=None, binary=False):
+        if method != 'GET':
+            return self._request(method, route, body, headers, binary)
+        for delay in (1, 3, None):
+            try:
+                return self._request(method, route, body, headers, binary)
+            except GraphError as error:
+                if delay is None or error.status not in (502, 503, 504):
+                    raise
+                time.sleep(delay)
+
+    def _request(self, method, route, body=None, headers=None, binary=False):
         if not route.startswith('/drives/'):
             raise UploadSafetyError('Only scoped DriveItem requests are allowed')
         if isinstance(body, dict):
@@ -91,8 +103,8 @@ class GraphClient:
             elif error.code == 401 and self.refresh is not None:
                 refresh, self.refresh = self.refresh, None
                 self.token = refresh()
-                return self.request(method, route, body,
-                                    {'Content-Type': content_type, **(headers or {})}, binary)
+                return self._request(method, route, body,
+                                     {'Content-Type': content_type, **(headers or {})}, binary)
             else:
                 raise GraphError(error.code) from None
         except (URLError, TimeoutError, OSError):
