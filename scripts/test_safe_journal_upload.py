@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from safe_journal_upload import (GraphError, UploadSafetyError, apply_manifest,
+from safe_journal_upload import (GraphClient, GraphError, UploadSafetyError, apply_manifest,
     capture_manifest, digest, main, read_original, replace_existing_if_unchanged,
     verify_listing_unchanged, verify_manifest)
 
@@ -63,6 +63,32 @@ class FakeGraph:
             if self.items[item]['eTag']!=headers['If-Match']:raise GraphError(412)
             self.deletes.append(item);del self.items[item];return {},204
         raise AssertionError((method,route))
+
+
+class GraphReadRetryTests(unittest.TestCase):
+    def setUp(self):
+        self.client = GraphClient('mock')
+
+    def test_graph_read_retries_transient_gateway_failures(self):
+        response = ({'id': 'book'}, 200)
+        with patch.object(self.client, '_request', side_effect=[GraphError(504), GraphError(503), response]) as request, patch('safe_journal_upload.time.sleep') as wait:
+            self.assertEqual(self.client.request('GET', '/drives/drive/items/book'), response)
+        self.assertEqual(request.call_count, 3)
+        self.assertEqual([call.args[0] for call in wait.call_args_list], [1, 3])
+
+    def test_graph_read_stops_after_three_attempts(self):
+        with patch.object(self.client, '_request', side_effect=GraphError(504)) as request, patch('safe_journal_upload.time.sleep'):
+            with self.assertRaises(GraphError):
+                self.client.request('GET', '/drives/drive/items/book')
+        self.assertEqual(request.call_count, 3)
+
+    def test_nontransient_reads_and_writes_do_not_retry(self):
+        for method, status in [('GET', 403), ('PUT', 504), ('PUT', 412), ('DELETE', 503)]:
+            with self.subTest(method=method, status=status), patch.object(self.client, '_request', side_effect=GraphError(status)) as request, patch('safe_journal_upload.time.sleep') as wait:
+                with self.assertRaises(GraphError):
+                    self.client.request(method, '/drives/drive/items/book')
+                self.assertEqual(request.call_count, 1)
+                wait.assert_not_called()
 
 
 class SafeUploadTests(unittest.TestCase):
