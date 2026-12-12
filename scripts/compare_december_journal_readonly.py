@@ -47,7 +47,7 @@ def read_book(name, identity, destination):
         if metadata.get("name") != name:
             return "name-changed"
         (destination / name).write_bytes(data)
-        return "stable"
+        return ("stable", metadata["eTag"])
     except GraphError as error:
         return f"http-{error.status}"
     except UploadSafetyError:
@@ -60,7 +60,7 @@ def emit(phase, **values):
     print(json.dumps({"phase": phase, **values, "published": False, "originalsWritten": 0}), flush=True)
 
 
-def run(root, month):
+def run(root, month, prepare_full_month=None):
     publication = Path.cwd()
     raw_schedule = (publication / f"schedule_{month}.json").read_bytes()
     events = json.loads(raw_schedule)
@@ -81,9 +81,16 @@ def run(root, month):
     originals.mkdir()
     outcomes = Counter()
     with ThreadPoolExecutor(max_workers=4) as pool:
-        futures = [pool.submit(read_book, name, identity, originals) for name, identity in found.items()]
-        for future in futures:
-            outcomes[future.result()] += 1
+        futures = {pool.submit(read_book, name, identity, originals): identity for name, identity in found.items()}
+        verified_versions = {}
+        for future, identity in futures.items():
+            result = future.result()
+            if isinstance(result, tuple):
+                state, version = result
+                verified_versions[identity] = version
+            else:
+                state = result
+            outcomes[state] += 1
     emit("read", workbooksExpected=len(needed), workbooksRead=outcomes["stable"], outcomes=outcomes)
     if outcomes["stable"] != len(needed):
         emit("readIncomplete", observed="some-workbooks-unconfirmed", workbooksExpected=len(needed), workbooksRead=outcomes["stable"], outcomes=outcomes)
@@ -103,8 +110,10 @@ def run(root, month):
     if result.returncode:
         emit("extract", observed="extraction-unconfirmed", workbooksRead=len(needed))
         return 1
-    current = json.loads((publication / f"journal_{month}.json").read_bytes())["entries"]
-    candidate = json.loads((output / f"journal_{month}.json").read_bytes())["entries"]
+    current_document = json.loads((publication / f"journal_{month}.json").read_bytes())
+    current = current_document["entries"]
+    candidate_document = json.loads((output / f"journal_{month}.json").read_bytes())
+    candidate = candidate_document["entries"]
     fields = ("content", "page", "homework")
     official, timetable_receipts = official_timetables([month])
     approved_keys = verified_lesson_key_set(events, official[month])
@@ -157,6 +166,19 @@ def run(root, month):
     emit("compared", workbooksRead=len(needed), currentLessons=len(current), verifiedLessons=len(candidate),
          sameKeys=current.keys() == candidate.keys(), officialKeysChecked=len(approved_keys),
          equalCurriculumLessons=equal, differences=unresolved, conflictingPublicKeys=conflicts, verifiedBlankKeys=empty_public_fields, missingHomeworkLines=missing_homework_lines)
+    if prepare_full_month:
+        freshness = lambda identity, version: client().metadata(*identity).get("eTag") == version
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            if not all(pool.map(lambda pair: freshness(*pair), verified_versions.items())):
+                raise UploadSafetyError("Original workbook changed after full read")
+        try:
+            staged, summary = prepare_full_month(current_document, candidate_document, set(tracked_by_key),
+                                                 approved_keys, local_today, safely_approved_fields, datetime.now(JST))
+        except ValueError as error:
+            emit("completeMonthNotStaged", code=str(error))
+            return 2
+        (publication / f"journal_{month}.json").write_text(json.dumps(staged,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
+        emit("completeMonthStaged",workbooksRead=len(verified_versions),**summary)
     return 0
 
 
