@@ -8,7 +8,10 @@ import subprocess
 import sys
 import threading
 
-from extract_journal_to_json import workbook_filename_from_event
+from datetime import datetime
+from extract_journal_to_json import make_entry_key, workbook_filename_from_event
+from prepare_read_only_journal_publication import JST, is_regular, official_timetables
+from read_only_journal_publication import verified_lesson_key_set
 from safe_journal_upload import GraphClient, GraphError, UploadSafetyError, listing_identities, read_original, remote_listing
 
 REMOTE = "onedrive:●勉強クラブ共有/09　授業日誌"
@@ -102,10 +105,38 @@ def run(root, month):
     current = json.loads((publication / f"journal_{month}.json").read_bytes())["entries"]
     candidate = json.loads((output / f"journal_{month}.json").read_bytes())["entries"]
     fields = ("content", "page", "homework")
-    differences = sum(any(current[key].get(field) != candidate[key].get(field) for field in fields)
-                      for key in current.keys() & candidate.keys())
+    official, timetable_receipts = official_timetables([month])
+    approved_keys = verified_lesson_key_set(events, official[month])
+    tracked_by_key = {make_entry_key(event): event for event in events if is_regular(event)}
+    local_today = datetime.now(JST).date().isoformat()
+    unresolved = Counter()
+    equal = 0
+    for key in current.keys() & candidate.keys():
+        changed_fields = [field for field in fields if current[key].get(field) != candidate[key].get(field)]
+        if not changed_fields:
+            equal += 1
+            continue
+        if key not in tracked_by_key or tracked_by_key[key]["date"] > local_today:
+            unresolved["supplementOrFuture"] += 1
+        elif key not in approved_keys:
+            unresolved["officialTimetableMismatch"] += 1
+        else:
+            for field in changed_fields:
+                old, new = current[key].get(field), candidate[key].get(field)
+                if old and not new:
+                    unresolved["existingValueOnly"] += 1
+                elif old and new:
+                    unresolved["bothContainDifferentValues"] += 1
+                elif new:
+                    unresolved["sourceOnly"] += 1
+                else:
+                    unresolved["equivalentBlankRepresentations"] += 1
+    for identity, etag in timetable_receipts.values():
+        if client().metadata(*identity).get("eTag") != etag:
+            raise UploadSafetyError("Official timetable changed during full review")
     emit("compared", workbooksRead=len(needed), currentLessons=len(current), verifiedLessons=len(candidate),
-         sameKeys=current.keys() == candidate.keys(), curriculumDifferenceCount=differences)
+         sameKeys=current.keys() == candidate.keys(), officialKeysChecked=len(approved_keys),
+         equalCurriculumLessons=equal, differences=unresolved)
     return 0
 
 

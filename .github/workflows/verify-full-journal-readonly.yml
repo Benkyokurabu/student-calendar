@@ -1,9 +1,9 @@
-name: Publish verified December curriculum blanks for both campuses
+name: Verify remaining differences for the complete December journal
 on:
   push:
     branches: [codex/read-current-month-journal-20261212]
 permissions:
-  contents: write
+  contents: read
 jobs:
   verify:
     runs-on: ubuntu-latest
@@ -11,8 +11,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 867d7a4e5ae8935de7d2894e8647c41fa211d5a3
-          persist-credentials: true
+          ref: 6ec63d5a9f7b845230a7db3b3b9cabe7cfb0dca3
+          persist-credentials: false
           path: publication
       - uses: actions/checkout@v4
         with:
@@ -46,39 +46,4 @@ jobs:
           printf '%s' "$RCLONE_CONF_B64" | base64 -d > "$RCLONE_CONFIG"
           unset RCLONE_CONF_B64
           export PYTHONPATH="$GITHUB_WORKSPACE/reader/scripts:$PWD/scripts"
-          python ../verifier/scripts/preview_month_journal_blanks.py "$PWD" "$data/verified-private-plan"
-      - name: Publish only the verified December curriculum blanks
-        working-directory: publication
-        run: |
-
-          set -euo pipefail
-          test "$(git rev-parse HEAD)" = '867d7a4e5ae8935de7d2894e8647c41fa211d5a3'
-          test "$(git diff --name-only)" = 'journal_2026-12.json'
-          python - <<'PY'
-          import json, subprocess
-          from pathlib import Path
-          name='journal_2026-12.json'
-          before=json.loads(subprocess.check_output(['git', 'show', f'HEAD:{name}']))
-          after=json.loads(Path(name).read_bytes())
-          assert before.keys() == after.keys()
-          assert all(before[field] == after[field] for field in before.keys() - {'entries'})
-          assert before['entries'].keys() == after['entries'].keys()
-          scope={'content','page','homework'}
-          count=0
-          for key, old in before['entries'].items():
-              new=after['entries'][key]
-              diffs={field for field in old.keys() | new.keys() if old.get(field) != new.get(field)}
-              if not diffs:
-                  continue
-              assert diffs <= scope and all(not old.get(field) and new.get(field) for field in diffs)
-              count += 1
-          assert count == 46
-          print(json.dumps({'phase':'scopeConfirmed','changedLessons':count,'originalsWritten':0,'published':False}))
-          PY
-          git diff --check
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- journal_2026-12.json
-          git commit -m 'Fill verified December curriculum fields for both campuses'
-          git push origin HEAD:refs/heads/g10-live-20261120
-          printf '{"phase":"published","changedLessons":46,"originalsWritten":0,"published":true}\n'
+          python ../verifier/scripts/compare_december_journal_readonly.py "$data" 2026-12
