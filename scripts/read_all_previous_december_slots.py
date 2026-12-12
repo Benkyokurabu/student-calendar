@@ -1,6 +1,6 @@
 """Compare the previous slots for all lessons on today's campus calendars."""
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from hashlib import sha256
 from io import BytesIO
 import json
@@ -21,6 +21,7 @@ from extract_journal_to_json import (
 from journal_source import source_remote
 from read_two_december_journal_slots import stable_copy
 from safe_journal_upload import listing_identities, remote_listing, split_rclone_id
+from read_only_journal_publication import prepare_independent_publication
 
 TODAY = "2026-12-12"
 
@@ -114,7 +115,26 @@ def main():
                 results[key] = read_event(events, event, filename, copies[filename].result())
             except Exception as problem:
                 errors[key] = str(problem)
-    output = {"checkedAt": datetime.now(timezone.utc).isoformat(), "results": results, "errors": errors}
+    baseline = json.loads(Path("journal_2026-12.json").read_bytes())
+    published_timetable = json.loads(Path("schedule_2026-12.json").read_bytes())
+    approved_for_dry_run = {}
+    for key, (event, filename) in ready.items():
+        record = results.get(key)
+        approved_for_dry_run[key] = None if record is None else {
+            "verified_version": True,
+            "date_column_matches": True,
+            "workbook": filename,
+            "sessionNumber": record["sessionNumber"],
+            "public_fields": {field: record["fields"][field] for field in ("content", "page", "homework")},
+        }
+    _, publication_status = prepare_independent_publication(
+        baseline, published_timetable, events, approved_for_dry_run, date(2026, 12, 12),
+    )
+    counts = {}
+    for status in publication_status.values():
+        counts[status] = counts.get(status, 0) + 1
+    output = {"checkedAt": datetime.now(timezone.utc).isoformat(), "results": results,
+              "errors": errors, "isolatedDryRunCounts": counts}
     (Path(os.environ["RUNNER_TEMP"]) / "lesson-source.json").write_text(
         json.dumps(output, ensure_ascii=False), encoding="utf-8",
     )

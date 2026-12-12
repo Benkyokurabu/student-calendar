@@ -26,6 +26,8 @@ jobs:
             sudo apt-get update -qq
             sudo apt-get install -y -qq rclone
           fi
+      - name: Test independent publication decisions
+        run: python -m unittest discover -s scripts -p test_read_only_journal_publication.py
       - name: Read the official schedule and the matching journal slots
         env:
           RCLONE_CONF_B64: ${{ secrets.RCLONE_CONF_B64 }}
