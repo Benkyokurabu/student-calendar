@@ -2,8 +2,8 @@ name: Refresh lesson journals from verified OneDrive copies
 
 on:
   schedule:
-    # 05:07 and 15:07 JST, ahead of the usual lesson-preparation checks.
-    - cron: '7 20 * * *'
+    # 06:37 and 15:07 JST. Both start outside the original maintenance windows.
+    - cron: '37 21 * * *'
     - cron: '7 6 * * *'
   workflow_dispatch:
     inputs:
