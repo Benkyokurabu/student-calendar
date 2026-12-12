@@ -66,7 +66,7 @@ def read_event(rows, event, file, data):
         return {
             "key": make_entry_key(event), "workbookSha256": sha256(data).hexdigest(), "column": col,
             "sessionNumber": header["sessionNumber"],
-            "fields": {field: block[field] for field in ("content", "page", "homework")},
+            "fields": {field: block[field] for field in ("content", "page", "homework", "report")},
         }
     finally:
         workbook.close()
@@ -89,6 +89,7 @@ def main():
             file.write_bytes(stable_copy(split_rclone_id(row["ID"]), row["Name"])[0])
             exported = export_month_schedule_json(str(file))
             events.extend(json.loads(exported.read_bytes()))
+    targets = [target for target in targets if "_special_" not in target["group"]]
     ready = {}
     errors = {}
     for target in targets:
