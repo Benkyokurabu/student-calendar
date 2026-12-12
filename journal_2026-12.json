@@ -4778,8 +4778,8 @@
       "weekNum": ""
     },
     "2026-12-09|8:25～9:55|minami|minami_j2_A_math|1": {
-      "content": "",
-      "page": "",
+      "content": "平行四辺形になる条件",
+      "page": "P38まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "工藤",
@@ -4789,7 +4789,10 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "P82～86",
+        "テスト勉強"
+      ],
       "prevEntry": {
         "content": "平行四辺形①②",
         "page": "ｐ34要点⑯まで",
