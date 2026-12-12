@@ -69,7 +69,7 @@ jobs:
           after = json.loads(Path(name).read_bytes())
           old = before['entries'][key].pop('homework')
           approved = after['entries'][key].pop('homework')
-          assert before == after and old != approved and approved
+          assert before == after and approved == [*old, '#44,45②,47から49']
           print(json.dumps({'phase':'target_scope_confirmed','changedLessons':1,'changedFields':['homework'],'originalsWritten':0,'published':False}))
           PY
           git diff --check

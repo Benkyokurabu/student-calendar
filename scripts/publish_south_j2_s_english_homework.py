@@ -16,6 +16,7 @@ from prepare_read_only_journal_publication import (
 MONTH = "2026-12"
 KEY = "2026-12-04|8:25～9:55|minami|minami_j2_S_eng|2"
 FILE = f"journal_{MONTH}.json"
+APPROVED_LINE = "#44,45②,47から49"
 
 
 def has_number(values):
@@ -34,7 +35,8 @@ def exact_workbook_homework(repo):
         raise ValueError("official_lesson_not_unique")
     source_slot = regular[0]
     positions = build_same_day_positions(source)
-    if KEY not in positions or build_same_day_positions(published).get(KEY) != positions[KEY]:
+    position = positions.get(KEY, (0, 1))
+    if build_same_day_positions(published).get(KEY, (0, 1)) != position:
         raise ValueError("official_lesson_position_changed")
     filename = workbook_filename_from_event(source_slot, 2026)
     names = [identity for remote, identity in listing_identities(remote_listing(JOURNAL_REMOTE)).items()
@@ -47,7 +49,7 @@ def exact_workbook_homework(repo):
         raise ValueError("wrong_workbook")
     workbook = openpyxl.load_workbook(BytesIO(raw), data_only=True)
     try:
-        slot = read_slot(workbook, source_slot, positions[KEY])
+        slot = read_slot(workbook, source_slot, position)
         if not slot:
             raise ValueError("official_source_slot_unconfirmed")
         fields, _ = slot
@@ -70,9 +72,14 @@ def apply(repo, homework):
     if KEY not in entries or not isinstance(entries[KEY].get("homework"), list):
         raise ValueError("published_lesson_missing")
     prior = entries[KEY]["homework"]
-    changed = prior != homework
+    def format_for_match(text):
+        return "".join(text.split()).replace("＃", "#").replace("，", ",").replace("、", ",")
+    approved = format_for_match(APPROVED_LINE)
+    if not any(format_for_match(line) == approved for line in homework):
+        raise ValueError("approved_homework_line_not_confirmed_in_workbook")
+    changed = APPROVED_LINE not in prior
     if changed:
-        entries[KEY]["homework"] = homework
+        entries[KEY]["homework"] = [*prior, APPROVED_LINE]
         file.write_bytes(encoded(original))
     print(json.dumps({"phase":"target_staged", "changed":changed, "sourceHas44":has_number(homework),
                       "priorHas44":has_number(prior), "originalsWritten":0, "published":False}))
