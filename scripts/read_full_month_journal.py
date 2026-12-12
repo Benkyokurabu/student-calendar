@@ -7,6 +7,7 @@ from pathlib import Path, PurePosixPath
 import subprocess
 import sys
 import threading
+import time
 
 from datetime import datetime
 from extract_journal_to_json import make_entry_key, workbook_filename_from_event
@@ -41,19 +42,37 @@ def client():
     return CLIENTS.graph
 
 
-def read_book(name, identity, destination):
+TRANSIENT_STATES = {"http-408", "http-412", "http-423", "http-429", "http-502", "http-503", "http-504",
+                    "version-or-transport-unconfirmed"}
+
+
+def read_book(name, identity, destination, *, wait=time.sleep):
+    for retry_wait in (1, 3, 7, None):
+        try:
+            data, metadata = read_original(client(), *identity)
+            if metadata.get("name") != name:
+                return "name-changed"
+            (destination / name).write_bytes(data)
+            return ("stable", metadata["eTag"])
+        except GraphError as error:
+            state = f"http-{error.status}"
+        except UploadSafetyError:
+            state = "version-or-transport-unconfirmed"
+        if retry_wait is None or state not in TRANSIENT_STATES:
+            return state
+        wait(retry_wait)
+
+
+def current_book_version(workbook):
+    name, identity = workbook
     try:
-        data, metadata = read_original(client(), *identity)
-        if metadata.get("name") != name:
-            return "name-changed"
-        (destination / name).write_bytes(data)
-        return ("stable", metadata["eTag"])
+        return name, client().metadata(*identity).get("eTag")
     except GraphError as error:
-        return f"http-{error.status}"
-    except UploadSafetyError:
-        return "version-or-transport-unconfirmed"
-    except Exception:
-        return "read-unconfirmed"
+        if error.status == 404:
+            # OneDrive can replace an item while retaining its name. The next
+            # pass resolves the name in the authoritative directory again.
+            return name, None
+        raise
 
 
 def emit(phase, **values):
@@ -111,26 +130,39 @@ def run(root, month):
         if result.returncode:
             emit("extract", observed="extraction-unconfirmed", workbooksRead=len(needed))
             return 1
-        def changed_since_read(workbook):
-            name, identity = workbook
-            return name if client().metadata(*identity).get("eTag") != verified_versions[identity] else None
-
         with ThreadPoolExecutor(max_workers=4) as pool:
-            changed = [name for name in pool.map(changed_since_read, found.items()) if name]
+            live_versions = pool.map(current_book_version, found.items())
+            changed = [name for name, live in live_versions if live != verified_versions[found[name]]]
         emit("verifiedWorkbookVersions", attempt=attempt+1, total=len(found), changedDuringRead=len(changed))
         if not changed:
             break
         if attempt == 2:
             emit("completeMonthNotStaged", code="workbooks_kept_changing")
             return 2
+
+        identities = matching_books(set(changed), listing_identities(remote_listing(REMOTE)))
+        next_identities = {**found, **identities}
+        if set(identities) != set(changed) or len(set(next_identities.values())) != len(found):
+            emit("completeMonthNotStaged", code="changed_workbook_identity_unconfirmed")
+            return 2
+        reread = Counter()
         with ThreadPoolExecutor(max_workers=4) as pool:
-            refreshed = [(found[name], pool.submit(read_book, name, found[name], originals)) for name in changed]
-            for identity, reading in refreshed:
+            refreshed = {pool.submit(read_book, name, identity, originals): name
+                         for name, identity in identities.items()}
+            for reading, name in refreshed.items():
                 result = reading.result()
-                if not isinstance(result, tuple) or result[0] != "stable":
-                    emit("completeMonthNotStaged", code="changed_workbook_could_not_be_verified")
-                    return 2
-                verified_versions[identity] = result[1]
+                if isinstance(result, tuple):
+                    _, version = result
+                    verified_versions.pop(found[name], None)
+                    found[name] = identities[name]
+                    verified_versions[found[name]] = version
+                    reread["stable"] += 1
+                else:
+                    reread[result] += 1
+        emit("workbookRecheck", attempt=attempt+1, total=len(changed), outcomes=reread)
+        if reread["stable"] != len(changed):
+            emit("completeMonthNotStaged", code="changed_workbook_could_not_be_verified")
+            return 2
 
 
     official, timetable_receipts = official_timetables([month])
