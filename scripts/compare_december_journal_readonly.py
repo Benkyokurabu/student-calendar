@@ -1,6 +1,7 @@
 
 """Compare the December publication with stable copies of its referenced workbooks."""
 import json
+import unicodedata
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path, PurePosixPath
@@ -110,6 +111,7 @@ def run(root, month):
     tracked_by_key = {make_entry_key(event): event for event in events if is_regular(event)}
     local_today = datetime.now(JST).date().isoformat()
     unresolved = Counter()
+    conflicts = []
     equal = 0
     for key in current.keys() & candidate.keys():
         changed_fields = [field for field in fields if current[key].get(field) != candidate[key].get(field)]
@@ -127,6 +129,11 @@ def run(root, month):
                     unresolved["existingValueOnly"] += 1
                 elif old and new:
                     unresolved["bothContainDifferentValues"] += 1
+                    def canonical(value):
+                        if isinstance(value, list):
+                            return [canonical(component) for component in value]
+                        return " ".join(unicodedata.normalize("NFKC", value).split()) if isinstance(value, str) else value
+                    conflicts.append({"lessonKey": key, "field": field, "sameNormalizedValue": canonical(old) == canonical(new)})
                 elif new:
                     unresolved["sourceOnly"] += 1
                 else:
@@ -136,7 +143,7 @@ def run(root, month):
             raise UploadSafetyError("Official timetable changed during full review")
     emit("compared", workbooksRead=len(needed), currentLessons=len(current), verifiedLessons=len(candidate),
          sameKeys=current.keys() == candidate.keys(), officialKeysChecked=len(approved_keys),
-         equalCurriculumLessons=equal, differences=unresolved)
+         equalCurriculumLessons=equal, differences=unresolved, conflictingPublicKeys=conflicts)
     return 0
 
 
