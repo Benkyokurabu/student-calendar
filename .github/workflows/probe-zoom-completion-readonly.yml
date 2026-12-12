@@ -1,0 +1,70 @@
+name: Read Zoom completion source safely
+on:
+  push:
+    branches: [codex/read-zoom-completion-source-20261212]
+permissions:
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Read the existing Zoom publisher permissions and one room
+        env:
+          ZOOM_ACCOUNT_ID: ${{ secrets.ZOOM_ACCOUNT_ID }}
+          ZOOM_CLIENT_ID: ${{ secrets.ZOOM_CLIENT_ID }}
+          ZOOM_CLIENT_SECRET: ${{ secrets.ZOOM_CLIENT_SECRET }}
+        shell: python
+        run: |
+          import base64, datetime, json, os
+          from pathlib import Path
+          from urllib.error import HTTPError, URLError
+          from urllib.parse import quote, urlencode
+          from urllib.request import Request, urlopen
+
+          def request(url, authorization, method='GET'):
+              try:
+                  with urlopen(Request(url, headers={'Authorization': authorization}, method=method), timeout=12) as response:
+                      return response.status, json.load(response)
+              except HTTPError as error:
+                  try:
+                      code = json.load(error).get('code')
+                  except ValueError:
+                      code = None
+                  return error.code, {'code': code}
+              except (URLError, TimeoutError):
+                  return None, {}
+
+          rooms = json.loads(Path('scripts/zoomURL/zoom_meeting_ids.json').read_text(encoding='utf-8-sig'))
+          room = str(rooms['minami']['1']).replace('-', '').replace(' ', '')
+          if not room.isdigit() or not 9 <= len(room) <= 11:
+              raise SystemExit('The configured room was not found')
+          secret = base64.b64encode((os.environ['ZOOM_CLIENT_ID']+':'+os.environ['ZOOM_CLIENT_SECRET']).encode()).decode()
+          url = 'https://zoom.us/oauth/token?'+urlencode({
+              'grant_type':'account_credentials','account_id':os.environ['ZOOM_ACCOUNT_ID']})
+          auth, body = request(url, 'Basic '+secret, 'POST')
+          if auth!=200 or not body.get('access_token'):
+              raise SystemExit('The existing recording publisher could not be authenticated')
+          token = 'Bearer '+body['access_token']
+          now=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9)))
+          day=now.date().isoformat()
+          base='https://api.zoom.us/v2'
+          params=urlencode({'from':day,'to':day,'page_size':50})
+          status, listing=request(base+'/accounts/me/recordings?'+params, token)
+          room_entries=[m for m in listing.get('meetings',[]) if str(m.get('id'))==room]
+          room_complete=sum(1 for m in room_entries for f in m.get('recording_files',[])
+                            if str(f.get('file_type')).upper()=='MP4' and f.get('status')=='completed')
+          room_status, room_read=request(base+'/meetings/'+quote(room)+'/recordings',token)
+          subs_status, subs=request(base+'/marketplace/app/event_subscription',token)
+          scope=set(body.get('scope','').split())
+          report={'checkedAt':now.isoformat(),'publisherAccountReadHttp':status,
+                  'accountHasMorePages':bool(listing.get('next_page_token')),
+                  'roomCurrentDayCompletedVideos':room_complete,'roomDirectReadHttp':room_status,
+                  'roomDirectReadCode':room_read.get('code') if room_status!=200 else None,
+                  'subscriptionsHttp':subs_status,'subscriptionsCode':subs.get('code') if subs_status!=200 else None,
+                  'canManageSubscriptions':bool(scope&{'marketplace:write:event_subscription','marketplace:update:event_subscription'}),
+                  'recordingsWritten':0,'subscriptionsChanged':0,'published':False}
+          print(json.dumps(report))
