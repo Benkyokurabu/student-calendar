@@ -6359,8 +6359,8 @@
       }
     },
     "2026-12-12|4:45～6:15|minami|minami_j3_A_math|1": {
-      "content": "",
-      "page": "",
+      "content": "空間図形への応用",
+      "page": "P86",
       "report": "",
       "recordingUrl": "",
       "teacher": "工藤",
@@ -6370,7 +6370,10 @@
       "sessionNumber": "52",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "＃22，23",
+        "P89□１～P90□３"
+      ],
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
@@ -6484,7 +6487,7 @@
       }
     },
     "2026-12-12|6:35～8:05|hon|hon_j3_S_sci|1": {
-      "content": "",
+      "content": "単元テスト④",
       "page": "",
       "report": "",
       "recordingUrl": "",
@@ -6495,7 +6498,9 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "2026年過去問",
         "page": "",
@@ -6517,7 +6522,7 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-80c0-9fa1-f4432e944c42"
     },
     "2026-12-12|6:35～8:05|minami|minami_j1_B_math|2": {
-      "content": "",
+      "content": "まとめ",
       "page": "",
       "report": "",
       "recordingUrl": "",
@@ -6528,7 +6533,9 @@
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "P68～77"
+      ],
       "prevEntry": {
         "content": "",
         "page": "",
