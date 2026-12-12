@@ -1,0 +1,105 @@
+name: Publish three verified December journal lessons
+on:
+  push:
+    branches: [codex/read-current-month-journal-20261212]
+    paths:
+      - scripts/publish_three_december_journal_blanks.py
+      - .github/workflows/publish-three-december-journal-blanks.yml
+permissions:
+  contents: write
+concurrency:
+  group: south-j2-s-english-homework-20261204
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: g10-live-20261120
+          path: publication
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          path: verifier
+      - uses: actions/checkout@v4
+        with:
+          ref: 8afce5c0ec65504c74b83c2c82c79ca6e88f6fbd
+          persist-credentials: false
+          path: reader
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install -q openpyxl==3.1.5
+          if ! command -v rclone >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq rclone
+          fi
+      - name: Read three verified lessons from OneDrive
+        working-directory: publication
+        env:
+          RCLONE_CONF_B64: ${{ secrets.RCLONE_CONF_B64 }}
+        run: |
+          set -euo pipefail
+          umask 077
+          private_dir="$(mktemp -d "$RUNNER_TEMP/j2-s-english-XXXXXXXX")"
+          trap 'rm -rf -- "$private_dir"' EXIT
+          export RCLONE_CONFIG="$private_dir/rclone.conf"
+          printf '%s' "$RCLONE_CONF_B64" | base64 -d > "$RCLONE_CONFIG"
+          unset RCLONE_CONF_B64
+          export PYTHONPATH="$GITHUB_WORKSPACE/reader/scripts:$PWD/scripts"
+          python ../verifier/scripts/publish_three_december_journal_blanks.py "$PWD" "$private_dir/verified-private-plan"
+      - name: Verify exact publication scope before publishing
+        working-directory: publication
+        run: |
+          set -euo pipefail
+          if git diff --quiet; then
+            printf '{"phase":"already_current","originalsWritten":0,"published":false}\n'
+            exit 0
+          fi
+          test -z "$(git diff --name-only | grep -v -E '^journal_(2026-12|latest)[.]json$' || true)"
+          export PYTHONPATH="$GITHUB_WORKSPACE/verifier/scripts:$GITHUB_WORKSPACE/reader/scripts:$PWD/scripts"
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          from publish_three_december_journal_blanks import APPROVED
+          name = 'journal_2026-12.json'
+          assert subprocess.check_output(['git','diff','--name-only'],text=True).strip() == name
+          before = json.loads(subprocess.check_output(['git','show',f'HEAD:{name}']))
+          after = json.loads(Path(name).read_bytes())
+          assert before.keys() == after.keys()
+          assert all(before[field] == after[field] for field in before.keys() - {'entries'})
+          assert before['entries'].keys() == after['entries'].keys()
+          filled = {}
+          for key, old in before['entries'].items():
+              new = after['entries'][key]
+              delta = {field for field in old.keys() | new.keys() if old.get(field) != new.get(field)}
+              if not delta:
+                  continue
+              assert key in APPROVED and delta <= APPROVED[key] and all(not old.get(field) and new.get(field) for field in delta)
+              filled[key] = delta
+          assert filled
+          latest = Path('journal_latest.json')
+          if latest.exists():
+              current = json.loads(latest.read_bytes())
+              old_latest = json.loads(latest.read_bytes())
+              for key, fields in filled.items():
+                  if key not in current['entries']:
+                      continue
+                  for field in fields:
+                      if not current['entries'][key].get(field):
+                          current['entries'][key][field] = after['entries'][key][field]
+              if old_latest != current:
+                  latest.write_text(json.dumps(current,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          print(json.dumps({'phase':'target_scope_confirmed','changedLessons':len(filled),
+                            'changedFields':sum(map(len,filled.values())),'originalsWritten':0,'published':False}))
+          PY
+          git diff --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -u -- journal_2026-12.json journal_latest.json
+          git commit -m 'Fill verified blanks in three December lessons'
+          git push origin HEAD:refs/heads/g10-live-20261120
+          printf '{"phase":"published","originalsWritten":0,"published":true}\n'
