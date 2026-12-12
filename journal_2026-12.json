@@ -4567,8 +4567,8 @@
       }
     },
     "2026-12-09|6:35～8:05|minami|minami_j1_B_math|2": {
-      "content": "",
-      "page": "",
+      "content": "要点30扇形の弧の長さと面積まで",
+      "page": "p59まで",
       "report": "ｑ",
       "recordingUrl": "",
       "teacher": "森松",
@@ -4578,7 +4578,9 @@
       "sessionNumber": "45",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "p60～61、65"
+      ],
       "prevEntry": {
         "content": "扇形の中心角まで",
         "page": "p58まで",
@@ -4599,8 +4601,8 @@
       }
     },
     "2026-12-09|6:35～8:05|minami|minami_j3_A_math|1": {
-      "content": "",
-      "page": "",
+      "content": "三平方の定理要点３平面図形への応用",
+      "page": "P81",
       "report": "",
       "recordingUrl": "",
       "teacher": "工藤",
@@ -4610,7 +4612,10 @@
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "P79演習",
+        "＃10，11"
+      ],
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
