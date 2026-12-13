@@ -173,6 +173,28 @@ jobs:
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          baseline="$(git rev-parse HEAD)"
+          target_ref="refs/heads/$BENTAN_PUBLICATION_BRANCH"
           git add -- "$JOURNAL_FILE"
           git commit -m 'Refresh the verified current-month journal from read-only source copies'
-          git push origin "HEAD:refs/heads/$BENTAN_PUBLICATION_BRANCH"
+          if git push origin "HEAD:$target_ref"; then
+            exit 0
+          fi
+
+          git fetch --no-tags origin "$target_ref"
+          latest="$(git rev-parse FETCH_HEAD)"
+          if git merge-base --is-ancestor HEAD "$latest"; then
+            exit 0
+          fi
+          git merge-base --is-ancestor "$baseline" "$latest"
+          month="${JOURNAL_FILE#journal_}"
+          month="${month%.json}"
+          if ! git diff --quiet --no-renames "$baseline" "$latest" -- . \
+            ":(exclude,literal)recording_emergency_$month.json" \
+            ":(exclude,literal)zoom_recording_urls_$month.json" \
+            ':(exclude,literal)zoom_recording_urls.json'; then
+            printf '%s\n' 'Publication changed beyond recording data. Recheck the journal against the new baseline.' >&2
+            exit 1
+          fi
+          git rebase --onto "$latest" "$baseline"
+          git push origin "HEAD:$target_ref"
