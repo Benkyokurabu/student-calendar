@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-09T12:40:28.526578+00:00",
+  "generatedAt": "2026-12-13T09:18:33",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "content": "詩、短歌",
@@ -853,8 +853,8 @@
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "29",
-      "monthNum": "12",
-      "weekNum": "1",
+      "monthNum": "11",
+      "weekNum": "3",
       "homework": [
         "26芝柏第２回3⃣",
         "26専松(18日)1⃣2⃣"
@@ -884,7 +884,7 @@
       "recordingUrl": "",
       "teacher": "鈴木",
       "absence": "なし",
-      "curriculumProgress": "",
+      "curriculumProgress": "＋1",
       "note": "",
       "sessionNumber": "44",
       "monthNum": "12",
@@ -1908,10 +1908,10 @@
     "2026-12-04|4:55～6:15|hon|hon_e5_A_arith|3": {
       "content": "単元テスト④",
       "page": "",
-      "report": "",
+      "report": "単元テスト後解答解説を行った。",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "39",
@@ -2280,12 +2280,12 @@
     },
     "2026-12-04|6:35～8:05|minami|minami_j1_B_eng|3": {
       "content": "過去形②　不規則動詞",
-      "page": "",
+      "page": "#41まで",
       "report": "過去形の復習から。佐藤、柴はよくできていたが、授業態度が悪い。安田も最近はとても頑張っている。内田がかなり心配。",
       "recordingUrl": "",
       "teacher": "金子",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "－0.5",
       "note": "",
       "sessionNumber": "45",
       "monthNum": "12",
@@ -2318,7 +2318,7 @@
       "recordingUrl": "",
       "teacher": "高山",
       "absence": "福島・吉原",
-      "curriculumProgress": "",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "47",
       "monthNum": "12",
@@ -2383,7 +2383,7 @@
       "report": "",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
+      "absence": "野澤・大嶋・深井・長谷川×２\n平居",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "50",
@@ -2640,7 +2640,7 @@
         "report": "",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "",
+        "absence": "野澤・大嶋・深井・長谷川×２\n平居",
         "curriculumProgress": "",
         "note": "",
         "sessionNumber": "50",
@@ -2656,7 +2656,7 @@
       "recordingUrl": "",
       "teacher": "鈴木",
       "absence": "なし",
-      "curriculumProgress": "",
+      "curriculumProgress": "＋2",
       "note": "",
       "sessionNumber": "特",
       "monthNum": "12",
@@ -2674,7 +2674,7 @@
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "なし",
-        "curriculumProgress": "",
+        "curriculumProgress": "＋1",
         "note": "",
         "sessionNumber": "44",
         "monthNum": "12",
@@ -2937,7 +2937,7 @@
       "recordingUrl": "",
       "teacher": "工藤",
       "absence": "山田・鈴木・斎藤",
-      "curriculumProgress": "",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "48",
       "monthNum": "12",
@@ -3539,7 +3539,7 @@
       "recordingUrl": "",
       "teacher": "鈴木",
       "absence": "なし",
-      "curriculumProgress": "",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "47",
       "monthNum": "12",
@@ -4311,18 +4311,21 @@
       }
     },
     "2026-12-09|4:55～6:15|hon|hon_e5_A_jp|2": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "物語文",
+      "page": "練成テキストｐ９４～９５",
+      "report": "今回は物語文を扱った。事前に解説を厚めに行ったので、出来はかなり良かった。やはり途中でペラペラとしゃべりだす生徒が何名かいる。席替えのタイミングかもしれない。",
       "recordingUrl": "",
       "teacher": "岩本",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "漢字帳ｐ１７４～１７７",
+        "これまでの漢字帳を仕上げる"
+      ],
       "prevEntry": {
         "content": "物語文",
         "page": "練成テキストｐ９２～９３",
@@ -4342,18 +4345,20 @@
       }
     },
     "2026-12-09|4:55～6:15|hon|hon_e6_A_jp|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "短歌・俳句",
+      "page": "p68-69",
+      "report": "短歌は終了。俳句は2⃣の(２)まで。次回、短歌・俳句の練習を重ねるつもり。",
       "recordingUrl": "",
       "teacher": "金城",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "漢字p166-169"
+      ],
       "prevEntry": {
         "content": "詩：技法、短歌・俳句",
         "page": "p28-,68-",
@@ -4373,18 +4378,21 @@
       }
     },
     "2026-12-09|4:55～6:15|minami|minami_e4_A_arith|3": {
-      "content": "",
+      "content": "まとめ",
       "page": "",
-      "report": "",
+      "report": "清水は規則性の計算に近い考え方ができていた。あおやは、分数のまとめのプリントはあっさりと全部終わらせることができていた。七斗とはるたはなかなか大変。",
       "recordingUrl": "",
       "teacher": "工藤",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "（ドリルP144）",
+        "テスト勉強"
+      ],
       "prevEntry": {
         "content": "変わり方",
         "page": "P143",
@@ -4407,16 +4415,18 @@
     "2026-12-09|4:55～6:15|minami|minami_e6_A_arith|1": {
       "content": "単元テスト④",
       "page": "",
-      "report": "",
+      "report": "制限時間を延長した。やはりみな授業内容を完璧に覚えているという感じではないものの、平田千尋さんは比較的よく覚えていたようだった。",
       "recordingUrl": "",
       "teacher": "森松",
-      "absence": "",
-      "curriculumProgress": "",
-      "note": "",
+      "absence": "なし",
+      "curriculumProgress": "±0",
+      "note": "平田千尋71山本朝陽47嶋田のん40",
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "とき直しプリント"
+      ],
       "prevEntry": {
         "content": "まとめと演習",
         "page": "ホープテストプリント",
@@ -4441,16 +4451,19 @@
     "2026-12-09|6:35～8:05|hon|hon_j1_A_eng|1": {
       "content": "単元テスト④実施日",
       "page": "",
-      "report": "",
+      "report": "今回は単元テスト④を実施。全体的に６０，５０が多く、悪いと４０点台という結果だった。トップは野口の７２点。安定して点数が取れている。時間が足りなかった生徒が多くいた模様。",
       "recordingUrl": "",
       "teacher": "岩本",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "解き直し",
+        "次回リスニング、まるつけ"
+      ],
       "prevEntry": {
         "content": "過去形③／was,were",
         "page": "#51②まで",
@@ -4473,18 +4486,21 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-8015-bdaf-e7f4c265baf0"
     },
     "2026-12-09|6:35～8:05|hon|hon_j1_B_eng|2": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "過去形③／was were",
+      "page": "#46まで",
+      "report": "不規則動詞は、渡辺、宮田澪、藤枝が12問中10問正解とよくできていた。否定文・疑問文の作り方は類題を追加で解かせたところ、そこそこの出来。相変わらず写し間違いが多いので机間巡視の際に訂正していった。横関はオンラインだが集中して取り組めていた。",
       "recordingUrl": "",
       "teacher": "金子",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "－0.5",
       "note": "",
       "sessionNumber": "45",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "UNIT６、道案内の復習",
+        "次回は単元テスト④です。"
+      ],
       "prevEntry": {
         "content": "過去形②／不規則動詞",
         "page": "#37まで",
@@ -4505,18 +4521,20 @@
       }
     },
     "2026-12-09|6:35～8:05|hon|hon_j3_X_jp|4": {
-      "content": "",
+      "content": "26年芝柏終了、26年専松18日受験1⃣2⃣",
       "page": "",
-      "report": "",
+      "report": "芝柏を終えて専松へ。2⃣の論説はまぁ長い。専松の問は問２のみ。30段落目まで読み取り済み。",
       "recordingUrl": "",
       "teacher": "金城",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "30",
       "monthNum": "12",
-      "weekNum": "2",
-      "homework": [],
+      "weekNum": "1",
+      "homework": [
+        "26年専松(18日)3⃣"
+      ],
       "prevEntry": {
         "content": "26芝柏第２回1⃣終了、2⃣",
         "page": "",
@@ -4531,24 +4549,26 @@
         "curriculumProgress": "",
         "note": "",
         "sessionNumber": "29",
-        "monthNum": "12",
-        "weekNum": "1",
+        "monthNum": "11",
+        "weekNum": "3",
         "date": "2026-12-02"
       }
     },
     "2026-12-09|6:35～8:05|minami|minami_j1_A_math|3": {
-      "content": "",
+      "content": "プリント演習",
       "page": "",
-      "report": "",
+      "report": "ぷりんとにて、図形・作図・扇形の練習をした。園田が、少し理解できていない。",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "45",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "テスト学習"
+      ],
       "prevEntry": {
         "content": "章の問題",
         "page": "ｐ75要点24まで",
@@ -4559,7 +4579,7 @@
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "なし",
-        "curriculumProgress": "",
+        "curriculumProgress": "＋2",
         "note": "",
         "sessionNumber": "特",
         "monthNum": "12",
@@ -4568,18 +4588,20 @@
       }
     },
     "2026-12-09|6:35～8:05|minami|minami_j1_B_math|2": {
-      "content": "",
-      "page": "",
-      "report": "ｑ",
+      "content": "要点30扇形の弧の長さと面積まで",
+      "page": "p59まで",
+      "report": "佐藤壱星君は話を聞いていない。説明した直後でも何も手がつかない状態だった。佐藤壱星君に限ったことではないが少し授業態度が悪い者がいる。",
       "recordingUrl": "",
       "teacher": "森松",
-      "absence": "",
-      "curriculumProgress": "",
-      "note": "",
+      "absence": "なし",
+      "curriculumProgress": "±0",
+      "note": "次回の単元テストのためコンパスを必ず持ってくるように伝えてください。p52～54、p67以降は何も手を付けていないので必要なら使用してください。おそらく図形の移動なども大半が忘れています。",
       "sessionNumber": "45",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "p60～61、65"
+      ],
       "prevEntry": {
         "content": "扇形の中心角まで",
         "page": "p58まで",
@@ -4600,18 +4622,21 @@
       }
     },
     "2026-12-09|6:35～8:05|minami|minami_j3_A_math|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "三平方の定理要点３平面図形への応用",
+      "page": "P81",
+      "report": "三平方の定理に入った。ここまでのところは順調。本校から来た青木はやはりこのクラス内でも下の方かも。でもがんばってはいたと思う。",
       "recordingUrl": "",
       "teacher": "工藤",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "P79演習",
+        "＃10，11"
+      ],
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
@@ -4631,18 +4656,20 @@
       }
     },
     "2026-12-09|6:35～8:05|minami|minami_j3_X_jp|5": {
-      "content": "",
+      "content": "26年芝柏終了、26年専松18日受験1⃣2⃣",
       "page": "",
-      "report": "",
+      "report": "芝柏を終えて専松へ。2⃣の論説はまぁ長い。専松の問は問２のみ。30段落目まで読み取り済み。",
       "recordingUrl": "",
       "teacher": "金城",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "30",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "26年専松(18日)3⃣"
+      ],
       "prevEntry": {
         "content": "26芝柏第２回1⃣終了、2⃣",
         "page": "",
@@ -4663,18 +4690,20 @@
       }
     },
     "2026-12-09|8:25～9:55|hon|hon_j2_S_eng|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "文型",
+      "page": "#６まで",
+      "report": "今回は文型について扱った。やや難解な内容だったがみな頑張ってついてきていた。演習も基本的には問題なく出来ていた。一部受動態のところでbe動詞のミスがあった。",
       "recordingUrl": "",
       "teacher": "岩本",
-      "absence": "",
-      "curriculumProgress": "",
-      "note": "",
+      "absence": "なし",
+      "curriculumProgress": "＋1",
+      "note": "次回確認テストから",
       "sessionNumber": "47",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "#７～９"
+      ],
       "prevEntry": {
         "content": "受動態の書き替え",
         "page": "#５６まで",
@@ -4695,18 +4724,20 @@
       }
     },
     "2026-12-09|8:25～9:55|hon|hon_j3_A_jp|4": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "短歌終了、俳句",
+      "page": "p114-117",
+      "report": "俳句は季語まで、次回、切れ字の問題へ。とっとと俳句を終えて、次の単元へ。",
       "recordingUrl": "",
       "teacher": "金城",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "漢字p280-283"
+      ],
       "prevEntry": {
         "content": "詩の読解終了、短歌",
         "page": "要対p112-113、p114-",
@@ -4726,18 +4757,20 @@
       }
     },
     "2026-12-09|8:25～9:55|hon|hon_j3_X_math|6": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "2026中大附属",
+      "page": "技84終了",
+      "report": "中大附属の過去問を練習した。沢井・大久保らが頑張っている。次回は明治学院を練習。",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "30",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "明治学院"
+      ],
       "prevEntry": {
         "content": "2026大宮開成1回併願",
         "page": "",
@@ -4771,18 +4804,21 @@
       "weekNum": ""
     },
     "2026-12-09|8:25～9:55|minami|minami_j2_A_math|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "平行四辺形になる条件",
+      "page": "P38まで",
+      "report": "基本的にはよくできていた感じだった。合同を証明してから二等辺三角形であることを証明する問題を復習してみたが、半分以上は分かっているような印象を受けた。",
       "recordingUrl": "",
       "teacher": "工藤",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "佐藤・渡辺\n（他もいたかも・・）",
+      "curriculumProgress": "＋0.2",
       "note": "",
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "P82～86",
+        "テスト勉強"
+      ],
       "prevEntry": {
         "content": "平行四辺形①②",
         "page": "ｐ34要点⑯まで",
@@ -4805,16 +4841,18 @@
     "2026-12-09|8:25～9:55|minami|minami_j2_B_math|2": {
       "content": "単元テスト④",
       "page": "",
-      "report": "",
+      "report": "一部自信があるようなことを言っている者もいるが、みな細かい書き方まで理解できていない。合同な図形の対応する角、などの考え方が松浦礼奈さんなどわかっていなかった。",
       "recordingUrl": "",
       "teacher": "森松",
-      "absence": "",
-      "curriculumProgress": "",
-      "note": "",
+      "absence": "福島光雄\n松元波音",
+      "curriculumProgress": "±0",
+      "note": "来週来たとき採点する",
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "とき直しプリント"
+      ],
       "prevEntry": {
         "content": "まとめ",
         "page": "P23など",
@@ -4837,9 +4875,9 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-804d-b09d-dba50a4bf46b"
     },
     "2026-12-09|8:25～9:55|minami|minami_j3_A_jp|5": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "短歌終了、俳句",
+      "page": "p114-117",
+      "report": "俳句は季語まで、次回、切れ字の問題へ。とっとと俳句を終えて、次の単元へ。",
       "recordingUrl": "",
       "teacher": "金城",
       "absence": "",
@@ -4848,7 +4886,9 @@
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "漢字p280-283"
+      ],
       "prevEntry": {
         "content": "詩の読解終了、短歌",
         "page": "要対p112-113、p114-",
@@ -4868,18 +4908,20 @@
       }
     },
     "2026-12-09|8:25～9:55|minami|minami_j3_X_math|4": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "2026中大附属",
+      "page": "技84終了",
+      "report": "中大附属の過去問を練習した。沢井・大久保らが頑張っている。次回は明治学院を練習。",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "30",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "明治学院"
+      ],
       "prevEntry": {
         "content": "2026大宮開成1回併願",
         "page": "",
@@ -4899,18 +4941,20 @@
       }
     },
     "2026-12-10|4:55～6:15|hon|hon_e4_A_arith|3": {
-      "content": "",
+      "content": "まとめ",
       "page": "",
-      "report": "",
+      "report": "全体的によくできる。今日はプリントを使って復習した。ゆうすけは見直しが雑すぎるという問題がある。",
       "recordingUrl": "",
       "teacher": "工藤",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "テスト勉強"
+      ],
       "prevEntry": {
         "content": "かんたんな割合",
         "page": "P146を少し",
@@ -4930,18 +4974,20 @@
       }
     },
     "2026-12-10|4:55～6:15|hon|hon_e5_S_arith|2": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "多角形の面積",
+      "page": "新小問p108～109",
+      "report": "長谷川佳那汰君がやはり等積変形のイメージで苦労している。他の子はある程度できている。西川幸之介君などは応用的な計算方法を覚えていた。",
       "recordingUrl": "",
       "teacher": "森松",
-      "absence": "",
-      "curriculumProgress": "",
-      "note": "",
+      "absence": "松本雪之丞",
+      "curriculumProgress": "±0",
+      "note": "ホープテストの印刷用意する必要あるかもしれない。宿題は算数ドリルから多めに出す。",
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "新小問p110～111"
+      ],
       "prevEntry": {
         "content": "三角形と四角形の面積④",
         "page": "p97まで",
@@ -4963,17 +5009,19 @@
     },
     "2026-12-10|4:55～6:15|hon|hon_e6_A_eng|1": {
       "content": "単元テスト④実施日",
-      "page": "",
-      "report": "",
+      "page": "解説は大問４まで",
+      "report": "宿題のワーク答え合わせの後テスト。時間はみな大丈夫そうだったが、山本、伊原を除いてできはよくなさそう。宿題プリントと同じ問題もあったが、いまひとつだった。",
       "recordingUrl": "",
       "teacher": "真下",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "大問５の本文を日本語にしてくる"
+      ],
       "prevEntry": {
         "content": "Unit9",
         "page": "Travelp50/緑p88/ワークp29の３①まで",
@@ -4996,18 +5044,21 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-8093-b664-cbddee735c53"
     },
     "2026-12-10|4:55～6:15|minami|minami_e4_A_jp|3": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "同じ読み方をする漢字",
+      "page": "テキストP161-163",
+      "report": "漢字帳の学習後、テキストへ。本校と比べかなり劣る。ダン・髙橋七斗は大変。最後にこれまでの復習を入れて終了。",
       "recordingUrl": "",
       "teacher": "高山",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "漢字帳P180-181",
+        "単元テスト勉強"
+      ],
       "prevEntry": {
         "content": "ことわざの復習",
         "page": "",
@@ -5029,16 +5080,18 @@
     "2026-12-10|4:55～6:15|minami|minami_e5_A_eng|2": {
       "content": "単元テスト④実施日",
       "page": "",
-      "report": "",
+      "report": "単元テストを実施。やはり関根が突き抜けている。月森は単語、基本文ともにおろそかで集中力もない様子だった。ちかいうちに補講に呼ぶ。",
       "recordingUrl": "",
       "teacher": "金子",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "±",
       "note": "",
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "UNIT７～９復習",
         "page": "",
@@ -5061,18 +5114,20 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-8027-b54a-cb245a3c6cb3"
     },
     "2026-12-10|4:55～6:15|minami|minami_e6_A_jp|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "まとめ",
+      "page": "練成テキストｐｐ８６～８７",
+      "report": "今回はまとめとしてこれまでの復習をメインに行った。故事成語についてかなり忘れている生徒が多かったため、改めて解説をした。漢字については香月、篠田、井上はいい感じだったが、それ以外はまだ不安が残る。",
       "recordingUrl": "",
       "teacher": "岩本",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "テスト勉強"
+      ],
       "prevEntry": {
         "content": "短歌、俳句",
         "page": "練成テキストｐｐ７０～７１",
@@ -5092,18 +5147,20 @@
       }
     },
     "2026-12-10|6:35～8:05|hon|hon_j1_B_math|3": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "章の問題",
+      "page": "p71要点11まで",
+      "report": "垂直記号⊥の書き方など、みなが忘れているものが少しある。各種移動の考え方などは一応ある程度覚えている者が多い。",
       "recordingUrl": "",
       "teacher": "森松",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "戸部海晴",
+      "curriculumProgress": "±0",
       "note": "次回単元テスト",
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "p77まで"
+      ],
       "prevEntry": {
         "content": "要点30扇形の弧の長さと面積まで",
         "page": "p65まで",
@@ -5126,16 +5183,18 @@
     "2026-12-10|6:35～8:05|hon|hon_j1_S_math|2": {
       "content": "単元テスト④",
       "page": "",
-      "report": "",
+      "report": "平均は７０点代。弧の長さから割合を求められることは必須だと前回伝えたにもかかわらず、大宮、外前田ができていなかったので強めに注意した。採点してみないとわからないが全体としては例年よりやや低いくらいだろうか。",
       "recordingUrl": "",
       "teacher": "治彦",
       "absence": "",
-      "curriculumProgress": "",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "解き直し"
+      ],
       "prevEntry": {
         "content": "まとめ",
         "page": "ｐ76、77♯105、p90、91など",
@@ -5158,18 +5217,20 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-8054-a6de-e36c7d1d45df"
     },
     "2026-12-10|6:35～8:05|hon|hon_j2_X_math|4": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "関数と動点",
+      "page": "P63まで",
+      "report": "動点まで。野尻と玉水がよくできていた。",
       "recordingUrl": "",
       "teacher": "工藤",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "茂呂",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "11",
       "monthNum": "12",
       "weekNum": "1",
-      "homework": [],
+      "homework": [
+        "P65，67，69"
+      ],
       "prevEntry": {
         "content": "格子点",
         "page": "P57まで",
@@ -5189,18 +5250,20 @@
       }
     },
     "2026-12-10|6:35～8:05|hon|hon_j3_B_eng|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "L5#6",
+      "page": "本文p15の１行目まで",
+      "report": "黄色の小テから。今回は平居はふるわず。次回分も発音しつつ、和→英個所と英→和箇所を指定した。#6はところどころどこが動詞か、ゆえにどこが主語かを考えさせた。ingやto do、過去分詞は動詞にならないこと、主語には～はをつけて訳すことなども。",
       "recordingUrl": "",
       "teacher": "真下",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "和田",
+      "curriculumProgress": "－3",
       "note": "",
       "sessionNumber": "52",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "緑#7,黄色p125,p7～9の連語復習"
+      ],
       "prevEntry": {
         "content": "L5",
         "page": "＃６設問解説まで",
@@ -5221,18 +5284,20 @@
       }
     },
     "2026-12-10|6:35～8:05|hon|hon_j3_X_eng|6": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "大宮開成",
+      "page": "1⃣14行目まで",
+      "report": "島の独壇場。気合・出来具合も文句なし。金子はかなり力を落としている。永田は前回より上向き。他はあまり変わらず。",
       "recordingUrl": "",
       "teacher": "高山",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "30",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "明治学院"
+      ],
       "prevEntry": {
         "content": "大宮開成",
         "page": "大問4⃣⑸まで",
@@ -5255,16 +5320,18 @@
     "2026-12-10|6:35～8:05|minami|minami_j1_S_eng|2": {
       "content": "単元テスト④実施日",
       "page": "",
-      "report": "",
+      "report": "単元テストを実施。大問２の語形変化は、米倉と小原が設問を読まずに原形のまま書いてしまっていた。あらためて問題文をよく読むよう全体に注意した。解説まですべて終えて終了。",
       "recordingUrl": "",
       "teacher": "金子",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "±",
       "note": "",
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "過去形③was were",
         "page": "#51まで",
@@ -5287,18 +5354,20 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-8072-81e2-c085af81b69c"
     },
     "2026-12-10|6:35～8:05|minami|minami_j2_X_math|5": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "関数と動点",
+      "page": "P63まで",
+      "report": "動点まで。野尻と玉水がよくできていた。",
       "recordingUrl": "",
       "teacher": "工藤",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "茂呂",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "11",
       "monthNum": "12",
       "weekNum": "1",
-      "homework": [],
+      "homework": [
+        "P65，67，69"
+      ],
       "prevEntry": {
         "content": "格子点",
         "page": "P57まで",
@@ -5318,18 +5387,20 @@
       }
     },
     "2026-12-10|6:35～8:05|minami|minami_j3_B_eng|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "長文読解",
+      "page": "#１１まで",
+      "report": "今回は長文読解を扱った。英作文をまで書けている生徒もいたが、連語系の問題はやはりまだまだ弱い印象。小テストを継続する必要がある。",
       "recordingUrl": "",
       "teacher": "岩本",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "金子",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "連語ｐ２０～２１、２４～２５、２８～２９"
+      ],
       "prevEntry": {
         "content": "長文読解",
         "page": "#８まで",
@@ -5349,18 +5420,20 @@
       }
     },
     "2026-12-10|6:35～8:05|minami|minami_j3_X_eng|4": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "大宮開成",
+      "page": "1⃣14行目まで",
+      "report": "島の独壇場。気合・出来具合も文句なし。金子はかなり力を落としている。永田は前回より上向き。他はあまり変わらず。",
       "recordingUrl": "",
       "teacher": "高山",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "30",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "明治学院"
+      ],
       "prevEntry": {
         "content": "大宮開成",
         "page": "大問4⃣⑸まで",
@@ -5381,18 +5454,21 @@
       }
     },
     "2026-12-10|8:25～9:55|hon|hon_j2_A_math|2": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "要点18、平行四辺形になるための条件まで",
+      "page": "p38まで",
+      "report": "宮崎琉煌君が証明の書き方でかなり苦戦している。本人曰く基礎的な部分からかなり不安が大きいとのことだった。",
       "recordingUrl": "",
       "teacher": "森松",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "仮屋園己哉\n伊藤彩",
+      "curriculumProgress": "＋0.1",
       "note": "次回単元テスト",
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "p35、39～40",
+        "★★以外、丸付けも"
+      ],
       "prevEntry": {
         "content": "要点15平行四辺形の性質まで",
         "page": "p32まで",
@@ -5412,13 +5488,13 @@
       }
     },
     "2026-12-10|8:25～9:55|hon|hon_j3_B_math|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "三平方の定理③",
+      "page": "～p63",
+      "report": "学校のクラスにもよるが進度が速い。とりあえず宝満が引っ掛かっているというところまでを進めた。次回四角錐を復習しつつ進める。",
       "recordingUrl": "",
       "teacher": "治彦",
       "absence": "",
-      "curriculumProgress": "",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "51",
       "monthNum": "12",
@@ -5443,18 +5519,21 @@
       }
     },
     "2026-12-10|8:25～9:55|hon|hon_j3_S_eng|3": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "L6私立演習",
+      "page": "p52空欄(3)まで",
+      "report": "#6,7と春日部共栄のリスニングに時間をさいた。#6はみな正解だったが、#7はミスも。friendshipを知らない者もいた。春日部共栄のリスは県立と同じ形式であるのでみな取り組みやすかった様子だが、would like人toは平野など初見だったようだ。大問２はこちら主導で解釈していき進めたが時間切れ。すでにp59まで宿題化してあるので、新たな宿題は黄色のみで、単テの勉強をせよと伝えた。",
       "recordingUrl": "",
       "teacher": "真下",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "－1",
       "note": "",
       "sessionNumber": "52",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "黄色p14p#1英作文",
+        "単テ勉強"
+      ],
       "prevEntry": {
         "content": "L6",
         "page": "#5本文まで",
@@ -5475,18 +5554,20 @@
       }
     },
     "2026-12-10|8:25～9:55|minami|minami_j2_B_eng|2": {
-      "content": "",
+      "content": "unit６まとめ",
       "page": "",
-      "report": "",
+      "report": "今回は単元テスト④に向けてunit６のまとめを扱った。案の定かなり知識が抜けていたので、全体的に訳と音読をさせた。まだ完全に定着とはいかない様子。",
       "recordingUrl": "",
       "teacher": "岩本",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "テスト勉強"
+      ],
       "prevEntry": {
         "content": "比較まとめ",
         "page": "#４５まで",
@@ -5506,18 +5587,21 @@
       }
     },
     "2026-12-10|8:25～9:55|minami|minami_j3_A_eng|1": {
-      "content": "",
+      "content": "文法演習・分詞",
       "page": "",
-      "report": "",
+      "report": "小テスト後、#9-11と行う。その後演習の分詞へ。他動詞と自動詞の違いから解く方法を行ったが、数名このやり方を覚えていた。単願組はやる気があまり見られない。",
       "recordingUrl": "",
       "teacher": "高山",
-      "absence": "",
+      "absence": "韻",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "黄色P115/116/P148の#3",
+        "緑#12"
+      ],
       "prevEntry": {
         "content": "長文",
         "page": "＃８",
@@ -5538,18 +5622,20 @@
       }
     },
     "2026-12-11|4:55～6:15|hon|hon_e4_X_jp|4": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "映像を見る目,慣用句",
+      "page": "p72-73,154-",
+      "report": "池田さんが中受のため退塾したので、小金井くんと１：１の授業となった。前向きに臨んでくれておりすごく捗る。ただ解いていくだけでなく、多くの知識や考え方を与えていきたい。",
       "recordingUrl": "",
       "teacher": "金城",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "11",
       "monthNum": "12",
       "weekNum": "1",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "説明文／日本人の美点",
         "page": "テキストp64-",
@@ -5569,26 +5655,28 @@
       }
     },
     "2026-12-11|4:55～6:15|hon|hon_e5_A_arith|3": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "11三角形四角形の面積③",
+      "page": "ｐ88-ｐ93",
+      "report": "三角形四角形の面積。平行四辺形、三角形、台形、ひし形まで練習した",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "＋0.5",
       "note": "",
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "ドリルｐ86-91"
+      ],
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
         "homework": [],
-        "report": "",
+        "report": "単元テスト後解答解説を行った。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "",
+        "absence": "なし",
         "curriculumProgress": "",
         "note": "",
         "sessionNumber": "39",
@@ -5600,16 +5688,19 @@
     "2026-12-11|4:55～6:15|hon|hon_e6_A_arith|2": {
       "content": "単元テスト④",
       "page": "",
-      "report": "",
+      "report": "テストを実施。斉藤双子が休み。南教室に会わせて５０分で実施した",
       "recordingUrl": "",
       "teacher": "工藤",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "計算P82,83",
+        "解き直し"
+      ],
       "prevEntry": {
         "content": "まとめ",
         "page": "P99など",
@@ -5633,16 +5724,18 @@
     "2026-12-11|4:55～6:15|hon|hon_e6_S_arith|1": {
       "content": "単元テスト④",
       "page": "",
-      "report": "",
+      "report": "野尻は配布したプリントしなかったらしい。それで点数に文句をつけるのはよい度胸だがお門違いだと伝えた。平均は６０点くらい。伊原が無難に頑張っていた。",
       "recordingUrl": "",
       "teacher": "治彦",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "山根",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "解き直し（プリントを配布し忘れたので次回配布します）"
+      ],
       "prevEntry": {
         "content": "まとめ",
         "page": "ｐ106、118、120など",
@@ -5665,18 +5758,20 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-8012-9efa-c0e7b43b2bc8"
     },
     "2026-12-11|4:55～6:15|minami|minami_e4_X_jp|5": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "映像を見る目,慣用句",
+      "page": "p72-73,154-",
+      "report": "池田さんが中受のため退塾したので、小金井くんと１：１の授業となった。前向きに臨んでくれておりすごく捗る。ただ解いていくだけでなく、多くの知識や考え方を与えていきたい。",
       "recordingUrl": "",
       "teacher": "金城",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "11",
       "monthNum": "12",
       "weekNum": "1",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "説明文／日本人の美点",
         "page": "テキストp64-",
@@ -5696,18 +5791,20 @@
       }
     },
     "2026-12-11|4:55～6:15|minami|minami_e5_A_jp|3": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "説明文",
+      "page": "P96-97",
+      "report": "漢字帳は、秋野・岡崎・長澤が未完。次回までに仕上げてくるように指示。ことわざを復習し、説明文へ。難しい言葉が多く、説明しながら進めた。音読で終了。",
       "recordingUrl": "",
       "teacher": "高山",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "単元テスト勉強"
+      ],
       "prevEntry": {
         "content": "ことわざ",
         "page": "漢字帳P168",
@@ -5728,17 +5825,20 @@
     },
     "2026-12-11|4:55～6:15|minami|minami_e6_A_eng|2": {
       "content": "単元テスト④実施日",
-      "page": "",
-      "report": "",
+      "page": "解説は大問５の前半まで",
+      "report": "テストを実施。時間は十分そうだった。プリントで出していたところが全問正解がいなかったのが残念。本村がノート取り消極的すぎる。",
       "recordingUrl": "",
       "teacher": "真下",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "テストの大問５の後半を",
+        "日本語にしてくる"
+      ],
       "prevEntry": {
         "content": "Unit9残り",
         "page": "Travelp51/プリ(8)まで",
@@ -5763,16 +5863,18 @@
     "2026-12-11|4:55～6:15|minami|minami_e6_S_eng|1": {
       "content": "単元テスト④実施日",
       "page": "",
-      "report": "",
+      "report": "単元テストを実施。皆70点以上と本校よりも調子が良かった。90点台も２名いたので上々であった。",
       "recordingUrl": "",
       "teacher": "金子",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "UNIT11～13復習",
         "page": "",
@@ -5796,16 +5898,18 @@
     "2026-12-11|6:35～8:05|hon|hon_j1_A_math|3": {
       "content": "単元テスト④",
       "page": "",
-      "report": "",
+      "report": "全体的にかなりよくできていたかも。解説後は次回のパワポを見せるところまで終わった。",
       "recordingUrl": "",
       "teacher": "工藤",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "解き直し"
+      ],
       "prevEntry": {
         "content": "まとめ",
         "page": "P76など",
@@ -5829,16 +5933,18 @@
     "2026-12-11|6:35～8:05|hon|hon_j2_B_math|2": {
       "content": "単元テスト④",
       "page": "",
-      "report": "",
+      "report": "３５分のテスト後、解答解説をした。予想通り菅原が不調。補講をすることとした。",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "塩原",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "解きなおし"
+      ],
       "prevEntry": {
         "content": "まとめ",
         "page": "",
@@ -5860,18 +5966,20 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-800a-90e3-e16682a7c508"
     },
     "2026-12-11|6:35～8:05|hon|hon_j2_S_math|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "確率①～⑤",
+      "page": "ｐ２～15",
+      "report": "確率へ入る。トランプの説明に少々時間がかかった。その後は普通に進めていけた。斎藤が少し様子がおかしかったが樹形図はかけていた模様。その他、疋田、玉水、山田がオンライン。並べ方、選び方を一度にやったので次回この区別がついているかがやや心配。次回の宿題で8⃣をチェック。",
       "recordingUrl": "",
       "teacher": "治彦",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "清宮",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "ｐ28～30"
+      ],
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
@@ -5882,7 +5990,7 @@
         "recordingUrl": "",
         "teacher": "工藤",
         "absence": "山田・鈴木・斎藤",
-        "curriculumProgress": "",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "48",
         "monthNum": "12",
@@ -5891,18 +5999,20 @@
       }
     },
     "2026-12-11|6:35～8:05|hon|hon_j3_S_jp|4": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "俳句終了、文学史①",
+      "page": "要対p116-117、p140",
+      "report": "p116-117の俳句を終えたのち、文学史に入った。歴史的な背景もじっくりと伝えながら、平安まで。次回、奈良、平安の書物を覚えているかどうか確認後、続きへ入る。次回で文学史は終わらせる。",
       "recordingUrl": "",
       "teacher": "金城",
-      "absence": "",
+      "absence": "三上、伊東",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "漢字p275-278/入試頻出"
+      ],
       "prevEntry": {
         "content": "短歌終了、俳句",
         "page": "要対p114-115,116-117",
@@ -5923,17 +6033,20 @@
     },
     "2026-12-11|6:35～8:05|minami|minami_j1_A_eng|2": {
       "content": "単元テスト④実施日",
-      "page": "",
-      "report": "",
+      "page": "解説は大問３まで",
+      "report": "テストは時間的には足りていたようだ。整序作文は、授業中にたくさん練習したところも出ていたが出来は悪そう。大問３は藤井以外は７割はクリア。",
       "recordingUrl": "",
       "teacher": "真下",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "菊地",
+      "curriculumProgress": "－1",
       "note": "",
       "sessionNumber": "47",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "#44/45/47/48",
+        "テスト持参/大問４からやり直し"
+      ],
       "prevEntry": {
         "content": "be動詞の過去形",
         "page": "＃４６まで",
@@ -5955,29 +6068,31 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-8085-ab9c-cc048a171427"
     },
     "2026-12-11|6:35～8:05|minami|minami_j1_B_eng|3": {
-      "content": "",
+      "content": "単元テスト④実施日",
       "page": "",
-      "report": "",
+      "report": "単元テストを実施。解説を入れるごとに男子が騒がしくなってしまうのでその都度注意した。本当に幼い子が多い。矢﨑、塚原は解説のときに積極的に発言をしてくれた。",
       "recordingUrl": "",
       "teacher": "金子",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "過去形②　不規則動詞",
-        "page": "",
+        "page": "#41まで",
         "homework": [
           "#40、44、45"
         ],
         "report": "過去形の復習から。佐藤、柴はよくできていたが、授業態度が悪い。安田も最近はとても頑張っている。内田がかなり心配。",
         "recordingUrl": "",
         "teacher": "金子",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "なし",
+        "curriculumProgress": "－0.5",
         "note": "",
         "sessionNumber": "45",
         "monthNum": "12",
@@ -5988,18 +6103,21 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-800e-aef9-f0f00b3d12f4"
     },
     "2026-12-11|6:35～8:05|minami|minami_j2_A_eng|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "比較",
+      "page": "＃４６",
+      "report": "比較の続きから。基本三用法の復習を行い、as-as posiibleまで完了。栄中女子はできがあまりよろしくない。関はここにきて良化中。",
       "recordingUrl": "",
       "teacher": "高山",
-      "absence": "",
+      "absence": "川村",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "#43/47",
+        "次回の単元テスト勉強"
+      ],
       "prevEntry": {
         "content": "比較まとめ",
         "page": "#38①まで",
@@ -6010,7 +6128,7 @@
         "recordingUrl": "",
         "teacher": "高山",
         "absence": "福島・吉原",
-        "curriculumProgress": "",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "47",
         "monthNum": "12",
@@ -6019,9 +6137,9 @@
       }
     },
     "2026-12-11|6:35～8:05|minami|minami_j3_S_jp|5": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "俳句終了、文学史①",
+      "page": "要対p116-117、p140",
+      "report": "p116-117の俳句を終えたのち、文学史に入った。歴史的な背景もじっくりと伝えながら、平安まで。次回、奈良、平安の書物を覚えているかどうか確認後、続きへ入る。次回で文学史は終わらせる。",
       "recordingUrl": "",
       "teacher": "金城",
       "absence": "",
@@ -6030,7 +6148,9 @@
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "漢字p275-278/入試頻出"
+      ],
       "prevEntry": {
         "content": "短歌終了、俳句",
         "page": "要対p114-115,116-117",
@@ -6050,18 +6170,20 @@
       }
     },
     "2026-12-11|8:25～9:55|hon|hon_j3_A_math|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "要点４空間図形への利用",
+      "page": "ｐ89＃27",
+      "report": "三平方の空間図形へ。円錐、四角錐や対角線、最短距離などの問題を練習した。",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "和田・三上",
+      "curriculumProgress": "＋1.5",
       "note": "",
       "sessionNumber": "52",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "＃28-ｐ90□５まで"
+      ],
       "prevEntry": {
         "content": "３平面図形への利用",
         "page": "P83＃15まで",
@@ -6081,18 +6203,21 @@
       }
     },
     "2026-12-11|8:25～9:55|hon|hon_j3_S_math|2": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "空間図形まで",
+      "page": "P57まで",
+      "report": "一応カリキュラム通り。自習問題は基本的に自習としてあります。次回が明日なので宿題は上記の通りにしました。次回に向けての宿題はカリキュラム通りにたくさん出してください。",
       "recordingUrl": "",
       "teacher": "工藤",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "52",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "#19①～⑯",
+        "計算P9,10"
+      ],
       "prevEntry": {
         "content": "平面図形",
         "page": "P45まで",
@@ -6113,9 +6238,9 @@
       }
     },
     "2026-12-11|8:25～9:55|minami|minami_j2_S_eng|2": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "受動態",
+      "page": "#56まで",
+      "report": "不規則動詞のテストから。その後は受動態を進めた。やはり時制のミス、主語の数とあっていないミスが見受けられ、何度も注意喚起しながら。堀口がやはり一番ミスが多い感じ。補講でどこまで補えるか。",
       "recordingUrl": "",
       "teacher": "真下",
       "absence": "",
@@ -6124,12 +6249,15 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "#55,57,テスト勉強"
+      ],
       "prevEntry": {
         "content": "受動態",
         "page": "#45①まで",
         "homework": [
-          "不規則動詞21から30を覚える"
+          "不規則動詞21から30を覚える",
+          "#44,45②,47から49"
         ],
         "report": "不規則動詞テストは前回よりも満点が増え、川島と堀口が一つミスだった以外は満点。次回も頑張ろうと伝えた。受動態を進め、連語のところではwithのタイプの共通点、be madeではintoのイメージも伝えた。",
         "recordingUrl": "",
@@ -6144,18 +6272,21 @@
       }
     },
     "2026-12-11|8:25～9:55|minami|minami_j3_S_eng|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "埼玉・春日部共栄リスニング",
+      "page": "P51まで",
+      "report": "本日は、埼玉のリスニング、春日部共栄のリスニングを中心。全問正解は金子１人のみだったが、平均して4/6問は正解できていた。最後の５分で共栄の整序問題に取り組ませ、□２の長文は明日までの宿題とした。",
       "recordingUrl": "",
       "teacher": "金子",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "52",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "春共長文□２",
+        "連語　英作＃５"
+      ],
       "prevEntry": {
         "content": "ＲＴ６お茶の水女子",
         "page": "P36-37",
@@ -6176,77 +6307,83 @@
       }
     },
     "2026-12-12|2:55～4:25|minami|minami_j3_S_eng|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "春日部共栄",
+      "page": "2⃣4⃣完了",
+      "report": "全訳せずに、解法のみに絞って行った。金子・永田はＸで行っていることもあり、よく理解できていた。小野・宮川は少々怪しい。清水・高橋・内田はおまめ状態。",
       "recordingUrl": "",
       "teacher": "高山",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
-      "note": "",
+      "note": "英作＃５の後、春日部共栄の□２→□４（整序）をお願いします。□３は宿題としてください。／金子",
       "sessionNumber": "53",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "春日共3⃣",
+        "英作＃６"
+      ],
       "prevEntry": {
-        "content": "ＲＴ６お茶の水女子",
-        "page": "P36-37",
+        "content": "埼玉・春日部共栄リスニング",
+        "page": "P51まで",
         "homework": [
-          "黄色P148の#4",
-          "緑＃５"
+          "春共長文□２",
+          "連語　英作＃５"
         ],
-        "report": "解釈しながら行った。女子・米倉・篠田・内田は全般的にできない。金子も力を落としている印象。永田が孤軍奮闘という具合だった。",
+        "report": "本日は、埼玉のリスニング、春日部共栄のリスニングを中心。全問正解は金子１人のみだったが、平均して4/6問は正解できていた。最後の５分で共栄の整序問題に取り組ませ、□２の長文は明日までの宿題とした。",
         "recordingUrl": "",
-        "teacher": "高山",
-        "absence": "具志堅",
+        "teacher": "金子",
+        "absence": "なし",
         "curriculumProgress": "",
-        "note": "P36、37長文の解説からお願いします。その後のリスニングは終わっています。／金子",
-        "sessionNumber": "51",
+        "note": "",
+        "sessionNumber": "52",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-05"
+        "weekNum": "3",
+        "date": "2026-12-11"
       }
     },
     "2026-12-12|4:45～6:15|hon|hon_j3_S_math|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "【７】確率",
+      "page": "ｐ73⑫まで",
+      "report": "資料の整理・確率の途中までで終了した。クラス内での出来の差が大きいようだった。宿題を真面目にやっているものと、途中までのものがいる。",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "53",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "ｐ73.74",
+        "Ｓ②ｐ1-ｐ3・計算ｐ11.12"
+      ],
       "prevEntry": {
-        "content": "平面図形",
-        "page": "P45まで",
+        "content": "空間図形まで",
+        "page": "P57まで",
         "homework": [
-          "P46～65",
-          "計算P6～8／解き直し"
+          "#19①～⑯",
+          "計算P9,10"
         ],
-        "report": "自習問題の解説まではできなかったが一応カリキュラム通りには進むことができた。",
+        "report": "一応カリキュラム通り。自習問題は基本的に自習としてあります。次回が明日なので宿題は上記の通りにしました。次回に向けての宿題はカリキュラム通りにたくさん出してください。",
         "recordingUrl": "",
         "teacher": "工藤",
         "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "51",
+        "sessionNumber": "52",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-05"
+        "weekNum": "3",
+        "date": "2026-12-11"
       }
     },
     "2026-12-12|4:45～6:15|minami|minami_j3_A_math|1": {
       "content": "空間図形への応用",
       "page": "P86",
-      "report": "",
+      "report": "平面図形が終わって、少しだけ空間図形に入ることができた。最後少し急いでしまったので次回はその確認から始めたい。",
       "recordingUrl": "",
       "teacher": "工藤",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "なし",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "52",
       "monthNum": "12",
@@ -6256,21 +6393,22 @@
         "P89□１～P90□３"
       ],
       "prevEntry": {
-        "content": "単元テスト④",
-        "page": "",
+        "content": "三平方の定理要点３平面図形への応用",
+        "page": "P81",
         "homework": [
-          "解きなおし"
+          "P79演習",
+          "＃10，11"
         ],
-        "report": "テストを実施。江川欠席。",
+        "report": "三平方の定理に入った。ここまでのところは順調。本校から来た青木はやはりこのクラス内でも下の方かも。でもがんばってはいたと思う。",
         "recordingUrl": "",
         "teacher": "工藤",
-        "absence": "江川",
+        "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "2",
+        "date": "2026-12-09"
       }
     },
     "2026-12-12|4:55～6:15|hon|hon_special_英語　　補講②|2": {
@@ -6304,50 +6442,54 @@
     "2026-12-12|6:35～8:05|hon|hon_j1_B_eng|3": {
       "content": "単元テスト④実施日",
       "page": "",
-      "report": "",
+      "report": "単元テストを実施。トップは渡辺の64点。Aを混ぜても上位に位置しているので、Aに上げることも考える。他は50～30台が多い。詳しい勉強方法を授業中に何度も伝えたが響かず。Here We Goの問題だけでももう少しは取れてほしかった・・・。",
       "recordingUrl": "",
       "teacher": "金子",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
-        "content": "過去形②／不規則動詞",
-        "page": "#37まで",
+        "content": "過去形③／was were",
+        "page": "#46まで",
         "homework": [
-          "#44、45",
-          "不規則動詞12個覚えてくる"
+          "UNIT６、道案内の復習",
+          "次回は単元テスト④です。"
         ],
-        "report": "まずは過去形の文のおさらいをしてから演習問題の続きへ。復習を入れた後だったので出来は良かった。その後は不規則動詞へ。原形の意味も忘れていることが多そうだったので、原形と過去形の意味をそれぞれ確認。本日は＃37でのスペル練習に時間を使った。",
+        "report": "不規則動詞は、渡辺、宮田澪、藤枝が12問中10問正解とよくできていた。否定文・疑問文の作り方は類題を追加で解かせたところ、そこそこの出来。相変わらず写し間違いが多いので机間巡視の際に訂正していった。横関はオンラインだが集中して取り組めていた。",
         "recordingUrl": "",
         "teacher": "金子",
-        "absence": "戸部",
+        "absence": "なし",
         "curriculumProgress": "－0.5",
         "note": "",
-        "sessionNumber": "44",
+        "sessionNumber": "45",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "2",
+        "date": "2026-12-09"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80d4-9a47-d124760580d0"
     },
     "2026-12-12|6:35～8:05|hon|hon_j3_A_soc|2": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "労働終了、需要と供給",
+      "page": "p168",
+      "report": "労働は多少の演習もこなしながら進めた。需要と供給は、こうなったらどうなる？とやり取りしながら進めた。次回、曲線。",
       "recordingUrl": "",
       "teacher": "金城",
-      "absence": "",
+      "absence": "平居",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "マイクリアp1691⃣～3⃣"
+      ],
       "prevEntry": {
         "content": "株式会社",
         "page": "p164,p168",
@@ -6370,11 +6512,11 @@
     "2026-12-12|6:35～8:05|hon|hon_j3_S_sci|1": {
       "content": "単元テスト④",
       "page": "",
-      "report": "",
+      "report": "40分のテスト後、解答解説を行った。那須がトップの点数だった。",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "矢口",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "48",
       "monthNum": "12",
@@ -6405,12 +6547,12 @@
     "2026-12-12|6:35～8:05|minami|minami_j1_B_math|2": {
       "content": "まとめ",
       "page": "",
-      "report": "",
+      "report": "おうぎ形の確認と、作図の練習をした。そのあとP68～６９あたりを少し復習して終了。その続きを一応P77まで宿題としました。コンパスに関しては言うのを忘れてしまいました！",
       "recordingUrl": "",
       "teacher": "工藤",
-      "absence": "",
-      "curriculumProgress": "",
-      "note": "",
+      "absence": "佐藤・矢崎・大橋",
+      "curriculumProgress": "±0",
+      "note": "次回単元テスト",
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "3",
@@ -6418,15 +6560,17 @@
         "P68～77"
       ],
       "prevEntry": {
-        "content": "",
-        "page": "",
-        "homework": [],
-        "report": "ｑ",
+        "content": "要点30扇形の弧の長さと面積まで",
+        "page": "p59まで",
+        "homework": [
+          "p60～61、65"
+        ],
+        "report": "佐藤壱星君は話を聞いていない。説明した直後でも何も手がつかない状態だった。佐藤壱星君に限ったことではないが少し授業態度が悪い者がいる。",
         "recordingUrl": "",
         "teacher": "森松",
-        "absence": "",
-        "curriculumProgress": "",
-        "note": "",
+        "absence": "なし",
+        "curriculumProgress": "±0",
+        "note": "次回の単元テストのためコンパスを必ず持ってくるように伝えてください。p52～54、p67以降は何も手を付けていないので必要なら使用してください。おそらく図形の移動なども大半が忘れています。",
         "sessionNumber": "45",
         "monthNum": "12",
         "weekNum": "2",
@@ -6434,50 +6578,55 @@
       }
     },
     "2026-12-12|6:35～8:05|minami|minami_j3_A_eng|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "関係詞1⃣",
+      "page": "1⃣⑴まで",
+      "report": "小テスト後、分詞・長文・関係詞へと進めた。分詞の理解は板谷が遅れ気味。先日の克が聞いたか原澤・江川も何とかしのいでいた。長文が主体になってきているので全体を注視する。",
       "recordingUrl": "",
       "teacher": "高山",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "52",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "黄色：p117-118/P148#4",
+        "緑色：P34-39"
+      ],
       "prevEntry": {
-        "content": "長文",
-        "page": "＃８",
+        "content": "文法演習・分詞",
+        "page": "",
         "homework": [
-          "黄：P111/114/148の＃２",
-          "緑：#9-11"
+          "黄色P115/116/P148の#3",
+          "緑#12"
         ],
-        "report": "語彙・英作文後、県立長文へ。油谷は何を言っているかわからないことが多い。補講に呼ぶ。総じて、徐々に上げてきてはいるが、Ｂから上がってきた子たちはしんどい状況。",
+        "report": "小テスト後、#9-11と行う。その後演習の分詞へ。他動詞と自動詞の違いから解く方法を行ったが、数名このやり方を覚えていた。単願組はやる気があまり見られない。",
         "recordingUrl": "",
         "teacher": "高山",
-        "absence": "なし",
+        "absence": "韻",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       }
     },
     "2026-12-12|8:25～9:55|hon|hon_j3_A_sci|2": {
-      "content": "",
+      "content": "単元テスト④",
       "page": "",
-      "report": "",
+      "report": "40分のテスト後、解答解説。矢田・青木らが60点越えでトップの模様。",
       "recordingUrl": "",
       "teacher": "鈴木",
-      "absence": "",
-      "curriculumProgress": "",
+      "absence": "平居",
+      "curriculumProgress": "±0",
       "note": "",
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "６表・グラフ",
         "page": "ｐ260□２-１まで",
@@ -6488,7 +6637,7 @@
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "なし",
-        "curriculumProgress": "",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "47",
         "monthNum": "12",
@@ -6499,18 +6648,21 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-80a3-bd90-e45b4ddc08e8"
     },
     "2026-12-12|8:25～9:55|hon|hon_j3_S_soc|1": {
-      "content": "",
-      "page": "",
-      "report": "",
+      "content": "財政政策、金融政策終了",
+      "page": "p170",
+      "report": "次回、財政。経済分野は次回で終了。",
       "recordingUrl": "",
       "teacher": "金城",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "マイクリアp171〇込み",
+        "ドリルp106-107〇込み"
+      ],
       "prevEntry": {
         "content": "需要と供給、日銀",
         "page": "p168,170",
@@ -6547,7 +6699,7 @@
     "2026-12-12|8:25～9:55|minami|minami_j3_A_eng|1": {
       "content": "",
       "page": "",
-      "report": "",
+      "report": "←にまとめた",
       "recordingUrl": "",
       "teacher": "高山",
       "absence": "",
@@ -6558,22 +6710,22 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "長文",
-        "page": "＃８",
+        "content": "関係詞1⃣",
+        "page": "1⃣⑴まで",
         "homework": [
-          "黄：P111/114/148の＃２",
-          "緑：#9-11"
+          "黄色：p117-118/P148#4",
+          "緑色：P34-39"
         ],
-        "report": "語彙・英作文後、県立長文へ。油谷は何を言っているかわからないことが多い。補講に呼ぶ。総じて、徐々に上げてきてはいるが、Ｂから上がってきた子たちはしんどい状況。",
+        "report": "小テスト後、分詞・長文・関係詞へと進めた。分詞の理解は板谷が遅れ気味。先日の克が聞いたか原澤・江川も何とかしのいでいた。長文が主体になってきているので全体を注視する。",
         "recordingUrl": "",
         "teacher": "高山",
         "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "52",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "3",
+        "date": "2026-12-12"
       }
     },
     "2026-12-12|8:25～9:55|minami|minami_special_数学　　補講②|2": {
@@ -6934,7 +7086,7 @@
       "teacher": "高山",
       "absence": "",
       "curriculumProgress": "",
-      "note": "",
+      "note": "P34,36の答え合わせの後、＃13をお願いします。／金子",
       "sessionNumber": "52",
       "monthNum": "12",
       "weekNum": "3",
@@ -7297,22 +7449,22 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "平行四辺形①②",
-        "page": "ｐ34要点⑯まで",
+        "content": "平行四辺形になる条件",
+        "page": "P38まで",
         "homework": [
-          "＃33、35、37",
-          "ｐ82～86（来週まで）"
+          "P82～86",
+          "テスト勉強"
         ],
-        "report": "宿題の出来はかなり良くなかったので、説明に時間がかかってしまった。菱沼、後久保が相変わらず仮定を図に書いていないし、定理なども忘れがち。さらに新しく入った渡辺、飯島なども証明の基本がないので非常に厳しそう。補講で補われるかが心配。とりあえず単元テストの範囲は終わっているので、宿題は少なめに、明日までとした。",
+        "report": "基本的にはよくできていた感じだった。合同を証明してから二等辺三角形であることを証明する問題を復習してみたが、半分以上は分かっているような印象を受けた。",
         "recordingUrl": "",
-        "teacher": "治彦",
-        "absence": "石田",
-        "curriculumProgress": "－0.4",
-        "note": "次回明日、来週単元テスト",
-        "sessionNumber": "47",
+        "teacher": "工藤",
+        "absence": "佐藤・渡辺\n（他もいたかも・・）",
+        "curriculumProgress": "＋0.2",
+        "note": "",
+        "sessionNumber": "48",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-08"
+        "weekNum": "3",
+        "date": "2026-12-09"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-8055-ad87-e757887f17b8"
@@ -7586,20 +7738,21 @@
       "homework": [],
       "prevEntry": {
         "content": "物語文",
-        "page": "練成テキストｐ９２～９３",
+        "page": "練成テキストｐ９４～９５",
         "homework": [
-          "漢字帳ｐ１６９～１７２"
+          "漢字帳ｐ１７４～１７７",
+          "これまでの漢字帳を仕上げる"
         ],
-        "report": "今回は物語文を扱った。心理描写が繊細な内容だったため、登場人物の気持ちを想像するのが少し難しかったよう。登場人物の立場などをしっかりと考えるよう伝えた。",
+        "report": "今回は物語文を扱った。事前に解説を厚めに行ったので、出来はかなり良かった。やはり途中でペラペラとしゃべりだす生徒が何名かいる。席替えのタイミングかもしれない。",
         "recordingUrl": "",
         "teacher": "岩本",
         "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "39",
+        "sessionNumber": "40",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "2",
+        "date": "2026-12-09"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-8051-a7b6-df5767382025"
@@ -7618,21 +7771,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "詩：技法、短歌・俳句",
-        "page": "p28-,68-",
+        "content": "短歌・俳句",
+        "page": "p68-69",
         "homework": [
-          "漢字p161-164"
+          "漢字p166-169"
         ],
-        "report": "p6821⃣問２は未。短歌は歴史的な事例も伝えながら、問題を進めながら解説している。次回、問２で句切れの解説をしたのち、俳句へ入る。",
+        "report": "短歌は終了。俳句は2⃣の(２)まで。次回、短歌・俳句の練習を重ねるつもり。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "39",
+        "sessionNumber": "40",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "2",
+        "date": "2026-12-09"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80fb-979b-f7a074f01318"
@@ -7651,22 +7804,22 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "変わり方",
-        "page": "P143",
+        "content": "まとめ",
+        "page": "",
         "homework": [
-          "ドリルP140，141",
-          "計算P83～85"
+          "（ドリルP144）",
+          "テスト勉強"
         ],
-        "report": "変わり方に入った。問題文を読まずに例題と同じ規則で表を埋めていた。全員。問題を読むということの重要性を伝えていかなければならない。",
+        "report": "清水は規則性の計算に近い考え方ができていた。あおやは、分数のまとめのプリントはあっさりと全部終わらせることができていた。七斗とはるたはなかなか大変。",
         "recordingUrl": "",
         "teacher": "工藤",
         "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "39",
+        "sessionNumber": "40",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "2",
+        "date": "2026-12-09"
       },
       "hidden": true,
       "recordingPublicationKey": "test:423f0120-80a7-81ea-87fa-c5e32e727315"
@@ -7687,13 +7840,15 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "とき直しプリント"
+        ],
+        "report": "制限時間を延長した。やはりみな授業内容を完璧に覚えているという感じではないものの、平田千尋さんは比較的よく覚えていたようだった。",
         "recordingUrl": "",
         "teacher": "森松",
-        "absence": "",
-        "curriculumProgress": "",
-        "note": "",
+        "absence": "なし",
+        "curriculumProgress": "±0",
+        "note": "平田千尋71山本朝陽47嶋田のん40",
         "sessionNumber": "40",
         "monthNum": "12",
         "weekNum": "2",
@@ -7716,12 +7871,15 @@
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "解き直し",
+          "次回リスニング、まるつけ"
+        ],
+        "report": "今回は単元テスト④を実施。全体的に６０，５０が多く、悪いと４０点台という結果だった。トップは野口の７２点。安定して点数が取れている。時間が足りなかった生徒が多くいた模様。",
         "recordingUrl": "",
         "teacher": "岩本",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "なし",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "46",
         "monthNum": "12",
@@ -7745,11 +7903,13 @@
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "なし"
+        ],
+        "report": "単元テストを実施。トップは渡辺の64点。Aを混ぜても上位に位置しているので、Aに上げることも考える。他は50～30台が多い。詳しい勉強方法を授業中に何度も伝えたが響かず。Here We Goの問題だけでももう少しは取れてほしかった・・・。",
         "recordingUrl": "",
         "teacher": "金子",
-        "absence": "",
+        "absence": "なし",
         "curriculumProgress": "",
         "note": "",
         "sessionNumber": "46",
@@ -7767,27 +7927,26 @@
       "absence": "",
       "curriculumProgress": "",
       "note": "",
-      "sessionNumber": "31",
+      "sessionNumber": "30",
       "monthNum": "12",
-      "weekNum": "3",
+      "weekNum": "2",
       "homework": [],
       "prevEntry": {
-        "content": "26芝柏第２回1⃣終了、2⃣",
+        "content": "26年芝柏終了、26年専松18日受験1⃣2⃣",
         "page": "",
         "homework": [
-          "26芝柏第２回3⃣",
-          "26専松(18日)1⃣2⃣"
+          "26年専松(18日)3⃣"
         ],
-        "report": "芝柏は2⃣問５まで。やはり1⃣の論説に時間がかかった、小説はそこまで難しいわけでもない。次回は専松にも入る予定だが、専松を本気でやると、去年の経験から死ぬほど時間がかかる。抜粋する。",
+        "report": "芝柏を終えて専松へ。2⃣の論説はまぁ長い。専松の問は問２のみ。30段落目まで読み取り済み。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "29",
+        "sessionNumber": "30",
         "monthNum": "12",
         "weekNum": "1",
-        "date": "2026-12-02"
+        "date": "2026-12-09"
       }
     },
     "2026-12-16|6:35～8:05|minami|minami_j1_A_math|3": {
@@ -7804,21 +7963,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "章の問題",
-        "page": "ｐ75要点24まで",
+        "content": "プリント演習",
+        "page": "",
         "homework": [
-          "ｐ77"
+          "テスト学習"
         ],
-        "report": "まとめ問題を練習した。小原・古山は遅刻で入ってきた。",
+        "report": "ぷりんとにて、図形・作図・扇形の練習をした。園田が、少し理解できていない。",
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "特",
+        "sessionNumber": "45",
         "monthNum": "12",
-        "weekNum": "特",
-        "date": "2026-12-05"
+        "weekNum": "2",
+        "date": "2026-12-09"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80a1-a8b0-df4dab365e75"
@@ -7837,19 +7996,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "",
+        "content": "まとめ",
         "page": "",
-        "homework": [],
-        "report": "ｑ",
+        "homework": [
+          "P68～77"
+        ],
+        "report": "おうぎ形の確認と、作図の練習をした。そのあとP68～６９あたりを少し復習して終了。その続きを一応P77まで宿題としました。コンパスに関しては言うのを忘れてしまいました！",
         "recordingUrl": "",
-        "teacher": "森松",
-        "absence": "",
-        "curriculumProgress": "",
-        "note": "",
-        "sessionNumber": "45",
+        "teacher": "工藤",
+        "absence": "佐藤・矢崎・大橋",
+        "curriculumProgress": "±0",
+        "note": "次回単元テスト",
+        "sessionNumber": "46",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-09"
+        "weekNum": "3",
+        "date": "2026-12-12"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-8097-b6ed-c327e64585a2"
@@ -7868,21 +8029,22 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "単元テスト④",
-        "page": "",
+        "content": "空間図形への応用",
+        "page": "P86",
         "homework": [
-          "解きなおし"
+          "＃22，23",
+          "P89□１～P90□３"
         ],
-        "report": "テストを実施。江川欠席。",
+        "report": "平面図形が終わって、少しだけ空間図形に入ることができた。最後少し急いでしまったので次回はその確認から始めたい。",
         "recordingUrl": "",
         "teacher": "工藤",
-        "absence": "江川",
+        "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "52",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "3",
+        "date": "2026-12-12"
       }
     },
     "2026-12-16|6:35～8:05|minami|minami_j3_X_jp|5": {
@@ -7899,22 +8061,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "26芝柏第２回1⃣終了、2⃣",
+        "content": "26年芝柏終了、26年専松18日受験1⃣2⃣",
         "page": "",
         "homework": [
-          "26芝柏第２回3⃣",
-          "26専松(18日)1⃣2⃣"
+          "26年専松(18日)3⃣"
         ],
-        "report": "芝柏は2⃣問５まで。やはり1⃣の論説に時間がかかった、小説はそこまで難しいわけでもない。次回は専松にも入る予定だが、専松を本気でやると、去年の経験から死ぬほど時間がかかる。抜粋する。",
+        "report": "芝柏を終えて専松へ。2⃣の論説はまぁ長い。専松の問は問２のみ。30段落目まで読み取り済み。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "29",
+        "sessionNumber": "30",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "2",
+        "date": "2026-12-09"
       }
     },
     "2026-12-16|8:25～9:55|hon|hon_j2_S_eng|1": {
@@ -7931,22 +8092,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "受動態の書き替え",
-        "page": "#５６まで",
+        "content": "文型",
+        "page": "#６まで",
         "homework": [
-          "#５７，５８、ｐ２３⑪～㉚",
-          "プリント（新中学問題集）ｐ１６５～１６６"
+          "#７～９"
         ],
-        "report": "今回は受動態の書き換えを扱った。時制のミスや三単現のミスがちらほら見られた。問題文をよく読み、しっかりと考えるよう伝えた。",
+        "report": "今回は文型について扱った。やや難解な内容だったがみな頑張ってついてきていた。演習も基本的には問題なく出来ていた。一部受動態のところでbe動詞のミスがあった。",
         "recordingUrl": "",
         "teacher": "岩本",
         "absence": "なし",
         "curriculumProgress": "＋1",
-        "note": "",
-        "sessionNumber": "46",
+        "note": "次回確認テストから",
+        "sessionNumber": "47",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "2",
+        "date": "2026-12-09"
       }
     },
     "2026-12-16|8:25～9:55|hon|hon_j3_A_jp|4": {
@@ -7963,21 +8123,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "詩の読解終了、短歌",
-        "page": "要対p112-113、p114-",
+        "content": "短歌終了、俳句",
+        "page": "p114-117",
         "homework": [
-          "漢字p275-278"
+          "漢字p280-283"
         ],
-        "report": "p112-113の詩の演習は、技法のみ解いた。短歌は真面目に訳から考えても皆がまいってしまうだけなので、問題を解きながら必要なことのみ確認。p1111⃣-1の⑦まで",
+        "report": "俳句は季語まで、次回、切れ字の問題へ。とっとと俳句を終えて、次の単元へ。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "青木、大嶋華、戸部、中村、和田",
+        "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "48",
+        "sessionNumber": "49",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-04"
+        "weekNum": "3",
+        "date": "2026-12-09"
       }
     },
     "2026-12-16|8:25～9:55|hon|hon_j3_X_math|6": {
@@ -7994,21 +8154,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "2026大宮開成1回併願",
-        "page": "",
+        "content": "2026中大附属",
+        "page": "技84終了",
         "homework": [
-          "中央大付属"
+          "明治学院"
         ],
-        "report": "大宮改正の問題。かなりやりにくい問題が多い。飛ばし飛ばし解説した。",
+        "report": "中大附属の過去問を練習した。沢井・大久保らが頑張っている。次回は明治学院を練習。",
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "29",
+        "sessionNumber": "30",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "2",
+        "date": "2026-12-09"
       }
     },
     "2026-12-16|8:25～9:55|minami|minami_j2_B_math|2": {
@@ -8027,13 +8187,15 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "とき直しプリント"
+        ],
+        "report": "一部自信があるようなことを言っている者もいるが、みな細かい書き方まで理解できていない。合同な図形の対応する角、などの考え方が松浦礼奈さんなどわかっていなかった。",
         "recordingUrl": "",
         "teacher": "森松",
-        "absence": "",
-        "curriculumProgress": "",
-        "note": "",
+        "absence": "福島光雄\n松元波音",
+        "curriculumProgress": "±0",
+        "note": "来週来たとき採点する",
         "sessionNumber": "48",
         "monthNum": "12",
         "weekNum": "3",
@@ -8083,21 +8245,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "詩の読解終了、短歌",
-        "page": "要対p112-113、p114-",
+        "content": "短歌終了、俳句",
+        "page": "p114-117",
         "homework": [
-          "漢字p275-278"
+          "漢字p280-283"
         ],
-        "report": "p112-113の詩の演習は、技法のみ解いた。短歌は真面目に訳から考えても皆がまいってしまうだけなので、問題を解きながら必要なことのみ確認。p1111⃣-1の⑦まで",
+        "report": "俳句は季語まで、次回、切れ字の問題へ。とっとと俳句を終えて、次の単元へ。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "48",
+        "sessionNumber": "49",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-04"
+        "weekNum": "3",
+        "date": "2026-12-09"
       }
     },
     "2026-12-16|8:25～9:55|minami|minami_j3_X_math|4": {
@@ -8114,21 +8276,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "2026大宮開成1回併願",
-        "page": "",
+        "content": "2026中大附属",
+        "page": "技84終了",
         "homework": [
-          "中央大付属"
+          "明治学院"
         ],
-        "report": "大宮改正の問題。かなりやりにくい問題が多い。飛ばし飛ばし解説した。",
+        "report": "中大附属の過去問を練習した。沢井・大久保らが頑張っている。次回は明治学院を練習。",
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "29",
+        "sessionNumber": "30",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "2",
+        "date": "2026-12-09"
       }
     },
     "2026-12-17|4:55～6:15|hon|hon_e4_A_arith|3": {
@@ -8145,21 +8307,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "かんたんな割合",
-        "page": "P146を少し",
+        "content": "まとめ",
+        "page": "",
         "homework": [
-          "計算P83～85"
+          "テスト勉強"
         ],
-        "report": "まとめの、テストの教材は全体的にかなりよくできている。余裕。本来はやらない割合に少し入った。",
+        "report": "全体的によくできる。今日はプリントを使って復習した。ゆうすけは見直しが雑すぎるという問題がある。",
         "recordingUrl": "",
         "teacher": "工藤",
         "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "39",
+        "sessionNumber": "40",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-806a-8948-c7a8df006d4e"
@@ -8178,22 +8340,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "三角形と四角形の面積④",
-        "page": "p97まで",
+        "content": "多角形の面積",
+        "page": "新小問p108～109",
         "homework": [
-          "ホープドリルp91～95",
-          "算数ドリルp128～131"
+          "新小問p110～111"
         ],
-        "report": "長谷川佳那汰君が等積変形のイメージができずにいた。少しこのクラスの中では松本雪之丞君をのぞいたら出来が悪い。",
+        "report": "長谷川佳那汰君がやはり等積変形のイメージで苦労している。他の子はある程度できている。西川幸之介君などは応用的な計算方法を覚えていた。",
         "recordingUrl": "",
         "teacher": "森松",
         "absence": "松本雪之丞",
-        "curriculumProgress": "－0.1",
-        "note": "次回p96～97の答え合わせする。幸之助君と宿題を一部答え写してたこと話す。",
-        "sessionNumber": "39",
+        "curriculumProgress": "±0",
+        "note": "ホープテストの印刷用意する必要あるかもしれない。宿題は算数ドリルから多めに出す。",
+        "sessionNumber": "40",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       }
     },
     "2026-12-17|4:55～6:15|hon|hon_e6_A_eng|1": {
@@ -8211,12 +8372,14 @@
       "homework": [],
       "prevEntry": {
         "content": "単元テスト④実施日",
-        "page": "",
-        "homework": [],
-        "report": "",
+        "page": "解説は大問４まで",
+        "homework": [
+          "大問５の本文を日本語にしてくる"
+        ],
+        "report": "宿題のワーク答え合わせの後テスト。時間はみな大丈夫そうだったが、山本、伊原を除いてできはよくなさそう。宿題プリントと同じ問題もあったが、いまひとつだった。",
         "recordingUrl": "",
         "teacher": "真下",
-        "absence": "",
+        "absence": "なし",
         "curriculumProgress": "",
         "note": "",
         "sessionNumber": "40",
@@ -8239,21 +8402,22 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "ことわざの復習",
-        "page": "",
+        "content": "同じ読み方をする漢字",
+        "page": "テキストP161-163",
         "homework": [
-          "漢字帳P175-178"
+          "漢字帳P180-181",
+          "単元テスト勉強"
         ],
-        "report": "池田が抜け、雰囲気が心配だったが無用だった。漢字帳は七斗も本日はきれいにできていた。漢字の学習後、ことわざの復習を行った。",
+        "report": "漢字帳の学習後、テキストへ。本校と比べかなり劣る。ダン・髙橋七斗は大変。最後にこれまでの復習を入れて終了。",
         "recordingUrl": "",
         "teacher": "高山",
         "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "39",
+        "sessionNumber": "40",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       },
       "hidden": true,
       "recordingPublicationKey": "test:422f0120-80a7-80bf-aed1-fd5c01c22b97"
@@ -8274,12 +8438,14 @@
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "なし"
+        ],
+        "report": "単元テストを実施。やはり関根が突き抜けている。月森は単語、基本文ともにおろそかで集中力もない様子だった。ちかいうちに補講に呼ぶ。",
         "recordingUrl": "",
         "teacher": "金子",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "なし",
+        "curriculumProgress": "±",
         "note": "",
         "sessionNumber": "40",
         "monthNum": "12",
@@ -8301,21 +8467,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "短歌、俳句",
-        "page": "練成テキストｐｐ７０～７１",
+        "content": "まとめ",
+        "page": "練成テキストｐｐ８６～８７",
         "homework": [
-          "漢字帳ｐ１６６～１６９"
+          "テスト勉強"
         ],
-        "report": "今回は短歌、俳句を扱った。基礎的なことを確認しようとしたが、先週の内容が残っていなかったため、戻りながら進めた。その後は比較的出来ていたが、井上が一人理解が遅れることがあった。また、答えを誤魔化そうとするなど幼さが目立つ。",
+        "report": "今回はまとめとしてこれまでの復習をメインに行った。故事成語についてかなり忘れている生徒が多かったため、改めて解説をした。漢字については香月、篠田、井上はいい感じだったが、それ以外はまだ不安が残る。",
         "recordingUrl": "",
         "teacher": "岩本",
-        "absence": "嶋田",
+        "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "39",
+        "sessionNumber": "40",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-8033-819a-e61521d3d622"
@@ -8334,22 +8500,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "要点30扇形の弧の長さと面積まで",
-        "page": "p65まで",
+        "content": "章の問題",
+        "page": "p71要点11まで",
         "homework": [
-          "p48～50",
-          "★以外"
+          "p77まで"
         ],
-        "report": "宿題をやってきたものが少ない。宮田若菜さんは扇形の公式はわかっていても計算がとても遅くほとんど解けていない。",
+        "report": "垂直記号⊥の書き方など、みなが忘れているものが少しある。各種移動の考え方などは一応ある程度覚えている者が多い。",
         "recordingUrl": "",
         "teacher": "森松",
         "absence": "戸部海晴",
         "curriculumProgress": "±0",
-        "note": "次回p68の章の問題やる",
-        "sessionNumber": "45",
+        "note": "次回単元テスト",
+        "sessionNumber": "46",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-8027-8066-e73abbc1cd0d"
@@ -8370,12 +8535,14 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "解き直し"
+        ],
+        "report": "平均は７０点代。弧の長さから割合を求められることは必須だと前回伝えたにもかかわらず、大宮、外前田ができていなかったので強めに注意した。採点してみないとわからないが全体としては例年よりやや低いくらいだろうか。",
         "recordingUrl": "",
         "teacher": "治彦",
         "absence": "",
-        "curriculumProgress": "",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "46",
         "monthNum": "12",
@@ -8397,22 +8564,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "L5",
-        "page": "＃６設問解説まで",
+        "content": "L5#6",
+        "page": "本文p15の１行目まで",
         "homework": [
-          "黄色P124",
-          "緑＃６・７"
+          "緑#7,黄色p125,p7～9の連語復習"
         ],
-        "report": "進度を稼げず申し訳ありません。単語テストの得点は名簿に記載済み。#5リスニング演習、#6の設問の解説で終了。新井は以前よりは力をつけたか。瀬戸口・堀口は変わらず。やはり矢田・宝満はこの中ではできる。",
+        "report": "黄色の小テから。今回は平居はふるわず。次回分も発音しつつ、和→英個所と英→和箇所を指定した。#6はところどころどこが動詞か、ゆえにどこが主語かを考えさせた。ingやto do、過去分詞は動詞にならないこと、主語には～はをつけて訳すことなども。",
         "recordingUrl": "",
-        "teacher": "高山",
-        "absence": "平居",
-        "curriculumProgress": "－2.5",
-        "note": "黄色次回テスト指定：2-4/6/8/9/11/13/15/17-22",
-        "sessionNumber": "51",
+        "teacher": "真下",
+        "absence": "和田",
+        "curriculumProgress": "－3",
+        "note": "",
+        "sessionNumber": "52",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-08"
+        "weekNum": "3",
+        "date": "2026-12-10"
       }
     },
     "2026-12-17|6:35～8:05|hon|hon_j3_X_eng|6": {
@@ -8430,21 +8596,20 @@
       "homework": [],
       "prevEntry": {
         "content": "大宮開成",
-        "page": "大問4⃣⑸まで",
+        "page": "1⃣14行目まで",
         "homework": [
-          "大宮開成の残り",
-          "各自の過去問"
+          "明治学院"
         ],
-        "report": "専大松戸を完了後、大宮開成へ。何度では開成の方が上。金子・島も厳しい問題があった。全体的に良くもなく悪くもなく。",
+        "report": "島の独壇場。気合・出来具合も文句なし。金子はかなり力を落としている。永田は前回より上向き。他はあまり変わらず。",
         "recordingUrl": "",
         "teacher": "高山",
         "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "29",
+        "sessionNumber": "30",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       }
     },
     "2026-12-17|6:35～8:05|minami|minami_j1_S_eng|2": {
@@ -8463,12 +8628,14 @@
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "なし"
+        ],
+        "report": "単元テストを実施。大問２の語形変化は、米倉と小原が設問を読まずに原形のまま書いてしまっていた。あらためて問題文をよく読むよう全体に注意した。解説まですべて終えて終了。",
         "recordingUrl": "",
         "teacher": "金子",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "なし",
+        "curriculumProgress": "±",
         "note": "",
         "sessionNumber": "46",
         "monthNum": "12",
@@ -8491,20 +8658,20 @@
       "homework": [],
       "prevEntry": {
         "content": "長文読解",
-        "page": "#８まで",
+        "page": "#１１まで",
         "homework": [
-          "連語ｐ１２～１３，１６～１７"
+          "連語ｐ２０～２１、２４～２５、２８～２９"
         ],
-        "report": "今回は長文読解を扱った。文の流れが分かっておらず、たらたらと読み続ける姿が見られた。要点を絞って、必要な情報を本文から抜き出すよう伝えた。",
+        "report": "今回は長文読解を扱った。英作文をまで書けている生徒もいたが、連語系の問題はやはりまだまだ弱い印象。小テストを継続する必要がある。",
         "recordingUrl": "",
         "teacher": "岩本",
-        "absence": "なし",
+        "absence": "金子",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       }
     },
     "2026-12-17|6:35～8:05|minami|minami_j3_X_eng|4": {
@@ -8522,21 +8689,20 @@
       "homework": [],
       "prevEntry": {
         "content": "大宮開成",
-        "page": "大問4⃣⑸まで",
+        "page": "1⃣14行目まで",
         "homework": [
-          "大宮開成の残り",
-          "各自の過去問"
+          "明治学院"
         ],
-        "report": "専大松戸を完了後、大宮開成へ。何度では開成の方が上。金子・島も厳しい問題があった。全体的に良くもなく悪くもなく。",
+        "report": "島の独壇場。気合・出来具合も文句なし。金子はかなり力を落としている。永田は前回より上向き。他はあまり変わらず。",
         "recordingUrl": "",
         "teacher": "高山",
         "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "29",
+        "sessionNumber": "30",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       }
     },
     "2026-12-17|8:25～9:55|hon|hon_j2_A_math|2": {
@@ -8547,27 +8713,28 @@
       "teacher": "森松",
       "absence": "",
       "curriculumProgress": "",
-      "note": "",
+      "note": "p35、39～40の確認と答え合わせする",
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "要点15平行四辺形の性質まで",
-        "page": "p32まで",
+        "content": "要点18、平行四辺形になるための条件まで",
+        "page": "p38まで",
         "homework": [
-          "p27、33"
+          "p35、39～40",
+          "★★以外、丸付けも"
         ],
-        "report": "平行四辺形の性質を使った求角の問題はほとんどの者が自力では解けずにいた。まだまだ不慣れな部分が全体的に多いので場数をこなすのが重要",
+        "report": "宮崎琉煌君が証明の書き方でかなり苦戦している。本人曰く基礎的な部分からかなり不安が大きいとのことだった。",
         "recordingUrl": "",
         "teacher": "森松",
-        "absence": "なし",
-        "curriculumProgress": "±0",
-        "note": "",
-        "sessionNumber": "47",
+        "absence": "仮屋園己哉\n伊藤彩",
+        "curriculumProgress": "＋0.1",
+        "note": "次回単元テスト",
+        "sessionNumber": "48",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80ad-b4c4-dd1d23699fb6"
@@ -8586,21 +8753,19 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "三平方定理①②",
-        "page": "ｐ56まで",
-        "homework": [
-          "ｐ56"
-        ],
-        "report": "三平方の定理ととその逆へ。ルートの計算がままならない戸部、川島、堀切がここにきて厳しさをました。堀切は明らかに計算力が足りない。川島は理屈は大丈夫だが知識が曖昧なので厳しめ。本日の居残り補講で埋めたが、埋まったかはまだ分からない。瀬戸口、新井、中田は大体できていた。",
+        "content": "三平方の定理③",
+        "page": "～p63",
+        "homework": [],
+        "report": "学校のクラスにもよるが進度が速い。とりあえず宝満が引っ掛かっているというところまでを進めた。次回四角錐を復習しつつ進める。",
         "recordingUrl": "",
         "teacher": "治彦",
-        "absence": "中村",
+        "absence": "",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       }
     },
     "2026-12-17|8:25～9:55|hon|hon_j3_S_eng|3": {
@@ -8617,22 +8782,22 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "L6",
-        "page": "#5本文まで",
+        "content": "L6私立演習",
+        "page": "p52空欄(3)まで",
         "homework": [
-          "黄色p146,147",
-          "緑#5英作,p52～59を40分で"
+          "黄色p14p#1英作文",
+          "単テ勉強"
         ],
-        "report": "黄色の単語テストから。沢井は少しずつあがってきたのでほめた。お茶の水長文は生徒にどんどん解釈させていった。だいぶ解釈の仕方もうまくなってきたが、北澤は細かいところでミスがある。#5の本文をところどころ生徒に訳させて終了。",
+        "report": "#6,7と春日部共栄のリスニングに時間をさいた。#6はみな正解だったが、#7はミスも。friendshipを知らない者もいた。春日部共栄のリスは県立と同じ形式であるのでみな取り組みやすかった様子だが、would like人toは平野など初見だったようだ。大問２はこちら主導で解釈していき進めたが時間切れ。すでにp59まで宿題化してあるので、新たな宿題は黄色のみで、単テの勉強をせよと伝えた。",
         "recordingUrl": "",
         "teacher": "真下",
         "absence": "なし",
         "curriculumProgress": "－1",
         "note": "",
-        "sessionNumber": "51",
+        "sessionNumber": "52",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-03"
+        "weekNum": "3",
+        "date": "2026-12-10"
       }
     },
     "2026-12-17|8:25～9:55|minami|minami_j2_B_eng|2": {
@@ -8649,21 +8814,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "比較まとめ",
-        "page": "#４５まで",
+        "content": "unit６まとめ",
+        "page": "",
         "homework": [
-          "#４６，４７"
+          "テスト勉強"
         ],
-        "report": "今回はプリントを用いて比較のまとめを扱った。全体的に比較の形が定着しておらず、かなり演習に苦労した。特に堀内はかなり心配。",
+        "report": "今回は単元テスト④に向けてunit６のまとめを扱った。案の定かなり知識が抜けていたので、全体的に訳と音読をさせた。まだ完全に定着とはいかない様子。",
         "recordingUrl": "",
         "teacher": "岩本",
         "absence": "なし",
-        "curriculumProgress": "＋1",
+        "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "47",
+        "sessionNumber": "48",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-8080-8fb3-f7dad2ef1191"
@@ -8682,22 +8847,19 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "長文",
-        "page": "＃８",
-        "homework": [
-          "黄：P111/114/148の＃２",
-          "緑：#9-11"
-        ],
-        "report": "語彙・英作文後、県立長文へ。油谷は何を言っているかわからないことが多い。補講に呼ぶ。総じて、徐々に上げてきてはいるが、Ｂから上がってきた子たちはしんどい状況。",
+        "content": "",
+        "page": "",
+        "homework": [],
+        "report": "←にまとめた",
         "recordingUrl": "",
         "teacher": "高山",
-        "absence": "なし",
+        "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "53",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "4",
+        "date": "2026-12-12"
       }
     },
     "2026-12-17|8:25～9:55|minami|minami_special_英語　　補講③|3": {
@@ -8728,19 +8890,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "単元テスト④",
-        "page": "",
-        "homework": [],
-        "report": "",
+        "content": "11三角形四角形の面積③",
+        "page": "ｐ88-ｐ93",
+        "homework": [
+          "ドリルｐ86-91"
+        ],
+        "report": "三角形四角形の面積。平行四辺形、三角形、台形、ひし形まで練習した",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "なし",
+        "curriculumProgress": "＋0.5",
         "note": "",
-        "sessionNumber": "39",
+        "sessionNumber": "40",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-11"
       }
     },
     "2026-12-18|4:55～6:15|hon|hon_e6_A_arith|2": {
@@ -8759,12 +8923,15 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "計算P82,83",
+          "解き直し"
+        ],
+        "report": "テストを実施。斉藤双子が休み。南教室に会わせて５０分で実施した",
         "recordingUrl": "",
         "teacher": "工藤",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "なし",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "40",
         "monthNum": "12",
@@ -8788,12 +8955,14 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "解き直し（プリントを配布し忘れたので次回配布します）"
+        ],
+        "report": "野尻は配布したプリントしなかったらしい。それで点数に文句をつけるのはよい度胸だがお門違いだと伝えた。平均は６０点くらい。伊原が無難に頑張っていた。",
         "recordingUrl": "",
         "teacher": "治彦",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "山根",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "40",
         "monthNum": "12",
@@ -8815,21 +8984,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "ことわざ",
-        "page": "漢字帳P168",
+        "content": "説明文",
+        "page": "P96-97",
         "homework": [
-          "漢字帳P167/169-172"
+          "単元テスト勉強"
         ],
-        "report": "ことわざの暗唱、演習問題と行った。暗唱はおおむねＯＫ。しかし、意味となるとまだあいまい。演習問題Ｂはサラサラとみなできていたが、Ｃ問題はかなり苦労していた。",
+        "report": "漢字帳は、秋野・岡崎・長澤が未完。次回までに仕上げてくるように指示。ことわざを復習し、説明文へ。難しい言葉が多く、説明しながら進めた。音読で終了。",
         "recordingUrl": "",
         "teacher": "高山",
         "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "39",
+        "sessionNumber": "40",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-11"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-8079-a96a-fe99397e6dac"
@@ -8849,12 +9018,15 @@
       "homework": [],
       "prevEntry": {
         "content": "単元テスト④実施日",
-        "page": "",
-        "homework": [],
-        "report": "",
+        "page": "解説は大問５の前半まで",
+        "homework": [
+          "テストの大問５の後半を",
+          "日本語にしてくる"
+        ],
+        "report": "テストを実施。時間は十分そうだった。プリントで出していたところが全問正解がいなかったのが残念。本村がノート取り消極的すぎる。",
         "recordingUrl": "",
         "teacher": "真下",
-        "absence": "",
+        "absence": "なし",
         "curriculumProgress": "",
         "note": "",
         "sessionNumber": "40",
@@ -8879,11 +9051,13 @@
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "なし"
+        ],
+        "report": "単元テストを実施。皆70点以上と本校よりも調子が良かった。90点台も２名いたので上々であった。",
         "recordingUrl": "",
         "teacher": "金子",
-        "absence": "",
+        "absence": "なし",
         "curriculumProgress": "",
         "note": "",
         "sessionNumber": "40",
@@ -8908,12 +9082,14 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "解き直し"
+        ],
+        "report": "全体的にかなりよくできていたかも。解説後は次回のパワポを見せるところまで終わった。",
         "recordingUrl": "",
         "teacher": "工藤",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "なし",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "46",
         "monthNum": "12",
@@ -8937,12 +9113,14 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "解きなおし"
+        ],
+        "report": "３５分のテスト後、解答解説をした。予想通り菅原が不調。補講をすることとした。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "塩原",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "48",
         "monthNum": "12",
@@ -8964,21 +9142,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "単元テスト④",
-        "page": "",
+        "content": "確率①～⑤",
+        "page": "ｐ２～15",
         "homework": [
-          "解き直し"
+          "ｐ28～30"
         ],
-        "report": "テストを実施。テスト後の解説では全体的にはよくできていた印象だった。",
+        "report": "確率へ入る。トランプの説明に少々時間がかかった。その後は普通に進めていけた。斎藤が少し様子がおかしかったが樹形図はかけていた模様。その他、疋田、玉水、山田がオンライン。並べ方、選び方を一度にやったので次回この区別がついているかがやや心配。次回の宿題で8⃣をチェック。",
         "recordingUrl": "",
-        "teacher": "工藤",
-        "absence": "山田・鈴木・斎藤",
-        "curriculumProgress": "",
+        "teacher": "治彦",
+        "absence": "清宮",
+        "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "48",
+        "sessionNumber": "49",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-05"
+        "weekNum": "3",
+        "date": "2026-12-11"
       }
     },
     "2026-12-18|6:35～8:05|hon|hon_j3_S_jp|4": {
@@ -8987,7 +9165,7 @@
       "report": "",
       "recordingUrl": "",
       "teacher": "金城",
-      "absence": "",
+      "absence": "なし",
       "curriculumProgress": "",
       "note": "",
       "sessionNumber": "50",
@@ -8995,21 +9173,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "短歌終了、俳句",
-        "page": "要対p114-115,116-117",
+        "content": "俳句終了、文学史①",
+        "page": "要対p116-117、p140",
         "homework": [
-          "漢字p270-273"
+          "漢字p275-278/入試頻出"
         ],
-        "report": "短歌は練習問題を解きながら終了。俳句に入った。俳句も問題を解きながら。p1172⃣-3まで。",
+        "report": "p116-117の俳句を終えたのち、文学史に入った。歴史的な背景もじっくりと伝えながら、平安まで。次回、奈良、平安の書物を覚えているかどうか確認後、続きへ入る。次回で文学史は終わらせる。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "米倉",
+        "absence": "三上、伊東",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "48",
+        "sessionNumber": "49",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-04"
+        "weekNum": "3",
+        "date": "2026-12-11"
       }
     },
     "2026-12-18|6:35～8:05|minami|minami_j1_A_eng|2": {
@@ -9027,13 +9205,16 @@
       "homework": [],
       "prevEntry": {
         "content": "単元テスト④実施日",
-        "page": "",
-        "homework": [],
-        "report": "",
+        "page": "解説は大問３まで",
+        "homework": [
+          "#44/45/47/48",
+          "テスト持参/大問４からやり直し"
+        ],
+        "report": "テストは時間的には足りていたようだ。整序作文は、授業中にたくさん練習したところも出ていたが出来は悪そう。大問３は藤井以外は７割はクリア。",
         "recordingUrl": "",
         "teacher": "真下",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "菊地",
+        "curriculumProgress": "－1",
         "note": "",
         "sessionNumber": "47",
         "monthNum": "12",
@@ -9055,21 +9236,21 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "過去形②　不規則動詞",
+        "content": "単元テスト④実施日",
         "page": "",
         "homework": [
-          "#40、44、45"
+          "なし"
         ],
-        "report": "過去形の復習から。佐藤、柴はよくできていたが、授業態度が悪い。安田も最近はとても頑張っている。内田がかなり心配。",
+        "report": "単元テストを実施。解説を入れるごとに男子が騒がしくなってしまうのでその都度注意した。本当に幼い子が多い。矢﨑、塚原は解説のときに積極的に発言をしてくれた。",
         "recordingUrl": "",
         "teacher": "金子",
-        "absence": "",
+        "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "45",
+        "sessionNumber": "46",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-11"
       }
     },
     "2026-12-18|6:35～8:05|minami|minami_j2_A_eng|1": {
@@ -9086,21 +9267,22 @@
       "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "比較まとめ",
-        "page": "#38①まで",
+        "content": "比較",
+        "page": "＃４６",
         "homework": [
-          "#36-37/45"
+          "#43/47",
+          "次回の単元テスト勉強"
         ],
-        "report": "比較の続きから。美月・出雲はまわりからのフォローで何とか出来ている状態。かなり怪しい。対して、渡辺や内田、関はよくできていた。このまま頑張ってほしい。",
+        "report": "比較の続きから。基本三用法の復習を行い、as-as posiibleまで完了。栄中女子はできがあまりよろしくない。関はここにきて良化中。",
         "recordingUrl": "",
         "teacher": "高山",
-        "absence": "福島・吉原",
+        "absence": "川村",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "47",
+        "sessionNumber": "48",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-11"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-804d-9057-df9d068cef85"
@@ -9119,21 +9301,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "短歌終了、俳句",
-        "page": "要対p114-115,116-117",
+        "content": "俳句終了、文学史①",
+        "page": "要対p116-117、p140",
         "homework": [
-          "漢字p270-273"
+          "漢字p275-278/入試頻出"
         ],
-        "report": "短歌は練習問題を解きながら終了。俳句に入った。俳句も問題を解きながら。p1172⃣-3まで。",
+        "report": "p116-117の俳句を終えたのち、文学史に入った。歴史的な背景もじっくりと伝えながら、平安まで。次回、奈良、平安の書物を覚えているかどうか確認後、続きへ入る。次回で文学史は終わらせる。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "48",
+        "sessionNumber": "49",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-04"
+        "weekNum": "3",
+        "date": "2026-12-11"
       }
     },
     "2026-12-18|8:25～9:55|hon|hon_j3_A_math|1": {
@@ -9150,21 +9332,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "３平面図形への利用",
-        "page": "P83＃15まで",
+        "content": "要点４空間図形への利用",
+        "page": "ｐ89＃27",
         "homework": [
-          "＃10，11"
+          "＃28-ｐ90□５まで"
         ],
-        "report": "余裕があったのでゆっくり丁寧に進めた。山本が遅れをとる場面があったが基本的には皆大丈夫そう。",
+        "report": "三平方の空間図形へ。円錐、四角錐や対角線、最短距離などの問題を練習した。",
         "recordingUrl": "",
-        "teacher": "工藤",
-        "absence": "大嶋・宮田",
-        "curriculumProgress": "＋0.3",
+        "teacher": "鈴木",
+        "absence": "和田・三上",
+        "curriculumProgress": "＋1.5",
         "note": "",
-        "sessionNumber": "51",
+        "sessionNumber": "52",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-05"
+        "weekNum": "3",
+        "date": "2026-12-11"
       }
     },
     "2026-12-18|8:25～9:55|hon|hon_j3_S_math|2": {
@@ -9181,22 +9363,22 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "平面図形",
-        "page": "P45まで",
+        "content": "【７】確率",
+        "page": "ｐ73⑫まで",
         "homework": [
-          "P46～65",
-          "計算P6～8／解き直し"
+          "ｐ73.74",
+          "Ｓ②ｐ1-ｐ3・計算ｐ11.12"
         ],
-        "report": "自習問題の解説まではできなかったが一応カリキュラム通りには進むことができた。",
+        "report": "資料の整理・確率の途中までで終了した。クラス内での出来の差が大きいようだった。宿題を真面目にやっているものと、途中までのものがいる。",
         "recordingUrl": "",
-        "teacher": "工藤",
+        "teacher": "鈴木",
         "absence": "なし",
-        "curriculumProgress": "±0",
+        "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "51",
+        "sessionNumber": "53",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-05"
+        "weekNum": "4",
+        "date": "2026-12-12"
       }
     },
     "2026-12-18|8:25～9:55|minami|minami_j2_S_eng|2": {
@@ -9214,20 +9396,20 @@
       "homework": [],
       "prevEntry": {
         "content": "受動態",
-        "page": "#45①まで",
+        "page": "#56まで",
         "homework": [
-          "不規則動詞21から30を覚える"
+          "#55,57,テスト勉強"
         ],
-        "report": "不規則動詞テストは前回よりも満点が増え、川島と堀口が一つミスだった以外は満点。次回も頑張ろうと伝えた。受動態を進め、連語のところではwithのタイプの共通点、be madeではintoのイメージも伝えた。",
+        "report": "不規則動詞のテストから。その後は受動態を進めた。やはり時制のミス、主語の数とあっていないミスが見受けられ、何度も注意喚起しながら。堀口がやはり一番ミスが多い感じ。補講でどこまで補えるか。",
         "recordingUrl": "",
         "teacher": "真下",
-        "absence": "野尻、前田、千田",
-        "curriculumProgress": "－1",
+        "absence": "",
+        "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "47",
+        "sessionNumber": "48",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-11"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80de-bf65-f17f76362e30"
@@ -9246,22 +9428,22 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "ＲＴ６お茶の水女子",
-        "page": "P36-37",
+        "content": "春日部共栄",
+        "page": "2⃣4⃣完了",
         "homework": [
-          "黄色P148の#4",
-          "緑＃５"
+          "春日共3⃣",
+          "英作＃６"
         ],
-        "report": "解釈しながら行った。女子・米倉・篠田・内田は全般的にできない。金子も力を落としている印象。永田が孤軍奮闘という具合だった。",
+        "report": "全訳せずに、解法のみに絞って行った。金子・永田はＸで行っていることもあり、よく理解できていた。小野・宮川は少々怪しい。清水・高橋・内田はおまめ状態。",
         "recordingUrl": "",
         "teacher": "高山",
-        "absence": "具志堅",
+        "absence": "なし",
         "curriculumProgress": "",
-        "note": "P36、37長文の解説からお願いします。その後のリスニングは終わっています。／金子",
-        "sessionNumber": "51",
+        "note": "英作＃５の後、春日部共栄の□２→□４（整序）をお願いします。□３は宿題としてください。／金子",
+        "sessionNumber": "53",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-05"
+        "weekNum": "4",
+        "date": "2026-12-12"
       }
     },
     "2026-12-19|2:55～4:25|hon|hon_j3_B_math|1": {
@@ -9278,21 +9460,19 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "三平方定理①②",
-        "page": "ｐ56まで",
-        "homework": [
-          "ｐ56"
-        ],
-        "report": "三平方の定理ととその逆へ。ルートの計算がままならない戸部、川島、堀切がここにきて厳しさをました。堀切は明らかに計算力が足りない。川島は理屈は大丈夫だが知識が曖昧なので厳しめ。本日の居残り補講で埋めたが、埋まったかはまだ分からない。瀬戸口、新井、中田は大体できていた。",
+        "content": "三平方の定理③",
+        "page": "～p63",
+        "homework": [],
+        "report": "学校のクラスにもよるが進度が速い。とりあえず宝満が引っ掛かっているというところまでを進めた。次回四角錐を復習しつつ進める。",
         "recordingUrl": "",
         "teacher": "治彦",
-        "absence": "中村",
+        "absence": "",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       }
     },
     "2026-12-19|2:55～4:25|minami|minami_j3_S_jp|1": {
@@ -9309,21 +9489,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "短歌終了、俳句",
-        "page": "要対p114-115,116-117",
+        "content": "俳句終了、文学史①",
+        "page": "要対p116-117、p140",
         "homework": [
-          "漢字p270-273"
+          "漢字p275-278/入試頻出"
         ],
-        "report": "短歌は練習問題を解きながら終了。俳句に入った。俳句も問題を解きながら。p1172⃣-3まで。",
+        "report": "p116-117の俳句を終えたのち、文学史に入った。歴史的な背景もじっくりと伝えながら、平安まで。次回、奈良、平安の書物を覚えているかどうか確認後、続きへ入る。次回で文学史は終わらせる。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "48",
+        "sessionNumber": "49",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-04"
+        "weekNum": "3",
+        "date": "2026-12-11"
       }
     },
     "2026-12-19|4:45～6:15|hon|hon_j3_A_eng|1": {
@@ -9512,21 +9692,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "３平面図形への利用",
-        "page": "P83＃15まで",
+        "content": "要点４空間図形への利用",
+        "page": "ｐ89＃27",
         "homework": [
-          "＃10，11"
+          "＃28-ｐ90□５まで"
         ],
-        "report": "余裕があったのでゆっくり丁寧に進めた。山本が遅れをとる場面があったが基本的には皆大丈夫そう。",
+        "report": "三平方の空間図形へ。円錐、四角錐や対角線、最短距離などの問題を練習した。",
         "recordingUrl": "",
-        "teacher": "工藤",
-        "absence": "大嶋・宮田",
-        "curriculumProgress": "＋0.3",
+        "teacher": "鈴木",
+        "absence": "和田・三上",
+        "curriculumProgress": "＋1.5",
         "note": "",
-        "sessionNumber": "51",
+        "sessionNumber": "52",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-05"
+        "weekNum": "3",
+        "date": "2026-12-11"
       }
     },
     "2026-12-19|6:35～8:05|minami|minami_j1_A_math|2": {
@@ -9573,20 +9753,20 @@
       "homework": [],
       "prevEntry": {
         "content": "長文読解",
-        "page": "#８まで",
+        "page": "#１１まで",
         "homework": [
-          "連語ｐ１２～１３，１６～１７"
+          "連語ｐ２０～２１、２４～２５、２８～２９"
         ],
-        "report": "今回は長文読解を扱った。文の流れが分かっておらず、たらたらと読み続ける姿が見られた。要点を絞って、必要な情報を本文から抜き出すよう伝えた。",
+        "report": "今回は長文読解を扱った。英作文をまで書けている生徒もいたが、連語系の問題はやはりまだまだ弱い印象。小テストを継続する必要がある。",
         "recordingUrl": "",
         "teacher": "岩本",
-        "absence": "なし",
+        "absence": "金子",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       }
     },
     "2026-12-19|8:25～9:55|hon|hon_j3_A_math|1": {
@@ -9603,21 +9783,21 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "３平面図形への利用",
-        "page": "P83＃15まで",
+        "content": "要点４空間図形への利用",
+        "page": "ｐ89＃27",
         "homework": [
-          "＃10，11"
+          "＃28-ｐ90□５まで"
         ],
-        "report": "余裕があったのでゆっくり丁寧に進めた。山本が遅れをとる場面があったが基本的には皆大丈夫そう。",
+        "report": "三平方の空間図形へ。円錐、四角錐や対角線、最短距離などの問題を練習した。",
         "recordingUrl": "",
-        "teacher": "工藤",
-        "absence": "大嶋・宮田",
-        "curriculumProgress": "＋0.3",
+        "teacher": "鈴木",
+        "absence": "和田・三上",
+        "curriculumProgress": "＋1.5",
         "note": "",
-        "sessionNumber": "51",
+        "sessionNumber": "52",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-05"
+        "weekNum": "3",
+        "date": "2026-12-11"
       }
     },
     "2026-12-19|8:25～9:55|hon|hon_special_英語　　補講③|2": {
@@ -9681,21 +9861,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "詩の読解終了、短歌",
-        "page": "要対p112-113、p114-",
+        "content": "短歌終了、俳句",
+        "page": "p114-117",
         "homework": [
-          "漢字p275-278"
+          "漢字p280-283"
         ],
-        "report": "p112-113の詩の演習は、技法のみ解いた。短歌は真面目に訳から考えても皆がまいってしまうだけなので、問題を解きながら必要なことのみ確認。p1111⃣-1の⑦まで",
+        "report": "俳句は季語まで、次回、切れ字の問題へ。とっとと俳句を終えて、次の単元へ。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "48",
+        "sessionNumber": "49",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-04"
+        "weekNum": "3",
+        "date": "2026-12-09"
       }
     },
     "2026-12-21|4:45～6:15|hon|hon_j3_A_jp|1": {
@@ -9712,21 +9892,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "詩の読解終了、短歌",
-        "page": "要対p112-113、p114-",
+        "content": "短歌終了、俳句",
+        "page": "p114-117",
         "homework": [
-          "漢字p275-278"
+          "漢字p280-283"
         ],
-        "report": "p112-113の詩の演習は、技法のみ解いた。短歌は真面目に訳から考えても皆がまいってしまうだけなので、問題を解きながら必要なことのみ確認。p1111⃣-1の⑦まで",
+        "report": "俳句は季語まで、次回、切れ字の問題へ。とっとと俳句を終えて、次の単元へ。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "青木、大嶋華、戸部、中村、和田",
+        "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "48",
+        "sessionNumber": "49",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-04"
+        "weekNum": "3",
+        "date": "2026-12-09"
       }
     },
     "2026-12-21|4:45～6:15|minami|minami_j3_A_math|1": {
@@ -9743,21 +9923,22 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "単元テスト④",
-        "page": "",
+        "content": "空間図形への応用",
+        "page": "P86",
         "homework": [
-          "解きなおし"
+          "＃22，23",
+          "P89□１～P90□３"
         ],
-        "report": "テストを実施。江川欠席。",
+        "report": "平面図形が終わって、少しだけ空間図形に入ることができた。最後少し急いでしまったので次回はその確認から始めたい。",
         "recordingUrl": "",
         "teacher": "工藤",
-        "absence": "江川",
+        "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "52",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "3",
+        "date": "2026-12-12"
       }
     },
     "2026-12-21|4:55～6:15|hon|hon_e5_A_eng|2": {
@@ -9879,22 +10060,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "株式会社",
-        "page": "p164,p168",
+        "content": "労働終了、需要と供給",
+        "page": "p168",
         "homework": [
-          "ドリルp102-104〇込み",
-          "マイクリアp165〇込み"
+          "マイクリアp1691⃣～3⃣"
         ],
-        "report": "株式会社まで終了。時事ネタも盛り込んで、具体的にイメージがわくように努めた。次回は労働・需要と供給。ここが毎年重たい。",
+        "report": "労働は多少の演習もこなしながら進めた。需要と供給は、こうなったらどうなる？とやり取りしながら進めた。次回、曲線。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "大嶋りほ",
+        "absence": "平居",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "47",
+        "sessionNumber": "48",
         "monthNum": "12",
-        "weekNum": "3",
-        "date": "2026-12-07"
+        "weekNum": "4",
+        "date": "2026-12-12"
       }
     },
     "2026-12-21|6:35～8:05|hon|hon_j3_S_sci|7": {
@@ -9911,21 +10091,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "2026年過去問",
+        "content": "単元テスト④",
         "page": "",
         "homework": [
-          "2025過去問"
+          "なし"
         ],
-        "report": "2026の過去問を練習した。比較的優しく、平均点も例年より高かった。",
+        "report": "40分のテスト後、解答解説を行った。那須がトップの点数だった。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "なし",
+        "absence": "矢口",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "47",
+        "sessionNumber": "48",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-07"
+        "weekNum": "3",
+        "date": "2026-12-12"
       }
     },
     "2026-12-21|6:35～8:05|minami|minami_j1_S_math|1": {
@@ -10068,21 +10248,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "６表・グラフ",
-        "page": "ｐ260□２-１まで",
+        "content": "単元テスト④",
+        "page": "",
         "homework": [
-          "ｐ260-2から□４-２"
+          "なし"
         ],
-        "report": "表グラフの利用のところ、プリントをもらうように話をした。南の江川・小野・小野瀬・植田、深井らは積極的に解答を出している。",
+        "report": "40分のテスト後、解答解説。矢田・青木らが60点越えでトップの模様。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "なし",
-        "curriculumProgress": "",
+        "absence": "平居",
+        "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "47",
+        "sessionNumber": "48",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-07"
+        "weekNum": "3",
+        "date": "2026-12-12"
       }
     },
     "2026-12-21|8:25～9:55|hon|hon_j3_S_soc|4": {
@@ -10099,22 +10279,22 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "需要と供給、日銀",
-        "page": "p168,170",
+        "content": "財政政策、金融政策終了",
+        "page": "p170",
         "homework": [
-          "ドリルp105〇こみ",
-          "マイクリアp169〇こみ"
+          "マイクリアp171〇込み",
+          "ドリルp106-107〇込み"
         ],
-        "report": "金融政策は用語のみ紹介したぐらいで、本格的な指導は次回。",
+        "report": "次回、財政。経済分野は次回で終了。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "47",
+        "sessionNumber": "48",
         "monthNum": "12",
-        "weekNum": "3",
-        "date": "2026-12-07"
+        "weekNum": "4",
+        "date": "2026-12-12"
       }
     },
     "2026-12-21|8:25～9:55|minami|minami_j2_B_math|1": {
@@ -10133,13 +10313,15 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "とき直しプリント"
+        ],
+        "report": "一部自信があるようなことを言っている者もいるが、みな細かい書き方まで理解できていない。合同な図形の対応する角、などの考え方が松浦礼奈さんなどわかっていなかった。",
         "recordingUrl": "",
         "teacher": "森松",
-        "absence": "",
-        "curriculumProgress": "",
-        "note": "",
+        "absence": "福島光雄\n松元波音",
+        "curriculumProgress": "±0",
+        "note": "来週来たとき採点する",
         "sessionNumber": "48",
         "monthNum": "12",
         "weekNum": "3",
@@ -10223,22 +10405,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "L5",
-        "page": "＃６設問解説まで",
+        "content": "L5#6",
+        "page": "本文p15の１行目まで",
         "homework": [
-          "黄色P124",
-          "緑＃６・７"
+          "緑#7,黄色p125,p7～9の連語復習"
         ],
-        "report": "進度を稼げず申し訳ありません。単語テストの得点は名簿に記載済み。#5リスニング演習、#6の設問の解説で終了。新井は以前よりは力をつけたか。瀬戸口・堀口は変わらず。やはり矢田・宝満はこの中ではできる。",
+        "report": "黄色の小テから。今回は平居はふるわず。次回分も発音しつつ、和→英個所と英→和箇所を指定した。#6はところどころどこが動詞か、ゆえにどこが主語かを考えさせた。ingやto do、過去分詞は動詞にならないこと、主語には～はをつけて訳すことなども。",
         "recordingUrl": "",
-        "teacher": "高山",
-        "absence": "平居",
-        "curriculumProgress": "－2.5",
-        "note": "黄色次回テスト指定：2-4/6/8/9/11/13/15/17-22",
-        "sessionNumber": "51",
+        "teacher": "真下",
+        "absence": "和田",
+        "curriculumProgress": "－3",
+        "note": "",
+        "sessionNumber": "52",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-08"
+        "weekNum": "3",
+        "date": "2026-12-10"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-8079-8a87-fc6abdf7236d"
@@ -10257,22 +10438,22 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "L6",
-        "page": "#5本文まで",
+        "content": "L6私立演習",
+        "page": "p52空欄(3)まで",
         "homework": [
-          "黄色p146,147",
-          "緑#5英作,p52～59を40分で"
+          "黄色p14p#1英作文",
+          "単テ勉強"
         ],
-        "report": "黄色の単語テストから。沢井は少しずつあがってきたのでほめた。お茶の水長文は生徒にどんどん解釈させていった。だいぶ解釈の仕方もうまくなってきたが、北澤は細かいところでミスがある。#5の本文をところどころ生徒に訳させて終了。",
+        "report": "#6,7と春日部共栄のリスニングに時間をさいた。#6はみな正解だったが、#7はミスも。friendshipを知らない者もいた。春日部共栄のリスは県立と同じ形式であるのでみな取り組みやすかった様子だが、would like人toは平野など初見だったようだ。大問２はこちら主導で解釈していき進めたが時間切れ。すでにp59まで宿題化してあるので、新たな宿題は黄色のみで、単テの勉強をせよと伝えた。",
         "recordingUrl": "",
         "teacher": "真下",
         "absence": "なし",
         "curriculumProgress": "－1",
         "note": "",
-        "sessionNumber": "51",
+        "sessionNumber": "52",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-03"
+        "weekNum": "3",
+        "date": "2026-12-10"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-801c-857b-cbb75d6b4c4c"
@@ -10650,22 +10831,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "受動態の書き替え",
-        "page": "#５６まで",
+        "content": "文型",
+        "page": "#６まで",
         "homework": [
-          "#５７，５８、ｐ２３⑪～㉚",
-          "プリント（新中学問題集）ｐ１６５～１６６"
+          "#７～９"
         ],
-        "report": "今回は受動態の書き換えを扱った。時制のミスや三単現のミスがちらほら見られた。問題文をよく読み、しっかりと考えるよう伝えた。",
+        "report": "今回は文型について扱った。やや難解な内容だったがみな頑張ってついてきていた。演習も基本的には問題なく出来ていた。一部受動態のところでbe動詞のミスがあった。",
         "recordingUrl": "",
         "teacher": "岩本",
         "absence": "なし",
         "curriculumProgress": "＋1",
-        "note": "",
-        "sessionNumber": "46",
+        "note": "次回確認テストから",
+        "sessionNumber": "47",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "2",
+        "date": "2026-12-09"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-8041-98a9-d9a249d35884"
@@ -10804,7 +10984,7 @@
       "teacher": "金子",
       "absence": "",
       "curriculumProgress": "",
-      "note": "",
+      "note": "L5:＃８・９・１０・分詞・関係詞・15・関節疑問・仮定法、L6：P2-30,#17,#19はカット",
       "sessionNumber": "55",
       "monthNum": "12",
       "weekNum": "6",
@@ -10839,21 +11019,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "短歌終了、俳句",
-        "page": "要対p114-115,116-117",
+        "content": "俳句終了、文学史①",
+        "page": "要対p116-117、p140",
         "homework": [
-          "漢字p270-273"
+          "漢字p275-278/入試頻出"
         ],
-        "report": "短歌は練習問題を解きながら終了。俳句に入った。俳句も問題を解きながら。p1172⃣-3まで。",
+        "report": "p116-117の俳句を終えたのち、文学史に入った。歴史的な背景もじっくりと伝えながら、平安まで。次回、奈良、平安の書物を覚えているかどうか確認後、続きへ入る。次回で文学史は終わらせる。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "米倉",
+        "absence": "三上、伊東",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "48",
+        "sessionNumber": "49",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-04"
+        "weekNum": "3",
+        "date": "2026-12-11"
       }
     },
     "2026-12-23|2:55～4:25|minami|minami_special_数学　　補講③|1": {
@@ -10958,7 +11138,7 @@
       }
     },
     "2026-12-23|4:55～6:15|hon|hon_e6_A_jp|2": {
-      "content": "",
+      "content": "単元テストＡ④",
       "page": "",
       "report": "",
       "recordingUrl": "",
@@ -10971,19 +11151,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "単元テストＡ④",
-        "page": "",
-        "homework": [],
-        "report": "",
+        "content": "短歌・俳句",
+        "page": "p68-69",
+        "homework": [
+          "漢字p166-169"
+        ],
+        "report": "短歌は終了。俳句は2⃣の(２)まで。次回、短歌・俳句の練習を重ねるつもり。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "",
+        "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "41",
+        "sessionNumber": "40",
         "monthNum": "12",
-        "weekNum": "3",
-        "date": "2026-12-16"
+        "weekNum": "2",
+        "date": "2026-12-09"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80fb-979b-f7a074f01318"
@@ -11033,13 +11215,15 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "とき直しプリント"
+        ],
+        "report": "制限時間を延長した。やはりみな授業内容を完璧に覚えているという感じではないものの、平田千尋さんは比較的よく覚えていたようだった。",
         "recordingUrl": "",
         "teacher": "森松",
-        "absence": "",
-        "curriculumProgress": "",
-        "note": "",
+        "absence": "なし",
+        "curriculumProgress": "±0",
+        "note": "平田千尋71山本朝陽47嶋田のん40",
         "sessionNumber": "40",
         "monthNum": "12",
         "weekNum": "2",
@@ -11062,12 +11246,15 @@
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "解き直し",
+          "次回リスニング、まるつけ"
+        ],
+        "report": "今回は単元テスト④を実施。全体的に６０，５０が多く、悪いと４０点台という結果だった。トップは野口の７２点。安定して点数が取れている。時間が足りなかった生徒が多くいた模様。",
         "recordingUrl": "",
         "teacher": "岩本",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "なし",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "46",
         "monthNum": "12",
@@ -11091,11 +11278,13 @@
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "なし"
+        ],
+        "report": "単元テストを実施。トップは渡辺の64点。Aを混ぜても上位に位置しているので、Aに上げることも考える。他は50～30台が多い。詳しい勉強方法を授業中に何度も伝えたが響かず。Here We Goの問題だけでももう少しは取れてほしかった・・・。",
         "recordingUrl": "",
         "teacher": "金子",
-        "absence": "",
+        "absence": "なし",
         "curriculumProgress": "",
         "note": "",
         "sessionNumber": "46",
@@ -11113,27 +11302,26 @@
       "absence": "",
       "curriculumProgress": "",
       "note": "",
-      "sessionNumber": "32",
+      "sessionNumber": "30",
       "monthNum": "12",
-      "weekNum": "4",
+      "weekNum": "3",
       "homework": [],
       "prevEntry": {
-        "content": "26芝柏第２回1⃣終了、2⃣",
+        "content": "26年芝柏終了、26年専松18日受験1⃣2⃣",
         "page": "",
         "homework": [
-          "26芝柏第２回3⃣",
-          "26専松(18日)1⃣2⃣"
+          "26年専松(18日)3⃣"
         ],
-        "report": "芝柏は2⃣問５まで。やはり1⃣の論説に時間がかかった、小説はそこまで難しいわけでもない。次回は専松にも入る予定だが、専松を本気でやると、去年の経験から死ぬほど時間がかかる。抜粋する。",
+        "report": "芝柏を終えて専松へ。2⃣の論説はまぁ長い。専松の問は問２のみ。30段落目まで読み取り済み。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "29",
+        "sessionNumber": "30",
         "monthNum": "12",
         "weekNum": "1",
-        "date": "2026-12-02"
+        "date": "2026-12-09"
       }
     },
     "2026-12-23|6:35～8:05|minami|minami_j1_A_math|3": {
@@ -11208,21 +11396,22 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "単元テスト④",
-        "page": "",
+        "content": "空間図形への応用",
+        "page": "P86",
         "homework": [
-          "解きなおし"
+          "＃22，23",
+          "P89□１～P90□３"
         ],
-        "report": "テストを実施。江川欠席。",
+        "report": "平面図形が終わって、少しだけ空間図形に入ることができた。最後少し急いでしまったので次回はその確認から始めたい。",
         "recordingUrl": "",
         "teacher": "工藤",
-        "absence": "江川",
+        "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "52",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "3",
+        "date": "2026-12-12"
       }
     },
     "2026-12-23|6:35～8:05|minami|minami_j3_X_jp|5": {
@@ -11239,22 +11428,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "26芝柏第２回1⃣終了、2⃣",
+        "content": "26年芝柏終了、26年専松18日受験1⃣2⃣",
         "page": "",
         "homework": [
-          "26芝柏第２回3⃣",
-          "26専松(18日)1⃣2⃣"
+          "26年専松(18日)3⃣"
         ],
-        "report": "芝柏は2⃣問５まで。やはり1⃣の論説に時間がかかった、小説はそこまで難しいわけでもない。次回は専松にも入る予定だが、専松を本気でやると、去年の経験から死ぬほど時間がかかる。抜粋する。",
+        "report": "芝柏を終えて専松へ。2⃣の論説はまぁ長い。専松の問は問２のみ。30段落目まで読み取り済み。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "29",
+        "sessionNumber": "30",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "2",
+        "date": "2026-12-09"
       }
     },
     "2026-12-23|8:25～9:55|hon|hon_j2_B_eng|1": {
@@ -11329,21 +11517,21 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "詩の読解終了、短歌",
-        "page": "要対p112-113、p114-",
+        "content": "短歌終了、俳句",
+        "page": "p114-117",
         "homework": [
-          "漢字p275-278"
+          "漢字p280-283"
         ],
-        "report": "p112-113の詩の演習は、技法のみ解いた。短歌は真面目に訳から考えても皆がまいってしまうだけなので、問題を解きながら必要なことのみ確認。p1111⃣-1の⑦まで",
+        "report": "俳句は季語まで、次回、切れ字の問題へ。とっとと俳句を終えて、次の単元へ。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "青木、大嶋華、戸部、中村、和田",
+        "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "48",
+        "sessionNumber": "49",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-04"
+        "weekNum": "3",
+        "date": "2026-12-09"
       }
     },
     "2026-12-23|8:25～9:55|hon|hon_j3_X_math|6": {
@@ -11360,21 +11548,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "2026大宮開成1回併願",
-        "page": "",
+        "content": "2026中大附属",
+        "page": "技84終了",
         "homework": [
-          "中央大付属"
+          "明治学院"
         ],
-        "report": "大宮改正の問題。かなりやりにくい問題が多い。飛ばし飛ばし解説した。",
+        "report": "中大附属の過去問を練習した。沢井・大久保らが頑張っている。次回は明治学院を練習。",
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "29",
+        "sessionNumber": "30",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "2",
+        "date": "2026-12-09"
       }
     },
     "2026-12-23|8:25～9:55|minami|minami_j2_B_math|2": {
@@ -11393,13 +11581,15 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "とき直しプリント"
+        ],
+        "report": "一部自信があるようなことを言っている者もいるが、みな細かい書き方まで理解できていない。合同な図形の対応する角、などの考え方が松浦礼奈さんなどわかっていなかった。",
         "recordingUrl": "",
         "teacher": "森松",
-        "absence": "",
-        "curriculumProgress": "",
-        "note": "",
+        "absence": "福島光雄\n松元波音",
+        "curriculumProgress": "±0",
+        "note": "来週来たとき採点する",
         "sessionNumber": "48",
         "monthNum": "12",
         "weekNum": "3",
@@ -11449,21 +11639,21 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "詩の読解終了、短歌",
-        "page": "要対p112-113、p114-",
+        "content": "短歌終了、俳句",
+        "page": "p114-117",
         "homework": [
-          "漢字p275-278"
+          "漢字p280-283"
         ],
-        "report": "p112-113の詩の演習は、技法のみ解いた。短歌は真面目に訳から考えても皆がまいってしまうだけなので、問題を解きながら必要なことのみ確認。p1111⃣-1の⑦まで",
+        "report": "俳句は季語まで、次回、切れ字の問題へ。とっとと俳句を終えて、次の単元へ。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "48",
+        "sessionNumber": "49",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-04"
+        "weekNum": "3",
+        "date": "2026-12-09"
       }
     },
     "2026-12-23|8:25～9:55|minami|minami_j3_X_math|4": {
@@ -11480,21 +11670,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "2026大宮開成1回併願",
-        "page": "",
+        "content": "2026中大附属",
+        "page": "技84終了",
         "homework": [
-          "中央大付属"
+          "明治学院"
         ],
-        "report": "大宮改正の問題。かなりやりにくい問題が多い。飛ばし飛ばし解説した。",
+        "report": "中大附属の過去問を練習した。沢井・大久保らが頑張っている。次回は明治学院を練習。",
         "recordingUrl": "",
         "teacher": "鈴木",
         "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "29",
+        "sessionNumber": "30",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "2",
+        "date": "2026-12-09"
       }
     },
     "2026-12-24|2:55～4:25|hon|hon_special_数学　　補講④|2": {
@@ -11525,22 +11715,22 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "ＲＴ６お茶の水女子",
-        "page": "P36-37",
+        "content": "春日部共栄",
+        "page": "2⃣4⃣完了",
         "homework": [
-          "黄色P148の#4",
-          "緑＃５"
+          "春日共3⃣",
+          "英作＃６"
         ],
-        "report": "解釈しながら行った。女子・米倉・篠田・内田は全般的にできない。金子も力を落としている印象。永田が孤軍奮闘という具合だった。",
+        "report": "全訳せずに、解法のみに絞って行った。金子・永田はＸで行っていることもあり、よく理解できていた。小野・宮川は少々怪しい。清水・高橋・内田はおまめ状態。",
         "recordingUrl": "",
         "teacher": "高山",
-        "absence": "具志堅",
+        "absence": "なし",
         "curriculumProgress": "",
-        "note": "P36、37長文の解説からお願いします。その後のリスニングは終わっています。／金子",
-        "sessionNumber": "51",
+        "note": "英作＃５の後、春日部共栄の□２→□４（整序）をお願いします。□３は宿題としてください。／金子",
+        "sessionNumber": "53",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-05"
+        "weekNum": "4",
+        "date": "2026-12-12"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80c2-877b-cb9503e6e95e"
@@ -11588,22 +11778,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "三角形と四角形の面積④",
-        "page": "p97まで",
+        "content": "多角形の面積",
+        "page": "新小問p108～109",
         "homework": [
-          "ホープドリルp91～95",
-          "算数ドリルp128～131"
+          "新小問p110～111"
         ],
-        "report": "長谷川佳那汰君が等積変形のイメージができずにいた。少しこのクラスの中では松本雪之丞君をのぞいたら出来が悪い。",
+        "report": "長谷川佳那汰君がやはり等積変形のイメージで苦労している。他の子はある程度できている。西川幸之介君などは応用的な計算方法を覚えていた。",
         "recordingUrl": "",
         "teacher": "森松",
         "absence": "松本雪之丞",
-        "curriculumProgress": "－0.1",
-        "note": "次回p96～97の答え合わせする。幸之助君と宿題を一部答え写してたこと話す。",
-        "sessionNumber": "39",
+        "curriculumProgress": "±0",
+        "note": "ホープテストの印刷用意する必要あるかもしれない。宿題は算数ドリルから多めに出す。",
+        "sessionNumber": "40",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80f0-a97b-e63749bb0f6e"
@@ -11623,12 +11812,14 @@
       "homework": [],
       "prevEntry": {
         "content": "単元テスト④実施日",
-        "page": "",
-        "homework": [],
-        "report": "",
+        "page": "解説は大問４まで",
+        "homework": [
+          "大問５の本文を日本語にしてくる"
+        ],
+        "report": "宿題のワーク答え合わせの後テスト。時間はみな大丈夫そうだったが、山本、伊原を除いてできはよくなさそう。宿題プリントと同じ問題もあったが、いまひとつだった。",
         "recordingUrl": "",
         "teacher": "真下",
-        "absence": "",
+        "absence": "なし",
         "curriculumProgress": "",
         "note": "",
         "sessionNumber": "40",
@@ -11682,12 +11873,14 @@
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "なし"
+        ],
+        "report": "単元テストを実施。やはり関根が突き抜けている。月森は単語、基本文ともにおろそかで集中力もない様子だった。ちかいうちに補講に呼ぶ。",
         "recordingUrl": "",
         "teacher": "金子",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "なし",
+        "curriculumProgress": "±",
         "note": "",
         "sessionNumber": "40",
         "monthNum": "12",
@@ -11769,12 +11962,14 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "解き直し"
+        ],
+        "report": "平均は７０点代。弧の長さから割合を求められることは必須だと前回伝えたにもかかわらず、大宮、外前田ができていなかったので強めに注意した。採点してみないとわからないが全体としては例年よりやや低いくらいだろうか。",
         "recordingUrl": "",
         "teacher": "治彦",
         "absence": "",
-        "curriculumProgress": "",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "46",
         "monthNum": "12",
@@ -11826,21 +12021,20 @@
       "homework": [],
       "prevEntry": {
         "content": "大宮開成",
-        "page": "大問4⃣⑸まで",
+        "page": "1⃣14行目まで",
         "homework": [
-          "大宮開成の残り",
-          "各自の過去問"
+          "明治学院"
         ],
-        "report": "専大松戸を完了後、大宮開成へ。何度では開成の方が上。金子・島も厳しい問題があった。全体的に良くもなく悪くもなく。",
+        "report": "島の独壇場。気合・出来具合も文句なし。金子はかなり力を落としている。永田は前回より上向き。他はあまり変わらず。",
         "recordingUrl": "",
         "teacher": "高山",
         "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "29",
+        "sessionNumber": "30",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       }
     },
     "2026-12-24|6:35～8:05|minami|minami_j1_S_eng|2": {
@@ -11859,12 +12053,14 @@
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "なし"
+        ],
+        "report": "単元テストを実施。大問２の語形変化は、米倉と小原が設問を読まずに原形のまま書いてしまっていた。あらためて問題文をよく読むよう全体に注意した。解説まですべて終えて終了。",
         "recordingUrl": "",
         "teacher": "金子",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "なし",
+        "curriculumProgress": "±",
         "note": "",
         "sessionNumber": "46",
         "monthNum": "12",
@@ -11887,20 +12083,20 @@
       "homework": [],
       "prevEntry": {
         "content": "長文読解",
-        "page": "#８まで",
+        "page": "#１１まで",
         "homework": [
-          "連語ｐ１２～１３，１６～１７"
+          "連語ｐ２０～２１、２４～２５、２８～２９"
         ],
-        "report": "今回は長文読解を扱った。文の流れが分かっておらず、たらたらと読み続ける姿が見られた。要点を絞って、必要な情報を本文から抜き出すよう伝えた。",
+        "report": "今回は長文読解を扱った。英作文をまで書けている生徒もいたが、連語系の問題はやはりまだまだ弱い印象。小テストを継続する必要がある。",
         "recordingUrl": "",
         "teacher": "岩本",
-        "absence": "なし",
+        "absence": "金子",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80cc-a822-dbfcbe925f17"
@@ -11920,21 +12116,20 @@
       "homework": [],
       "prevEntry": {
         "content": "大宮開成",
-        "page": "大問4⃣⑸まで",
+        "page": "1⃣14行目まで",
         "homework": [
-          "大宮開成の残り",
-          "各自の過去問"
+          "明治学院"
         ],
-        "report": "専大松戸を完了後、大宮開成へ。何度では開成の方が上。金子・島も厳しい問題があった。全体的に良くもなく悪くもなく。",
+        "report": "島の独壇場。気合・出来具合も文句なし。金子はかなり力を落としている。永田は前回より上向き。他はあまり変わらず。",
         "recordingUrl": "",
         "teacher": "高山",
         "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "29",
+        "sessionNumber": "30",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       }
     },
     "2026-12-24|8:25～9:55|hon|hon_j2_A_math|2": {
@@ -11959,7 +12154,7 @@
         "teacher": "森松",
         "absence": "",
         "curriculumProgress": "",
-        "note": "",
+        "note": "p35、39～40の確認と答え合わせする",
         "sessionNumber": "49",
         "monthNum": "12",
         "weekNum": "3",
@@ -11980,21 +12175,19 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "三平方定理①②",
-        "page": "ｐ56まで",
-        "homework": [
-          "ｐ56"
-        ],
-        "report": "三平方の定理ととその逆へ。ルートの計算がままならない戸部、川島、堀切がここにきて厳しさをました。堀切は明らかに計算力が足りない。川島は理屈は大丈夫だが知識が曖昧なので厳しめ。本日の居残り補講で埋めたが、埋まったかはまだ分からない。瀬戸口、新井、中田は大体できていた。",
+        "content": "三平方の定理③",
+        "page": "～p63",
+        "homework": [],
+        "report": "学校のクラスにもよるが進度が速い。とりあえず宝満が引っ掛かっているというところまでを進めた。次回四角錐を復習しつつ進める。",
         "recordingUrl": "",
         "teacher": "治彦",
-        "absence": "中村",
+        "absence": "",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "51",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "2",
+        "date": "2026-12-10"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80ee-8f69-cea93a978534"
@@ -12071,22 +12264,19 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "長文",
-        "page": "＃８",
-        "homework": [
-          "黄：P111/114/148の＃２",
-          "緑：#9-11"
-        ],
-        "report": "語彙・英作文後、県立長文へ。油谷は何を言っているかわからないことが多い。補講に呼ぶ。総じて、徐々に上げてきてはいるが、Ｂから上がってきた子たちはしんどい状況。",
+        "content": "",
+        "page": "",
+        "homework": [],
+        "report": "←にまとめた",
         "recordingUrl": "",
         "teacher": "高山",
-        "absence": "なし",
+        "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "53",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-03"
+        "weekNum": "4",
+        "date": "2026-12-12"
       },
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-8013-9420-ccf8c456cf86"
@@ -12105,19 +12295,21 @@
       "weekNum": "4",
       "homework": [],
       "prevEntry": {
-        "content": "単元テスト④",
-        "page": "",
-        "homework": [],
-        "report": "",
+        "content": "11三角形四角形の面積③",
+        "page": "ｐ88-ｐ93",
+        "homework": [
+          "ドリルｐ86-91"
+        ],
+        "report": "三角形四角形の面積。平行四辺形、三角形、台形、ひし形まで練習した",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "なし",
+        "curriculumProgress": "＋0.5",
         "note": "",
-        "sessionNumber": "39",
+        "sessionNumber": "40",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-04"
+        "weekNum": "2",
+        "date": "2026-12-11"
       }
     },
     "2026-12-25|2:55～4:25|hon|hon_j3_B_math|1": {
@@ -12252,12 +12444,15 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "計算P82,83",
+          "解き直し"
+        ],
+        "report": "テストを実施。斉藤双子が休み。南教室に会わせて５０分で実施した",
         "recordingUrl": "",
         "teacher": "工藤",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "なし",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "40",
         "monthNum": "12",
@@ -12281,12 +12476,14 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "解き直し（プリントを配布し忘れたので次回配布します）"
+        ],
+        "report": "野尻は配布したプリントしなかったらしい。それで点数に文句をつけるのはよい度胸だがお門違いだと伝えた。平均は６０点くらい。伊原が無難に頑張っていた。",
         "recordingUrl": "",
         "teacher": "治彦",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "山根",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "40",
         "monthNum": "12",
@@ -12338,12 +12535,15 @@
       "homework": [],
       "prevEntry": {
         "content": "単元テスト④実施日",
-        "page": "",
-        "homework": [],
-        "report": "",
+        "page": "解説は大問５の前半まで",
+        "homework": [
+          "テストの大問５の後半を",
+          "日本語にしてくる"
+        ],
+        "report": "テストを実施。時間は十分そうだった。プリントで出していたところが全問正解がいなかったのが残念。本村がノート取り消極的すぎる。",
         "recordingUrl": "",
         "teacher": "真下",
-        "absence": "",
+        "absence": "なし",
         "curriculumProgress": "",
         "note": "",
         "sessionNumber": "40",
@@ -12368,11 +12568,13 @@
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "なし"
+        ],
+        "report": "単元テストを実施。皆70点以上と本校よりも調子が良かった。90点台も２名いたので上々であった。",
         "recordingUrl": "",
         "teacher": "金子",
-        "absence": "",
+        "absence": "なし",
         "curriculumProgress": "",
         "note": "",
         "sessionNumber": "40",
@@ -12397,12 +12599,14 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "解き直し"
+        ],
+        "report": "全体的にかなりよくできていたかも。解説後は次回のパワポを見せるところまで終わった。",
         "recordingUrl": "",
         "teacher": "工藤",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "なし",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "46",
         "monthNum": "12",
@@ -12426,12 +12630,14 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "解きなおし"
+        ],
+        "report": "３５分のテスト後、解答解説をした。予想通り菅原が不調。補講をすることとした。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "塩原",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "48",
         "monthNum": "12",
@@ -12453,21 +12659,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "単元テスト④",
-        "page": "",
+        "content": "確率①～⑤",
+        "page": "ｐ２～15",
         "homework": [
-          "解き直し"
+          "ｐ28～30"
         ],
-        "report": "テストを実施。テスト後の解説では全体的にはよくできていた印象だった。",
+        "report": "確率へ入る。トランプの説明に少々時間がかかった。その後は普通に進めていけた。斎藤が少し様子がおかしかったが樹形図はかけていた模様。その他、疋田、玉水、山田がオンライン。並べ方、選び方を一度にやったので次回この区別がついているかがやや心配。次回の宿題で8⃣をチェック。",
         "recordingUrl": "",
-        "teacher": "工藤",
-        "absence": "山田・鈴木・斎藤",
-        "curriculumProgress": "",
+        "teacher": "治彦",
+        "absence": "清宮",
+        "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "48",
+        "sessionNumber": "49",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-05"
+        "weekNum": "3",
+        "date": "2026-12-11"
       }
     },
     "2026-12-25|6:35～8:05|hon|hon_j3_S_jp|4": {
@@ -12484,21 +12690,21 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "短歌終了、俳句",
-        "page": "要対p114-115,116-117",
+        "content": "俳句終了、文学史①",
+        "page": "要対p116-117、p140",
         "homework": [
-          "漢字p270-273"
+          "漢字p275-278/入試頻出"
         ],
-        "report": "短歌は練習問題を解きながら終了。俳句に入った。俳句も問題を解きながら。p1172⃣-3まで。",
+        "report": "p116-117の俳句を終えたのち、文学史に入った。歴史的な背景もじっくりと伝えながら、平安まで。次回、奈良、平安の書物を覚えているかどうか確認後、続きへ入る。次回で文学史は終わらせる。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "米倉",
+        "absence": "三上、伊東",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "48",
+        "sessionNumber": "49",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-04"
+        "weekNum": "3",
+        "date": "2026-12-11"
       }
     },
     "2026-12-25|6:35～8:05|minami|minami_j1_A_eng|2": {
@@ -12516,13 +12722,16 @@
       "homework": [],
       "prevEntry": {
         "content": "単元テスト④実施日",
-        "page": "",
-        "homework": [],
-        "report": "",
+        "page": "解説は大問３まで",
+        "homework": [
+          "#44/45/47/48",
+          "テスト持参/大問４からやり直し"
+        ],
+        "report": "テストは時間的には足りていたようだ。整序作文は、授業中にたくさん練習したところも出ていたが出来は悪そう。大問３は藤井以外は７割はクリア。",
         "recordingUrl": "",
         "teacher": "真下",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "菊地",
+        "curriculumProgress": "－1",
         "note": "",
         "sessionNumber": "47",
         "monthNum": "12",
@@ -12546,17 +12755,19 @@
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "なし"
+        ],
+        "report": "単元テストを実施。解説を入れるごとに男子が騒がしくなってしまうのでその都度注意した。本当に幼い子が多い。矢﨑、塚原は解説のときに積極的に発言をしてくれた。",
         "recordingUrl": "",
         "teacher": "金子",
-        "absence": "",
+        "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "47",
+        "sessionNumber": "46",
         "monthNum": "12",
-        "weekNum": "3",
-        "date": "2026-12-18"
+        "weekNum": "2",
+        "date": "2026-12-11"
       }
     },
     "2026-12-25|6:35～8:05|minami|minami_j2_A_eng|1": {
@@ -12602,21 +12813,21 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "短歌終了、俳句",
-        "page": "要対p114-115,116-117",
+        "content": "俳句終了、文学史①",
+        "page": "要対p116-117、p140",
         "homework": [
-          "漢字p270-273"
+          "漢字p275-278/入試頻出"
         ],
-        "report": "短歌は練習問題を解きながら終了。俳句に入った。俳句も問題を解きながら。p1172⃣-3まで。",
+        "report": "p116-117の俳句を終えたのち、文学史に入った。歴史的な背景もじっくりと伝えながら、平安まで。次回、奈良、平安の書物を覚えているかどうか確認後、続きへ入る。次回で文学史は終わらせる。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "48",
+        "sessionNumber": "49",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-04"
+        "weekNum": "3",
+        "date": "2026-12-11"
       }
     },
     "2026-12-25|8:25～9:55|hon|hon_j3_A_math|1": {
@@ -12633,21 +12844,21 @@
       "weekNum": "7",
       "homework": [],
       "prevEntry": {
-        "content": "３平面図形への利用",
-        "page": "P83＃15まで",
+        "content": "要点４空間図形への利用",
+        "page": "ｐ89＃27",
         "homework": [
-          "＃10，11"
+          "＃28-ｐ90□５まで"
         ],
-        "report": "余裕があったのでゆっくり丁寧に進めた。山本が遅れをとる場面があったが基本的には皆大丈夫そう。",
+        "report": "三平方の空間図形へ。円錐、四角錐や対角線、最短距離などの問題を練習した。",
         "recordingUrl": "",
-        "teacher": "工藤",
-        "absence": "大嶋・宮田",
-        "curriculumProgress": "＋0.3",
+        "teacher": "鈴木",
+        "absence": "和田・三上",
+        "curriculumProgress": "＋1.5",
         "note": "",
-        "sessionNumber": "51",
+        "sessionNumber": "52",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-05"
+        "weekNum": "3",
+        "date": "2026-12-11"
       }
     },
     "2026-12-25|8:25～9:55|hon|hon_j3_S_math|2": {
@@ -12664,22 +12875,22 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "平面図形",
-        "page": "P45まで",
+        "content": "【７】確率",
+        "page": "ｐ73⑫まで",
         "homework": [
-          "P46～65",
-          "計算P6～8／解き直し"
+          "ｐ73.74",
+          "Ｓ②ｐ1-ｐ3・計算ｐ11.12"
         ],
-        "report": "自習問題の解説まではできなかったが一応カリキュラム通りには進むことができた。",
+        "report": "資料の整理・確率の途中までで終了した。クラス内での出来の差が大きいようだった。宿題を真面目にやっているものと、途中までのものがいる。",
         "recordingUrl": "",
-        "teacher": "工藤",
+        "teacher": "鈴木",
         "absence": "なし",
-        "curriculumProgress": "±0",
+        "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "51",
+        "sessionNumber": "53",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-05"
+        "weekNum": "4",
+        "date": "2026-12-12"
       }
     },
     "2026-12-25|8:25～9:55|minami|minami_j2_S_eng|2": {
@@ -12754,21 +12965,21 @@
       "weekNum": "8",
       "homework": [],
       "prevEntry": {
-        "content": "３平面図形への利用",
-        "page": "P83＃15まで",
+        "content": "要点４空間図形への利用",
+        "page": "ｐ89＃27",
         "homework": [
-          "＃10，11"
+          "＃28-ｐ90□５まで"
         ],
-        "report": "余裕があったのでゆっくり丁寧に進めた。山本が遅れをとる場面があったが基本的には皆大丈夫そう。",
+        "report": "三平方の空間図形へ。円錐、四角錐や対角線、最短距離などの問題を練習した。",
         "recordingUrl": "",
-        "teacher": "工藤",
-        "absence": "大嶋・宮田",
-        "curriculumProgress": "＋0.3",
+        "teacher": "鈴木",
+        "absence": "和田・三上",
+        "curriculumProgress": "＋1.5",
         "note": "",
-        "sessionNumber": "51",
+        "sessionNumber": "52",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-05"
+        "weekNum": "3",
+        "date": "2026-12-11"
       }
     },
     "2026-12-26|2:55～4:25|minami|minami_j3_B_eng|1": {
@@ -12847,11 +13058,13 @@
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "なし"
+        ],
+        "report": "単元テストを実施。トップは渡辺の64点。Aを混ぜても上位に位置しているので、Aに上げることも考える。他は50～30台が多い。詳しい勉強方法を授業中に何度も伝えたが響かず。Here We Goの問題だけでももう少しは取れてほしかった・・・。",
         "recordingUrl": "",
         "teacher": "金子",
-        "absence": "",
+        "absence": "なし",
         "curriculumProgress": "",
         "note": "",
         "sessionNumber": "46",
@@ -12874,22 +13087,22 @@
       "weekNum": "7",
       "homework": [],
       "prevEntry": {
-        "content": "平面図形",
-        "page": "P45まで",
+        "content": "【７】確率",
+        "page": "ｐ73⑫まで",
         "homework": [
-          "P46～65",
-          "計算P6～8／解き直し"
+          "ｐ73.74",
+          "Ｓ②ｐ1-ｐ3・計算ｐ11.12"
         ],
-        "report": "自習問題の解説まではできなかったが一応カリキュラム通りには進むことができた。",
+        "report": "資料の整理・確率の途中までで終了した。クラス内での出来の差が大きいようだった。宿題を真面目にやっているものと、途中までのものがいる。",
         "recordingUrl": "",
-        "teacher": "工藤",
+        "teacher": "鈴木",
         "absence": "なし",
-        "curriculumProgress": "±0",
+        "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "51",
+        "sessionNumber": "53",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-05"
+        "weekNum": "4",
+        "date": "2026-12-12"
       }
     },
     "2026-12-26|4:45～6:15|minami|minami_j1_S_eng|1": {
@@ -12908,12 +13121,14 @@
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "なし"
+        ],
+        "report": "単元テストを実施。大問２の語形変化は、米倉と小原が設問を読まずに原形のまま書いてしまっていた。あらためて問題文をよく読むよう全体に注意した。解説まですべて終えて終了。",
         "recordingUrl": "",
         "teacher": "金子",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "なし",
+        "curriculumProgress": "±",
         "note": "",
         "sessionNumber": "46",
         "monthNum": "12",
@@ -12937,12 +13152,15 @@
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "解き直し",
+          "次回リスニング、まるつけ"
+        ],
+        "report": "今回は単元テスト④を実施。全体的に６０，５０が多く、悪いと４０点台という結果だった。トップは野口の７２点。安定して点数が取れている。時間が足りなかった生徒が多くいた模様。",
         "recordingUrl": "",
         "teacher": "岩本",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "なし",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "46",
         "monthNum": "12",
@@ -12966,12 +13184,14 @@
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "解きなおし"
+        ],
+        "report": "３５分のテスト後、解答解説をした。予想通り菅原が不調。補講をすることとした。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "",
-        "curriculumProgress": "",
+        "absence": "塩原",
+        "curriculumProgress": "±0",
         "note": "",
         "sessionNumber": "48",
         "monthNum": "12",
@@ -12993,22 +13213,21 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "株式会社",
-        "page": "p164,p168",
+        "content": "労働終了、需要と供給",
+        "page": "p168",
         "homework": [
-          "ドリルp102-104〇込み",
-          "マイクリアp165〇込み"
+          "マイクリアp1691⃣～3⃣"
         ],
-        "report": "株式会社まで終了。時事ネタも盛り込んで、具体的にイメージがわくように努めた。次回は労働・需要と供給。ここが毎年重たい。",
+        "report": "労働は多少の演習もこなしながら進めた。需要と供給は、こうなったらどうなる？とやり取りしながら進めた。次回、曲線。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "大嶋りほ",
+        "absence": "平居",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "47",
+        "sessionNumber": "48",
         "monthNum": "12",
-        "weekNum": "3",
-        "date": "2026-12-07"
+        "weekNum": "4",
+        "date": "2026-12-12"
       }
     },
     "2026-12-26|6:35～8:05|hon|hon_j3_S_sci|7": {
@@ -13025,21 +13244,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "2026年過去問",
+        "content": "単元テスト④",
         "page": "",
         "homework": [
-          "2025過去問"
+          "なし"
         ],
-        "report": "2026の過去問を練習した。比較的優しく、平均点も例年より高かった。",
+        "report": "40分のテスト後、解答解説を行った。那須がトップの点数だった。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "なし",
+        "absence": "矢口",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "47",
+        "sessionNumber": "48",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-07"
+        "weekNum": "3",
+        "date": "2026-12-12"
       }
     },
     "2026-12-26|6:35～8:05|minami|minami_j1_B_eng|1": {
@@ -13058,17 +13277,19 @@
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "",
-        "homework": [],
-        "report": "",
+        "homework": [
+          "なし"
+        ],
+        "report": "単元テストを実施。解説を入れるごとに男子が騒がしくなってしまうのでその都度注意した。本当に幼い子が多い。矢﨑、塚原は解説のときに積極的に発言をしてくれた。",
         "recordingUrl": "",
         "teacher": "金子",
-        "absence": "",
+        "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "47",
+        "sessionNumber": "46",
         "monthNum": "12",
-        "weekNum": "3",
-        "date": "2026-12-18"
+        "weekNum": "2",
+        "date": "2026-12-11"
       }
     },
     "2026-12-26|6:35～8:05|minami|minami_j3_A_soc|4": {
@@ -13156,7 +13377,7 @@
         "teacher": "森松",
         "absence": "",
         "curriculumProgress": "",
-        "note": "",
+        "note": "p35、39～40の確認と答え合わせする",
         "sessionNumber": "49",
         "monthNum": "12",
         "weekNum": "3",
@@ -13177,21 +13398,21 @@
       "weekNum": "5",
       "homework": [],
       "prevEntry": {
-        "content": "６表・グラフ",
-        "page": "ｐ260□２-１まで",
+        "content": "単元テスト④",
+        "page": "",
         "homework": [
-          "ｐ260-2から□４-２"
+          "なし"
         ],
-        "report": "表グラフの利用のところ、プリントをもらうように話をした。南の江川・小野・小野瀬・植田、深井らは積極的に解答を出している。",
+        "report": "40分のテスト後、解答解説。矢田・青木らが60点越えでトップの模様。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "なし",
-        "curriculumProgress": "",
+        "absence": "平居",
+        "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "47",
+        "sessionNumber": "48",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-07"
+        "weekNum": "3",
+        "date": "2026-12-12"
       }
     },
     "2026-12-26|8:25～9:55|hon|hon_j3_S_soc|6": {
@@ -13208,22 +13429,22 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "需要と供給、日銀",
-        "page": "p168,170",
+        "content": "財政政策、金融政策終了",
+        "page": "p170",
         "homework": [
-          "ドリルp105〇こみ",
-          "マイクリアp169〇こみ"
+          "マイクリアp171〇込み",
+          "ドリルp106-107〇込み"
         ],
-        "report": "金融政策は用語のみ紹介したぐらいで、本格的な指導は次回。",
+        "report": "次回、財政。経済分野は次回で終了。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "47",
+        "sessionNumber": "48",
         "monthNum": "12",
-        "weekNum": "3",
-        "date": "2026-12-07"
+        "weekNum": "4",
+        "date": "2026-12-12"
       }
     },
     "2026-12-26|8:25～9:55|hon|hon_special_英語　　補講④|2": {
@@ -13360,21 +13581,22 @@
       "weekNum": "7",
       "homework": [],
       "prevEntry": {
-        "content": "単元テスト④",
-        "page": "",
+        "content": "空間図形への応用",
+        "page": "P86",
         "homework": [
-          "解きなおし"
+          "＃22，23",
+          "P89□１～P90□３"
         ],
-        "report": "テストを実施。江川欠席。",
+        "report": "平面図形が終わって、少しだけ空間図形に入ることができた。最後少し急いでしまったので次回はその確認から始めたい。",
         "recordingUrl": "",
         "teacher": "工藤",
-        "absence": "江川",
+        "absence": "なし",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "50",
+        "sessionNumber": "52",
         "monthNum": "12",
-        "weekNum": "1",
-        "date": "2026-12-02"
+        "weekNum": "3",
+        "date": "2026-12-12"
       }
     },
     "2026-12-28|2:55～4:25|minami|minami_j3_S_math|2": {
@@ -13539,22 +13761,21 @@
       "weekNum": "7",
       "homework": [],
       "prevEntry": {
-        "content": "株式会社",
-        "page": "p164,p168",
+        "content": "労働終了、需要と供給",
+        "page": "p168",
         "homework": [
-          "ドリルp102-104〇込み",
-          "マイクリアp165〇込み"
+          "マイクリアp1691⃣～3⃣"
         ],
-        "report": "株式会社まで終了。時事ネタも盛り込んで、具体的にイメージがわくように努めた。次回は労働・需要と供給。ここが毎年重たい。",
+        "report": "労働は多少の演習もこなしながら進めた。需要と供給は、こうなったらどうなる？とやり取りしながら進めた。次回、曲線。",
         "recordingUrl": "",
         "teacher": "金城",
-        "absence": "大嶋りほ",
+        "absence": "平居",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "47",
+        "sessionNumber": "48",
         "monthNum": "12",
-        "weekNum": "3",
-        "date": "2026-12-07"
+        "weekNum": "4",
+        "date": "2026-12-12"
       }
     },
     "2026-12-28|6:35～8:05|hon|hon_j3_S_sci|7": {
@@ -13571,21 +13792,21 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "2026年過去問",
+        "content": "単元テスト④",
         "page": "",
         "homework": [
-          "2025過去問"
+          "なし"
         ],
-        "report": "2026の過去問を練習した。比較的優しく、平均点も例年より高かった。",
+        "report": "40分のテスト後、解答解説を行った。那須がトップの点数だった。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "なし",
+        "absence": "矢口",
         "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "47",
+        "sessionNumber": "48",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-07"
+        "weekNum": "3",
+        "date": "2026-12-12"
       }
     },
     "2026-12-28|6:35～8:05|minami|minami_j1_S_math|1": {
@@ -13752,21 +13973,21 @@
       "weekNum": "6",
       "homework": [],
       "prevEntry": {
-        "content": "６表・グラフ",
-        "page": "ｐ260□２-１まで",
+        "content": "単元テスト④",
+        "page": "",
         "homework": [
-          "ｐ260-2から□４-２"
+          "なし"
         ],
-        "report": "表グラフの利用のところ、プリントをもらうように話をした。南の江川・小野・小野瀬・植田、深井らは積極的に解答を出している。",
+        "report": "40分のテスト後、解答解説。矢田・青木らが60点越えでトップの模様。",
         "recordingUrl": "",
         "teacher": "鈴木",
-        "absence": "なし",
-        "curriculumProgress": "",
+        "absence": "平居",
+        "curriculumProgress": "±0",
         "note": "",
-        "sessionNumber": "47",
+        "sessionNumber": "48",
         "monthNum": "12",
-        "weekNum": "2",
-        "date": "2026-12-07"
+        "weekNum": "3",
+        "date": "2026-12-12"
       }
     },
     "2026-12-28|8:25～9:55|hon|hon_j3_S_soc|4": {
@@ -13783,22 +14004,22 @@
       "weekNum": "7",
       "homework": [],
       "prevEntry": {
-        "content": "需要と供給、日銀",
-        "page": "p168,170",
+        "content": "財政政策、金融政策終了",
+        "page": "p170",
         "homework": [
-          "ドリルp105〇こみ",
-          "マイクリアp169〇こみ"
+          "マイクリアp171〇込み",
+          "ドリルp106-107〇込み"
         ],
-        "report": "金融政策は用語のみ紹介したぐらいで、本格的な指導は次回。",
+        "report": "次回、財政。経済分野は次回で終了。",
         "recordingUrl": "",
         "teacher": "金城",
         "absence": "なし",
         "curriculumProgress": "",
         "note": "",
-        "sessionNumber": "47",
+        "sessionNumber": "48",
         "monthNum": "12",
-        "weekNum": "3",
-        "date": "2026-12-07"
+        "weekNum": "4",
+        "date": "2026-12-12"
       }
     },
     "2026-12-28|8:25～9:55|minami|minami_j2_A_math|1": {
