@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-14T20:34:52.547775+09:00",
-  "matched": 127,
-  "missing": 305,
+  "generatedAt": "2026-12-14T22:07:42.510890+09:00",
+  "matched": 128,
+  "missing": 304,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -2961,6 +2961,29 @@
       "lessonOverlapMinutes": 0.1,
       "hidden": true,
       "recordingPublicationKey": "2026-12-14|8:25～9:55|minami|minami_j3_A_sci|2"
+    },
+    "2026-12-14|8:25～9:55|minami|minami_j3_S_soc|1": {
+      "url": "https://us06web.zoom.us/rec/play/woARwCXdcuvXsn_52rZPQcBZVSx7IBoAQVFtxH7Qb7gDlS-FC0WsWonILSzV08KZDkYOa9-PZZjZ9dUs.bSR0N7mEUXHaeTlN",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-14T20:25:08+09:00",
+      "meetingId": "2921151272",
+      "topic": "南校　第１教室のパーソナルミーティングルーム",
+      "date": "2026-12-14",
+      "time": "8:25～9:55",
+      "campus": "minami",
+      "room": "1",
+      "grade": "j3",
+      "class": "S",
+      "subject": "soc",
+      "label": "中３S 社会",
+      "teacher": "金城",
+      "onlineLessonKey": "2026-12-14|8:25～9:55|j3|S|soc",
+      "recordingCampus": "minami",
+      "recordingRoom": "1",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.1,
+      "recordingDurationMinutes": 89.9,
+      "lessonOverlapMinutes": 89.9
     }
   }
 }
