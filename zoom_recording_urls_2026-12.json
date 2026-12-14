@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-14T20:24:17.151089+09:00",
-  "matched": 126,
-  "missing": 306,
+  "generatedAt": "2026-12-14T20:34:52.547775+09:00",
+  "matched": 127,
+  "missing": 305,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -2936,6 +2936,31 @@
       "startOffsetMinutes": 0.1,
       "recordingDurationMinutes": 89.2,
       "lessonOverlapMinutes": 89.2
+    },
+    "2026-12-14|8:25～9:55|minami|minami_j3_A_sci|2": {
+      "url": "",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-14T20:32:40+09:00",
+      "meetingId": "7707757842",
+      "topic": "南校　第２教室のパーソナルミーティングルーム",
+      "date": "2026-12-14",
+      "time": "8:25～9:55",
+      "campus": "minami",
+      "room": "2",
+      "grade": "j3",
+      "class": "A",
+      "subject": "sci",
+      "label": "中３A 理科",
+      "teacher": "鈴木",
+      "onlineLessonKey": "2026-12-14|8:25～9:55|j3|A|sci",
+      "recordingCampus": "minami",
+      "recordingRoom": "2",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 7.7,
+      "recordingDurationMinutes": 0.1,
+      "lessonOverlapMinutes": 0.1,
+      "hidden": true,
+      "recordingPublicationKey": "2026-12-14|8:25～9:55|minami|minami_j3_A_sci|2"
     }
   }
 }
