@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-13T21:31:39.990547+00:00",
+  "generatedAt": "2026-12-14T09:56:27.817138+00:00",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "content": "詩、短歌",
@@ -6775,7 +6775,7 @@
     },
     "2026-12-14|4:55～6:15|hon|hon_e5_A_eng|2": {
       "content": "単元テスト④実施日",
-      "page": "",
+      "page": "解説すべて/Unit10の３段目",
       "report": "",
       "recordingUrl": "",
       "teacher": "真下",
@@ -6785,7 +6785,9 @@
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "TravelUnit10の３段目暗唱"
+      ],
       "prevEntry": {
         "content": "Unit9まとめとUnit10",
         "page": "Travelp54の２段/p56～のもの",
@@ -6808,8 +6810,8 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-8046-837c-fa99c50f7807"
     },
     "2026-12-14|4:55～6:15|minami|minami_e4_X_arith|4": {
-      "content": "",
-      "page": "",
+      "content": "分数",
+      "page": "P83",
       "report": "",
       "recordingUrl": "",
       "teacher": "工藤",
