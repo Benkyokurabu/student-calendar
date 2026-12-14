@@ -133,6 +133,11 @@ def apply_payload(payload, rules):
     visit(payload)
     # Every additional URL inherits the primary lesson restriction, including paired classes.
     entries = payload.get("entries", {}) if isinstance(payload, dict) else {}
+    # Empty override files use [] instead of an event-key mapping.
+    if entries == []:
+        return payload
+    if not isinstance(entries, dict):
+        raise ValueError("Unrecognized recording entries; stop publication.")
     blocked = set()
     for key, row in entries.items():
         if not isinstance(row, dict) or not row.get("recordingParts"):

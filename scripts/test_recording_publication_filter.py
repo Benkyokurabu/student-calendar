@@ -62,6 +62,24 @@ class PolicyReadRetryTests(unittest.TestCase):
 
 
 class PublicationFilterTests(unittest.TestCase):
+    def test_empty_override_list_is_preserved(self):
+        payload = {"entries": []}
+        self.assertEqual(apply_payload(payload, []), {"entries": []})
+
+    def test_unknown_nonempty_list_stops_publication(self):
+        with self.assertRaises(ValueError):
+            apply_payload({"entries": [{"url": "https://example.invalid"}]}, [])
+
+    def test_split_links_respect_hidden_and_public(self):
+        row = {"url": "https://example.invalid/1", "recordingParts": [
+            {"link": "https://example.invalid/1"}, {"link": "https://example.invalid/2"}]}
+        payload = {"entries": {"2026-12-14|18:35|minami|group|3": row}}
+        self.assertEqual(len(apply_payload(payload, [])["entries"]["2026-12-14|18:35|minami|group|3"]["recordingParts"]), 2)
+        apply_payload(payload, [{"eventKeys": ["2026-12-14|18:35|minami|group|3"], "status": "hidden", "key": "hidden"}])
+        self.assertTrue(row["hidden"])
+        self.assertFalse(row["url"])
+        self.assertNotIn("recordingParts", row)
+
     def test_correction_wins_over_automatic_import_and_keeps_hidden_recordings_hidden(self):
         key='2026-10-29|18:35|hon|hon_j3_S_math|1'
         correction={'key':key,'eventKeys':[key],'status':'public','recordingCorrection':True,'url':'https://zoom.us/rec/share/corrected'}
