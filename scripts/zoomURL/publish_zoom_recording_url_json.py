@@ -71,6 +71,17 @@ def merge_preserving_published_entries(generated: dict, existing: dict | None) -
             # Keep the already published link, while adding freshly verified
             # video-completion evidence for the same exact lesson.
             entries[key]['recordingCompleted'] = True
+            parts = entry.get("recordingParts") or []
+            prior = entries[key]
+            if parts and not prior.get("recordingCorrected") and not prior.get("hidden"):
+                starts = {part["start"]: dict(part) for part in parts}
+                if prior.get("recordingStart") in starts and prior.get("url"):
+                    starts[prior["recordingStart"]]["link"] = prior["url"]
+                    for old in prior.get("recordingParts", []):
+                        if old["start"] in starts:
+                            starts[old["start"]] = old
+                    if len(starts) >= len(prior.get("recordingParts", [])):
+                        prior["recordingParts"] = [starts[k] for k in sorted(starts)]
     merged["entries"] = entries
     merged["matched"] = len(entries)
     total = int(generated.get("matched", 0)) + int(generated.get("missing", 0))

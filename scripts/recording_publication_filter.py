@@ -131,6 +131,24 @@ def apply_payload(payload, rules):
             for key, child in list(value.items()):
                 visit(child, key if '|' in key else None)
     visit(payload)
+    # Every additional URL inherits the primary lesson restriction, including paired classes.
+    entries = payload.get("entries", {}) if isinstance(payload, dict) else {}
+    blocked = set()
+    for key, row in entries.items():
+        if not isinstance(row, dict) or not row.get("recordingParts"):
+            continue
+        parts = row["recordingParts"]
+        policies = [r for r in rules if key in r.get("eventKeys", [])]
+        policies.extend([matched(key)] if matched(key) else [])
+        links = [part["link"] for part in parts]
+        if (not row.get("url") or row.get("hidden") or row.get("recordingCorrected")
+                or row["url"] not in links
+                or any(r.get("status") != "public" or r.get("recordingCorrection") for r in policies)
+                or any(by_hash.get(hashlib.sha256(link.encode()).hexdigest(), {}).get("status") == "hidden" for link in links)):
+            blocked.update(links)
+    for row in entries.values():
+        if isinstance(row, dict) and any(part["link"] in blocked for part in row.get("recordingParts", [])):
+            row.pop("recordingParts", None)
     return payload
 
 def filter_repository(root, rules):

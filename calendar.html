@@ -993,6 +993,21 @@
     return escapeHtml(s).replaceAll("\n", "<br>");
   }
 
+function visibleRecordingParts(record, url, allowed) {
+  const parts = record?.recordingParts;
+  if (!allowed || !url || !record?.recordingCompleted || record.hidden || record.recordingCorrected ||
+      record.url !== url || !Array.isArray(parts) || parts.length < 2) return [];
+  try {
+    const links = parts.map(part => {
+      const u = new URL(part.link);
+      if (u.protocol !== "https:" || u.username || u.password || u.port ||
+          !/(^|\.)zoom\.us$/.test(u.hostname) || !/^\/rec\/(play|share)\//.test(u.pathname)) throw Error();
+      return u.href;
+    });
+    return links.includes(url) && new Set(links).size === links.length ? links : [];
+  } catch { return []; }
+}
+
   function renderJournalRow(it) {
     const ek = buildEventKeyFromLesson(it);
     const entry = journalEntries[ek] || { content:"", page:"", homework:[], recordingUrl:"" };
@@ -1004,7 +1019,9 @@
     const hwHtml = hwArr.length ? hwArr.map(x => formatMultiline(x)).join("<br>") : `<span class="j-empty">${journalKnown ? "－" : "未取得"}</span>`;
 
     const url = findRecordingUrlForLesson(it, entry);
-    const recHtml = url ? `<a class="j-link" href="${escapeHtml(url)}" target="_blank" rel="noopener">録画を見る</a>` : `<span class="j-empty">${!publicationAvailable ? "公開状況を確認できません" : isRecordingBlocked(it) ? "公開待ち" : "－"}</span>`;
+    const splitLinks = visibleRecordingParts(zoomRecordingEntries[ek], url, publicationAvailable && !isRecordingBlocked(it));
+    const recHtml = splitLinks.length ? splitLinks.map((link,i) =>
+      `<a class="j-link" href="${escapeHtml(link)}" target="_blank" rel="noopener">録画を見る ${i+1}</a>`).join(" ") : url ? `<a class="j-link" href="${escapeHtml(url)}" target="_blank" rel="noopener">録画を見る</a>` : `<span class="j-empty">${!publicationAvailable ? "公開状況を確認できません" : isRecordingBlocked(it) ? "公開待ち" : "－"}</span>`;
 
     return `
       <tr class="journal-row">

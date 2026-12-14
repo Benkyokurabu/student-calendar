@@ -371,6 +371,21 @@ function journalWorkbookLink(value) {
   } catch { return null; }
 }
 
+function visibleRecordingParts(record, url, allowed) {
+  const parts = record?.recordingParts;
+  if (!allowed || !url || !record?.recordingCompleted || record.hidden || record.recordingCorrected ||
+      record.url !== url || !Array.isArray(parts) || parts.length < 2) return [];
+  try {
+    const links = parts.map(part => {
+      const u = new URL(part.link);
+      if (u.protocol !== "https:" || u.username || u.password || u.port ||
+          !/(^|\.)zoom\.us$/.test(u.hostname) || !/^\/rec\/(play|share)\//.test(u.pathname)) throw Error();
+      return u.href;
+    });
+    return links.includes(url) && new Set(links).size === links.length ? links : [];
+  } catch { return []; }
+}
+
 function zoomRecordingLink(value) {
   try {
     const url = new URL(value);
@@ -975,9 +990,12 @@ function render() {
     const recording = findRecordingForLesson(ev);
     const journalLink = journalLinkForLesson(ev);
     const recordingUrl = recording?.recordingCompleted === true ? zoomRecordingLink(recording.url) : "";
-    const recordingStatus = recordingUrl
+    const splitLinks = visibleRecordingParts(recording, recordingUrl, zoomRecordingData?.entries?.[makeKey(ev)]?.url === recordingUrl);
+    const recordingStatus = splitLinks.length ? splitLinks.map((link,i) =>
+      `<a class="recording-available" data-recording-available href="${escAttr(link)}" target="_blank" rel="noopener noreferrer">録画を確認する ${i+1}</a>`).join(" ") : recordingUrl
       ? `<a class="recording-available" data-recording-available href="${escAttr(recordingUrl)}" target="_blank" rel="noopener noreferrer">録画を確認する</a>` : '';
-    const recordingButton = recording ? `<button type="button" class="btn-copy-recording" data-url="${escAttr(recording.url)}">録画URLをコピー</button>` : "";
+    const recordingButton = splitLinks.length ? splitLinks.map((link,i) =>
+      `<button type="button" class="btn-copy-recording" data-url="${escAttr(link)}">録画URLをコピー ${i+1}</button>`).join(" ") : recording ? `<button type="button" class="btn-copy-recording" data-url="${escAttr(recording.url)}">録画URLをコピー</button>` : "";
 
     html += `
     <div class="lesson-card">

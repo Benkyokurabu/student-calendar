@@ -118,6 +118,35 @@ def lessons_with_overlapping_meetings(schedule: list[dict], meeting_ids: dict) -
     return overlapping
 
 
+def lesson_parts(ev, recordings, overlapping):
+    """Only verified sequential files from one live meeting, within this lesson."""
+    window = z.parse_lesson_window(ev)
+    if not window or ev.get("date", "") < "2026-12-14":
+        return []
+    start, end = window
+    related = [r for r in recordings if r.recording_completed and r.end_time
+               and start <= r.start_time < r.end_time <= end + z.timedelta(seconds=30)
+               and not z.NON_LESSON_TOPIC_RE.search(r.topic)
+               and z.recording_topic_matches_event(ev, r.topic)]
+    if len(related) < 2:
+        return []
+    ordered = sorted(related, key=lambda r: r.start_time)
+    first = ordered[0]
+    occurrence = first.raw.get("uuid")
+    if not occurrence or any(r.raw.get("uuid") != occurrence or r.meeting_id != first.meeting_id for r in ordered):
+        return []
+    if any(a.end_time > b.start_time for a, b in zip(ordered, ordered[1:])):
+        return []
+    if len({r.url for r in ordered}) != len(ordered):
+        return []
+    meeting_start = z.parse_zoom_time(str(first.raw.get("start_time") or ""))
+    if not meeting_start or not start-z.timedelta(minutes=30) <= meeting_start <= min(first.start_time, start+z.timedelta(minutes=30)):
+        return []
+    if overlapping and not z.match_recording(ev, ordered, 30, 30):
+        return []
+    return ordered
+
+
 def make_recording_json(month: str, *, schedule: list[dict] | None = None) -> Dict[str, Any]:
     meeting_ids = z.load_meeting_ids()
     schedule = z.load_schedule(month) if schedule is None else schedule
@@ -126,6 +155,7 @@ def make_recording_json(month: str, *, schedule: list[dict] | None = None) -> Di
     client = z.ZoomClient()
     recordings_by_id = z.fetch_recordings_for_events(client, events, meeting_ids, month)
 
+    parts_by_key = {}
     local_matches: Dict[str, tuple[dict, z.RecordingCandidate]] = {}
     for ev in events:
         meeting_id = z.meeting_id_for_event(ev, meeting_ids)
@@ -136,6 +166,10 @@ def make_recording_json(month: str, *, schedule: list[dict] | None = None) -> Di
             30,
             allow_partial=event_key(ev) not in overlapping,
         )
+        parts = lesson_parts(ev, recordings_by_id.get(z.clean_meeting_id(meeting_id or ""), []), event_key(ev) in overlapping)
+        if parts and (rec is None or rec in parts):
+            rec = parts[0]
+            parts_by_key[event_key(ev)] = [{"start": item.start_time.isoformat(), "link": item.url} for item in parts]
         if rec is not None:
             local_matches[event_key(ev)] = (ev, rec)
 
@@ -155,6 +189,7 @@ def make_recording_json(month: str, *, schedule: list[dict] | None = None) -> Di
         matched += 1
         entries[key] = {
             "url": rec.url,
+            **({"recordingParts": parts_by_key[event_key(source_ev)]} if event_key(source_ev) in parts_by_key else {}),
             "recordingCompleted": rec.recording_completed,
             "recordingStart": rec.start_time.isoformat(),
             "meetingId": z.clean_meeting_id(meeting_id or ""),
@@ -185,6 +220,7 @@ def make_recording_json(month: str, *, schedule: list[dict] | None = None) -> Di
             if isinstance(policy, dict) and policy.get("hidden") is True and key in entries:
                 entries[key]["url"] = ""
                 entries[key]["hidden"] = True
+                entries[key].pop("recordingParts", None)
 
     return {
         "month": month,
