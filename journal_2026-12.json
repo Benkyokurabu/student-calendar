@@ -7081,8 +7081,8 @@
       }
     },
     "2026-12-14|8:25～9:55|hon|hon_j3_A_eng|1": {
-      "content": "",
-      "page": "",
+      "content": "関係詞・長文",
+      "page": "#13まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "高山",
@@ -7092,7 +7092,10 @@
       "sessionNumber": "52",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "＃１３の英作文（ライン提出）",
+        "#15"
+      ],
       "prevEntry": {
         "content": "文法演習⑦分詞　長文読解",
         "page": "#12まで",
