@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-14T09:56:27.817138+00:00",
+  "generatedAt": "2026-12-15T01:27:59.345586+00:00",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "content": "詩、短歌",
@@ -6856,7 +6856,7 @@
     },
     "2026-12-14|6:35～8:05|hon|hon_j1_S_eng|1": {
       "content": "単元テスト④実施日",
-      "page": "",
+      "page": "解説大問４まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "真下",
@@ -6866,7 +6866,10 @@
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "テスト大問５，６見直し",
+        "L5#52,p49確テ"
+      ],
       "prevEntry": {
         "content": "過去形/was,were/現在進行形",
         "page": "L6p1解説まで",
@@ -6889,8 +6892,8 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-8099-b98c-ca28b075893f"
     },
     "2026-12-14|6:35～8:05|hon|hon_j2_S_jp|3": {
-      "content": "",
-      "page": "",
+      "content": "短歌・俳句",
+      "page": "P50-51",
       "report": "",
       "recordingUrl": "",
       "teacher": "高山",
@@ -6900,7 +6903,10 @@
       "sessionNumber": "38",
       "monthNum": "12",
       "weekNum": "2",
-      "homework": [],
+      "homework": [
+        "漢字帳P205まで",
+        "単元テスト勉強"
+      ],
       "prevEntry": {
         "content": "短歌",
         "page": "P48-49",
@@ -6931,7 +6937,9 @@
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "解きなおし"
+      ],
       "prevEntry": {
         "content": "まとめ",
         "page": "P77など",
@@ -6984,8 +6992,8 @@
       }
     },
     "2026-12-14|6:35～8:05|minami|minami_j3_A_soc|2": {
-      "content": "",
-      "page": "",
+      "content": "労働終了、需要と供給",
+      "page": "p168",
       "report": "",
       "recordingUrl": "",
       "teacher": "金城",
@@ -6995,7 +7003,9 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "マイクリアp1691⃣～3⃣"
+      ],
       "prevEntry": {
         "content": "株式会社",
         "page": "p164,p168",
@@ -7016,7 +7026,7 @@
       }
     },
     "2026-12-14|6:35～8:05|minami|minami_j3_S_sci|1": {
-      "content": "",
+      "content": "単元テスト④",
       "page": "",
       "report": "",
       "recordingUrl": "",
@@ -7027,7 +7037,9 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "2026年過去問",
         "page": "",
@@ -7049,8 +7061,8 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-8092-88d4-c71d43d4a914"
     },
     "2026-12-14|8:25～9:55|hon|hon_j2_A_eng|2": {
-      "content": "",
-      "page": "",
+      "content": "比較まとめ",
+      "page": "p46まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "真下",
@@ -7060,7 +7072,9 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "単元テスト勉強"
+      ],
       "prevEntry": {
         "content": "比較構文、かきかえ",
         "page": "#42まで",
@@ -7115,7 +7129,7 @@
       }
     },
     "2026-12-14|8:25～9:55|minami|minami_j3_A_sci|2": {
-      "content": "",
+      "content": "単元テスト④",
       "page": "",
       "report": "",
       "recordingUrl": "",
@@ -7126,7 +7140,9 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "６表・グラフ",
         "page": "ｐ260□２-１まで",
@@ -7148,8 +7164,8 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-80ad-a2bc-fa59a54afbbc"
     },
     "2026-12-14|8:25～9:55|minami|minami_j3_S_soc|1": {
-      "content": "",
-      "page": "",
+      "content": "財政政策、金融政策終了",
+      "page": "p170",
       "report": "",
       "recordingUrl": "",
       "teacher": "金城",
@@ -7159,7 +7175,10 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "マイクリアp171〇込み",
+        "ドリルp106-107〇込み"
+      ],
       "prevEntry": {
         "content": "需要と供給、日銀",
         "page": "p168,170",
