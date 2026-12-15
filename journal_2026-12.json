@@ -7505,7 +7505,9 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "解きなおし"
+      ],
       "prevEntry": {
         "content": "発展演習",
         "page": "ｐ79など",
@@ -7560,8 +7562,8 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-807d-a953-d5a961cadf5a"
     },
     "2026-12-15|8:25～9:55|hon|hon_j3_A_eng|1": {
-      "content": "",
-      "page": "",
+      "content": "埼玉リスニングNo6,7/間接疑問",
+      "page": "P48まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "金子",
@@ -7571,7 +7573,10 @@
       "sessionNumber": "53",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "#15（再）",
+        "黄色P129"
+      ],
       "prevEntry": {
         "content": "文法演習⑦分詞　長文読解",
         "page": "#12まで",
@@ -7624,8 +7629,8 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-804a-9284-c1be682104f3"
     },
     "2026-12-15|8:25～9:55|minami|minami_j3_B_math|1": {
-      "content": "",
-      "page": "",
+      "content": "標本調査",
+      "page": "～ｐ70まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "治彦",
@@ -7635,7 +7640,9 @@
       "sessionNumber": "53",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "ｐ68、69、70"
+      ],
       "prevEntry": {
         "content": "要点④～",
         "page": "～p65まで",
@@ -7655,8 +7662,8 @@
       }
     },
     "2026-12-15|8:25～9:55|minami|minami_j3_S_math|2": {
-      "content": "",
-      "page": "",
+      "content": "入試対策①",
+      "page": "ｐ38⑫",
       "report": "",
       "recordingUrl": "",
       "teacher": "鈴木",
@@ -7666,7 +7673,10 @@
       "sessionNumber": "52",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "ｐ38⑬～ｐ44⑩",
+        "計算３、４回"
+      ],
       "prevEntry": {
         "content": "入試対策①",
         "page": "ｐ27-15まで",
