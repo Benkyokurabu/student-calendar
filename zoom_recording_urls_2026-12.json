@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-16T18:31:36.058710+09:00",
-  "matched": 142,
-  "missing": 290,
+  "generatedAt": "2026-12-16T20:10:06.102226+09:00",
+  "matched": 143,
+  "missing": 289,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -3308,6 +3308,31 @@
       "startOffsetMinutes": 0.0,
       "recordingDurationMinutes": 76.0,
       "lessonOverlapMinutes": 76.0
+    },
+    "2026-12-16|6:35～8:05|minami|minami_j1_B_math|2": {
+      "url": "",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-16T18:35:12+09:00",
+      "meetingId": "7707757842",
+      "topic": "南校　第２教室のパーソナルミーティングルーム",
+      "date": "2026-12-16",
+      "time": "6:35～8:05",
+      "campus": "minami",
+      "room": "2",
+      "grade": "j1",
+      "class": "B",
+      "subject": "math",
+      "label": "中１B 数学",
+      "teacher": "森松",
+      "onlineLessonKey": "2026-12-16|6:35～8:05|j1|B|math",
+      "recordingCampus": "minami",
+      "recordingRoom": "2",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.2,
+      "recordingDurationMinutes": 84.2,
+      "lessonOverlapMinutes": 84.2,
+      "hidden": true,
+      "recordingPublicationKey": "2026-12-16|6:35～8:05|minami|minami_j1_B_math|2"
     }
   }
 }
