@@ -7725,8 +7725,8 @@
       }
     },
     "2026-12-16|4:45～6:15|hon|hon_j3_A_eng|1": {
-      "content": "",
-      "page": "",
+      "content": "＃15読解／仮定法□３まで",
+      "page": "P52まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "金子",
@@ -7736,7 +7736,10 @@
       "sessionNumber": "54",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "黄色P130、131",
+        "次回は12/19（土）です。"
+      ],
       "prevEntry": {
         "content": "埼玉リスニングNo6,7/間接疑問",
         "page": "P48まで",
@@ -8025,7 +8028,9 @@
       "sessionNumber": "46",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "解きなおし"
+      ],
       "prevEntry": {
         "content": "プリント演習",
         "page": "",
