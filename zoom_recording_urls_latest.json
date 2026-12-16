@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-16T22:06:12.651062+09:00",
-  "matched": 150,
-  "missing": 282,
+  "generatedAt": "2026-12-16T22:10:54.545277+09:00",
+  "matched": 152,
+  "missing": 280,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -3495,6 +3495,53 @@
       "startOffsetMinutes": 0.0,
       "recordingDurationMinutes": 85.9,
       "lessonOverlapMinutes": 85.9
+    },
+    "2026-12-16|8:25～9:55|hon|hon_j3_X_math|6": {
+      "url": "https://us06web.zoom.us/rec/play/6yafGMtPs7s5kJagwA0UGnEE5cojIgjeNyPbqRQqLzwtMs2QxTXpp9VirefdOe7_L3pA4GXkCfwayP5A.UgeTkgT6F8HVFkHm",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-16T20:25:02+09:00",
+      "meetingId": "2501632659",
+      "topic": "南校　第４教室のパーソナルミーティングルーム",
+      "date": "2026-12-16",
+      "time": "8:25～9:55",
+      "campus": "hon",
+      "room": "6",
+      "grade": "j3",
+      "class": "X",
+      "subject": "math",
+      "label": "中３X 数学",
+      "teacher": "鈴木",
+      "onlineLessonKey": "2026-12-16|8:25～9:55|j3|X|math",
+      "recordingCampus": "minami",
+      "recordingRoom": "4",
+      "sharedFromEventKey": "2026-12-16|8:25～9:55|minami|minami_j3_X_math|4",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.0,
+      "recordingDurationMinutes": 85.4,
+      "lessonOverlapMinutes": 85.4
+    },
+    "2026-12-16|8:25～9:55|minami|minami_j3_X_math|4": {
+      "url": "https://us06web.zoom.us/rec/play/6yafGMtPs7s5kJagwA0UGnEE5cojIgjeNyPbqRQqLzwtMs2QxTXpp9VirefdOe7_L3pA4GXkCfwayP5A.UgeTkgT6F8HVFkHm",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-16T20:25:02+09:00",
+      "meetingId": "2501632659",
+      "topic": "南校　第４教室のパーソナルミーティングルーム",
+      "date": "2026-12-16",
+      "time": "8:25～9:55",
+      "campus": "minami",
+      "room": "4",
+      "grade": "j3",
+      "class": "X",
+      "subject": "math",
+      "label": "中３X 数学",
+      "teacher": "鈴木",
+      "onlineLessonKey": "2026-12-16|8:25～9:55|j3|X|math",
+      "recordingCampus": "minami",
+      "recordingRoom": "4",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.0,
+      "recordingDurationMinutes": 85.4,
+      "lessonOverlapMinutes": 85.4
     }
   }
 }
