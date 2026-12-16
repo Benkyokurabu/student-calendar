@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-15T22:07:24.218783+09:00",
-  "matched": 137,
-  "missing": 295,
+  "generatedAt": "2026-12-16T18:10:30.286151+09:00",
+  "matched": 138,
+  "missing": 294,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -3191,6 +3191,31 @@
       "startOffsetMinutes": 2.5,
       "recordingDurationMinutes": 87.5,
       "lessonOverlapMinutes": 87.5
+    },
+    "2026-12-16|4:55～6:15|minami|minami_e4_A_arith|3": {
+      "url": "",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-16T17:04:31+09:00",
+      "meetingId": "3721287174",
+      "topic": "南校　第３教室のパーソナルミーティングルーム",
+      "date": "2026-12-16",
+      "time": "4:55～6:15",
+      "campus": "minami",
+      "room": "3",
+      "grade": "e4",
+      "class": "A",
+      "subject": "arith",
+      "label": "小４A 算数",
+      "teacher": "工藤",
+      "onlineLessonKey": "2026-12-16|4:55～6:15|e4|A|arith",
+      "recordingCampus": "minami",
+      "recordingRoom": "3",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 9.5,
+      "recordingDurationMinutes": 61.0,
+      "lessonOverlapMinutes": 61.0,
+      "hidden": true,
+      "recordingPublicationKey": "2026-12-16|4:55～6:15|minami|minami_e4_A_arith|3"
     }
   }
 }
