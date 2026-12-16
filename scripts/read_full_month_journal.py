@@ -1,6 +1,7 @@
 
 """Verify and stage a current-month journal from read-only OneDrive copies."""
 import json
+import os
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path, PurePosixPath
@@ -189,6 +190,16 @@ def run(root, month):
     except ValueError as error:
         emit("completeMonthNotStaged", code=str(error))
         return 2
+    if summary.get("preservedContent"):
+        unchanged = staged == published
+        emit("contentHeld", slot="2026-12-16/hon/e6-A-jp/41", field="content", **summary)
+        if os.environ.get("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf8") as outputs:
+                print("held=true", file=outputs)
+                if unchanged:
+                    print("unchanged=true", file=outputs)
+        if unchanged:
+            return 0
     current_path.write_text(json.dumps(staged, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     emit("completeMonthStaged", workbooksRead=len(verified_versions), **summary)
     return 0

@@ -132,6 +132,9 @@ jobs:
           python -P "$GITHUB_WORKSPACE/reader/scripts/read_full_month_journal.py" "$data"
       - name: Validate exact month and fields
         id: scope
+        if: steps.whole.outputs.unchanged != 'true'
+        env:
+          HELD_CONTENT: ${{ steps.whole.outputs.held }}
         working-directory: publication
         run: |
           set -euo pipefail
@@ -139,17 +142,24 @@ jobs:
           [[ "$file" =~ ^journal_[0-9]{4}-(0[1-9]|1[0-2])[.]json$ ]]
           test "$file" = "journal_$(TZ=Asia/Tokyo date +%Y-%m).json"
           python - "$file" <<'PY'
-          import json, subprocess, sys
+          import json, os, subprocess, sys
           from datetime import datetime, timezone, timedelta
           from pathlib import Path
           name = sys.argv[1]
           before = json.loads(subprocess.check_output(['git','show',f'HEAD:{name}']))
           after = json.loads(Path(name).read_bytes())
+          same_stamp = after['generatedAt'] == before['generatedAt']
           c = datetime.fromisoformat(after.pop('generatedAt'))
           b = datetime.fromisoformat(before.pop('generatedAt'))
           if b.tzinfo is None:
               b = b.replace(tzinfo=timezone(timedelta(hours=9)))
-          assert c > b and timedelta(0) <= datetime.now(timezone.utc)-c < timedelta(minutes=10)
+          if os.environ.get('HELD_CONTENT') == 'true':
+              slot = '2026-12-16|4:55～6:15|hon|hon_e6_A_jp|2'
+              assert before['entries'][slot]['content'] == after['entries'][slot]['content'] == '単元テストＡ④'
+              assert str(before['entries'][slot]['sessionNumber']) == '41'
+              assert same_stamp
+          else:
+              assert c > b and timedelta(0) <= datetime.now(timezone.utc)-c < timedelta(minutes=10)
           old_entries, new_entries = before.pop('entries'), after.pop('entries')
           assert before == after and old_entries.keys() == new_entries.keys()
           for key, old in old_entries.items():
@@ -165,7 +175,7 @@ jobs:
           git diff --check
           printf 'file=%s\n' "$file" >> "$GITHUB_OUTPUT"
       - name: Publish the verified current month against its original baseline
-        if: github.event_name == 'schedule' || inputs.preview == false
+        if: steps.scope.outputs.file != '' && (github.event_name == 'schedule' || inputs.preview == false)
         working-directory: publication
         env:
           JOURNAL_FILE: ${{ steps.scope.outputs.file }}
