@@ -29,6 +29,23 @@ def parse_keys(raw):
     if not isinstance(keys,list) or len(keys)>1000 or len(set(keys))!=len(keys) or any(not isinstance(k,str) or not re.fullmatch('[a-f0-9]{64}',k) for k in keys):raise ValueError('Invalid monthly file scope')
     return sorted(keys)
 
+def add_supplements(result, campus, rows, year, month, file_year):
+    import unicodedata
+    import export_by_grade_subject as ex
+    for row in sorted(rows, key=lambda r: r['date']):
+        title=re.sub(r'\s+', '', unicodedata.normalize('NFKC', row.get('displayTitle','')))
+        match=re.fullmatch(r'(英語補講|数学補講)([0-9]*)',title)
+        if not match:continue
+        subject,number=match.groups()
+        date=datetime.fromisoformat(row['date'])
+        if (date.year,date.month)!=(year,month):raise ValueError('Supplement outside requested month')
+        name=f'{campus}{subject}_{file_year}.xlsx'
+        info=result.setdefault(name,dict(filename=name,grade='',subject=subject,supplementary=True,classes={'S':[]}))
+        seq=info['classes']['S']
+        if any(e[1]==date.day and e[3]==row['time'] and e[4]==row['room'] for e in seq):continue
+        seq.append(list(ex.Event(month,date.day,'月火水木金土日'[date.weekday()],row['time'],row['room'],'','S',subject,title,'',True,False,0,0)))
+        seq.sort(key=lambda e:e[1])
+
 def collect_targets(schedule,year,month):
     import openpyxl,export_by_grade_subject as ex
     from export_schedule_json import convert_events_to_schedule_json,collect_special_events_from_sheet
@@ -39,7 +56,8 @@ def collect_targets(schedule,year,month):
         for campus,_,sheet in ex.choose_target_sheets(book):
             campuses.add(campus);events=ex.collect_events(sheet,month,campus,year,month)
             lessons+=len(convert_events_to_schedule_json(events,campus,year,month))
-            lessons+=len(collect_special_events_from_sheet(sheet,campus,year,month))
+            special=collect_special_events_from_sheet(sheet,campus,year,month)
+            lessons+=len(special)
             for e in events:
                 supplementary=next((s for s in ('英語補講','数学補講') if s in e.text),None)
                 if supplementary:grade='';subject=supplementary;klass='S';name=campus+subject+f'_{file_year}.xlsx'
@@ -48,6 +66,7 @@ def collect_targets(schedule,year,month):
                     name=campus+grade+('X' if klass=='X' else '')+subject+f'_{file_year}.xlsx'
                 info=result.setdefault(name,{'filename':name,'grade':grade,'subject':subject,'supplementary':bool(supplementary),'classes':{}})
                 info['classes'].setdefault(klass,[]).append(list(e))
+            add_supplements(result,campus,special,year,month,file_year)
     finally:
         book.close()
         if book.vba_archive is not None:book.vba_archive.close()

@@ -18,6 +18,23 @@ def xml(element):return ET.tostring(element,encoding='utf-8',xml_declaration=Tru
 def require(condition,reason):
     if not condition:raise ValueError(str(reason))
 
+def verify_session_sequence(sheet,prior):
+    from journal_class_alignment import class_session_entries
+    active={k:v for k,v in class_session_entries(sheet).items() if v}
+    if len(active)==1:
+        key,entries=next(iter(active.items()))
+        start=entries[0]['counter']
+        if (key in prior and start!=prior[key]+1 and entries[0]['column']==2
+                and sheet['F2'].value==sheet['HD2'].value==start):
+            # Only the new sheet's unambiguous numeric seed. Keep formulas and special slots intact.
+            sheet['F2']=sheet['HD2']=prior[key]+1
+            active={k:v for k,v in class_session_entries(sheet).items() if v}
+    for key,entries in active.items():
+        start=prior[key]+1 if key in prior else entries[0]['counter']
+        if any(e['counter']!=start+i for i,e in enumerate(entries)):
+            raise ValueError(f'{sheet.title} {key}: annual session sequence mismatch')
+    return {k:v[0] for k,v in active.items()}
+
 def generate_month_workbook(source: Path, output: Path, month: str, info: dict, templates: Path, scratch: Path):
     """Add one absent month. Existing sheet parts and style definitions are preserved."""
     from datetime import date, timedelta
@@ -69,10 +86,7 @@ def generate_month_workbook(source: Path, output: Path, month: str, info: dict, 
     require(len(slot_columns(sheet))==21,'Unexpected lesson capacity')
     assert_template_controls(sheet)
     # Continue each class from the actual previous month, including manual overrides.
-    first={k:entries[0] for k,entries in class_session_entries(sheet).items() if entries}
-    if not is_x and len([k for k in first if k in prior])>=2:
-        if any(first[k]['counter']!=prior[k]+1 for k in first if k in prior):
-            raise ValueError('Class annual session continuation was not preserved')
+    first=verify_session_sequence(sheet,prior)
     new=scratch/'generated.xlsx';wb.save(new);wb.close()
     with ZipFile(new) as z:generated={p:z.read(p) for p in z.namelist()}
     from openpyxl.styles.stylesheet import Stylesheet
