@@ -1,10 +1,10 @@
 {
   "version": 1,
   "month": "2026-12",
-  "approvedAt": "2026-12-15T07:45:08.800501+00:00",
-  "generatedAt": "2026-12-15T07:45:08.800501+00:00",
-  "expiresAt": "2026-12-22T07:45:08.800501+00:00",
-  "sourceGeneratedAt": "2026-12-14T22:24:54.045865+09:00",
+  "approvedAt": "2026-12-16T03:14:44.879941+00:00",
+  "generatedAt": "2026-12-16T03:14:44.879941+00:00",
+  "expiresAt": "2026-12-23T03:14:44.879941+00:00",
+  "sourceGeneratedAt": "2026-12-15T22:07:24.218783+09:00",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
     "2026-12-01|4:45～6:15|minami|minami_j3_S_jp|4": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -128,6 +128,13 @@
     "2026-12-14|6:35～8:05|minami|minami_j3_A_soc|2": "https://us06web.zoom.us/rec/play/01_suJDksYCxw47RrbMq-GhQj1NsfL4MeEn5iX0WORwuz8vk29BQH17gepjsQmHXI1EvfSvVd46EoDyV.PBmD24AeRZ4NW1LR",
     "2026-12-14|8:25～9:55|hon|hon_j2_A_eng|2": "https://us06web.zoom.us/rec/play/6-3t6rxrInS-Nr1bzx1kAw-HL07JXysFtIu141We1GubgUekz_QE8MyzI8iJbeQm3ozSwyxUgj_tXvpL.iNRgBtOvya0sCSqK",
     "2026-12-14|8:25～9:55|hon|hon_j3_A_eng|1": "https://us06web.zoom.us/rec/play/GW-ekGrhA4KsSQ3soFIM9HlkqGJ7TGn--njo1FQQC5HgzvHSYN_eKkUdwU999Ou_Jr-cYOvdea0rTJaW.XbdUyzFuSIb_BWxe",
-    "2026-12-14|8:25～9:55|minami|minami_j3_S_soc|1": "https://us06web.zoom.us/rec/play/woARwCXdcuvXsn_52rZPQcBZVSx7IBoAQVFtxH7Qb7gDlS-FC0WsWonILSzV08KZDkYOa9-PZZjZ9dUs.bSR0N7mEUXHaeTlN"
+    "2026-12-14|8:25～9:55|minami|minami_j3_S_soc|1": "https://us06web.zoom.us/rec/play/woARwCXdcuvXsn_52rZPQcBZVSx7IBoAQVFtxH7Qb7gDlS-FC0WsWonILSzV08KZDkYOa9-PZZjZ9dUs.bSR0N7mEUXHaeTlN",
+    "2026-12-15|4:55～6:15|minami|minami_e5_A_arith|1": "https://us06web.zoom.us/rec/play/msvgro1-UZVh0cDjNdwLG88Mg3ShIsSrmMb1myRG7mebZG17D5vHmppVylhNoFhDRHAOpF2Q52hnXYA.b2TRq3XfV9OEd2P0",
+    "2026-12-15|4:55～6:15|minami|minami_e6_S_arith|2": "https://us06web.zoom.us/rec/play/10W0H8GGAzo8gh2xNApfgkWF33z2ayZgzeblh4CfQ1LU30Lo_rjw3rzEtEyLW64s9tOm_dnb5-GXg-aQ.PTfZSK1unieiq342",
+    "2026-12-15|4:55～6:15|hon|hon_e6_S_eng|1": "https://us06web.zoom.us/rec/play/eNy1-GuU9da-9cKJSeU7gUYPCX3l475XuIWvi0XqjIPU8w4bhZBVimBQJ3pRhDECgbeYYq7Jo7gWpMyG.NqPGYFLRXos1ZLNw",
+    "2026-12-15|6:35～8:05|hon|hon_j2_B_eng|1": "https://us06web.zoom.us/rec/play/WJiJHytgzDJQKaC9PePTe3ZnWSQrvDb48HkfKF1yHLItJ3ziwjX2jsU51jQIWIdGMdg0UL8f2s-j7DvA.ShstC2E9379oPRBQ",
+    "2026-12-15|8:25～9:55|hon|hon_j3_A_eng|1": "https://us06web.zoom.us/rec/play/eptPk6IJPPqlKB42014BK2ypjDoINS-HdNAeOCVbR8N_ptZY2WDWIpPejmPKazhyOjicLFxT721l1uAX.Rc7TvnRNbP4mOUkE",
+    "2026-12-15|8:25～9:55|minami|minami_j3_B_math|1": "https://us06web.zoom.us/rec/play/fWRgHCAX62-lt-SK7fOMXoP5CuFaJr0G31LGoH-bHPQPIInMW8QKtHf9BDNpsOHrPb8aBZTT8W0ktQSp.HEDnar0k7mq0Ts8_",
+    "2026-12-15|8:25～9:55|minami|minami_j3_S_math|2": "https://us06web.zoom.us/rec/play/sGislfBzeRX7EbZn4V5cdeZwOMjmiarxJc0hOWh5Bna0Pn6nkXNFwGRn4dfuLhbskj9U5B00JVHbAUmN.B5CMxD8x1oGaqgKW"
   }
 }
