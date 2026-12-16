@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-16T20:15:12.639528+09:00",
-  "matched": 146,
-  "missing": 286,
+  "generatedAt": "2026-12-16T20:24:44.281668+09:00",
+  "matched": 148,
+  "missing": 284,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -3402,6 +3402,53 @@
       "startOffsetMinutes": 2.6,
       "recordingDurationMinutes": 80.9,
       "lessonOverlapMinutes": 80.9
+    },
+    "2026-12-16|6:35～8:05|hon|hon_j3_X_jp|4": {
+      "url": "https://us06web.zoom.us/rec/play/7c8MDqDkRpMvCMqaMapfZAp6pxMJCJ6-s2zV1gN2aLDMkL4vhxjPfjhYgzGfKI3sY2CNjv7k0SI1aIat.epXJcrkFTfjvbx7K",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-16T18:35:11+09:00",
+      "meetingId": "3067983739",
+      "topic": "本校　第４教室のパーソナルミーティングルーム",
+      "date": "2026-12-16",
+      "time": "6:35～8:05",
+      "campus": "hon",
+      "room": "4",
+      "grade": "j3",
+      "class": "X",
+      "subject": "jp",
+      "label": "中３X 国語",
+      "teacher": "金城",
+      "onlineLessonKey": "2026-12-16|6:35～8:05|j3|X|jp",
+      "recordingCampus": "hon",
+      "recordingRoom": "4",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.2,
+      "recordingDurationMinutes": 89.8,
+      "lessonOverlapMinutes": 89.8
+    },
+    "2026-12-16|6:35～8:05|minami|minami_j3_X_jp|5": {
+      "url": "https://us06web.zoom.us/rec/play/7c8MDqDkRpMvCMqaMapfZAp6pxMJCJ6-s2zV1gN2aLDMkL4vhxjPfjhYgzGfKI3sY2CNjv7k0SI1aIat.epXJcrkFTfjvbx7K",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-16T18:35:11+09:00",
+      "meetingId": "3067983739",
+      "topic": "本校　第４教室のパーソナルミーティングルーム",
+      "date": "2026-12-16",
+      "time": "6:35～8:05",
+      "campus": "minami",
+      "room": "5",
+      "grade": "j3",
+      "class": "X",
+      "subject": "jp",
+      "label": "中３X 国語",
+      "teacher": "金城",
+      "onlineLessonKey": "2026-12-16|6:35～8:05|j3|X|jp",
+      "recordingCampus": "hon",
+      "recordingRoom": "4",
+      "sharedFromEventKey": "2026-12-16|6:35～8:05|hon|hon_j3_X_jp|4",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.2,
+      "recordingDurationMinutes": 89.8,
+      "lessonOverlapMinutes": 89.8
     }
   }
 }
