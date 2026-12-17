@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-17T02:45:20",
+  "generatedAt": "2026-12-17T12:58:34.472098+00:00",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "content": "詩、短歌",
@@ -5534,7 +5534,8 @@
       "weekNum": "3",
       "homework": [
         "黄色p14p#1英作文",
-        "単テ勉強"
+        "単テ勉強",
+        "黄色p148#1英作文"
       ],
       "prevEntry": {
         "content": "L6",
@@ -8416,7 +8417,9 @@
       "sessionNumber": "41",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "解き直し"
+      ],
       "prevEntry": {
         "content": "まとめ",
         "page": "",
@@ -8438,8 +8441,8 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-806a-8948-c7a8df006d4e"
     },
     "2026-12-17|4:55～6:15|hon|hon_e5_S_arith|2": {
-      "content": "",
-      "page": "",
+      "content": "面積を求めるくふう",
+      "page": "新小問p110～112",
       "report": "",
       "recordingUrl": "",
       "teacher": "森松",
@@ -8449,7 +8452,10 @@
       "sessionNumber": "41",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "新小問p113～115",
+        "算数ドリルp132～139"
+      ],
       "prevEntry": {
         "content": "多角形の面積",
         "page": "新小問p108～109",
@@ -8469,8 +8475,8 @@
       }
     },
     "2026-12-17|4:55～6:15|hon|hon_e6_A_eng|1": {
-      "content": "",
-      "page": "",
+      "content": "テスト解説残りとUnit10",
+      "page": "Unit10の２段目まで/緑p98",
       "report": "",
       "recordingUrl": "",
       "teacher": "真下",
@@ -8480,7 +8486,10 @@
       "sessionNumber": "41",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "緑p99",
+        "TravelUnit10の１，２段目暗唱練習"
+      ],
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "解説は大問４まで",
@@ -8609,7 +8618,9 @@
       "sessionNumber": "47",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "解きなおしプリント"
+      ],
       "prevEntry": {
         "content": "章の問題",
         "page": "p71要点11まで",
@@ -8631,8 +8642,8 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-8027-8066-e73abbc1cd0d"
     },
     "2026-12-17|6:35～8:05|hon|hon_j1_S_math|2": {
-      "content": "",
-      "page": "",
+      "content": "空間図形①～ねじれ",
+      "page": "ｐ１～10",
       "report": "",
       "recordingUrl": "",
       "teacher": "治彦",
@@ -8642,7 +8653,9 @@
       "sessionNumber": "47",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "ｐ6，7，10"
+      ],
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
@@ -8662,8 +8675,8 @@
       }
     },
     "2026-12-17|6:35～8:05|hon|hon_j3_B_eng|1": {
-      "content": "",
-      "page": "",
+      "content": "L5",
+      "page": "#11空欄Cまで",
       "report": "",
       "recordingUrl": "",
       "teacher": "真下",
@@ -8673,7 +8686,10 @@
       "sessionNumber": "53",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "単テ勉強(黄色p7から11)",
+        "24日まで..黄色p126"
+      ],
       "prevEntry": {
         "content": "L5#6",
         "page": "本文p15の１行目まで",
@@ -8755,8 +8771,8 @@
       }
     },
     "2026-12-17|6:35～8:05|minami|minami_j3_B_eng|1": {
-      "content": "",
-      "page": "",
+      "content": "分詞",
+      "page": "ｐ３０まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "岩本",
@@ -8766,7 +8782,10 @@
       "sessionNumber": "52",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "#１２",
+        "連語帳ｐ１２～１２８（テスト勉強）"
+      ],
       "prevEntry": {
         "content": "長文読解",
         "page": "#１１まで",
@@ -8851,7 +8870,7 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-80ad-b4c4-dd1d23699fb6"
     },
     "2026-12-17|8:25～9:55|hon|hon_j3_B_math|1": {
-      "content": "",
+      "content": "三平方・空間④",
       "page": "",
       "report": "",
       "recordingUrl": "",
