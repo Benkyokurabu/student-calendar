@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-17T20:16:58.691021+09:00",
-  "matched": 164,
-  "missing": 268,
+  "generatedAt": "2026-12-17T20:19:16.148751+09:00",
+  "matched": 166,
+  "missing": 266,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -3823,6 +3823,53 @@
       "startOffsetMinutes": 0.0,
       "recordingDurationMinutes": 83.2,
       "lessonOverlapMinutes": 83.2
+    },
+    "2026-12-17|6:35～8:05|hon|hon_j3_X_eng|6": {
+      "url": "https://us06web.zoom.us/rec/play/VC5rpUffzPK5TpMPbp0DbiBbYHedBZbNx7kVf79M5BhgbBjj07RWQbQpHzTHOj5537gzeVJv5CbJm3B6.yuMSDdxXNOkYDHYE",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-17T18:35:03+09:00",
+      "meetingId": "2501632659",
+      "topic": "南校　第４教室のパーソナルミーティングルーム",
+      "date": "2026-12-17",
+      "time": "6:35～8:05",
+      "campus": "hon",
+      "room": "6",
+      "grade": "j3",
+      "class": "X",
+      "subject": "eng",
+      "label": "中３X 英語",
+      "teacher": "高山",
+      "onlineLessonKey": "2026-12-17|6:35～8:05|j3|X|eng",
+      "recordingCampus": "minami",
+      "recordingRoom": "4",
+      "sharedFromEventKey": "2026-12-17|6:35～8:05|minami|minami_j3_X_eng|4",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.1,
+      "recordingDurationMinutes": 89.0,
+      "lessonOverlapMinutes": 89.0
+    },
+    "2026-12-17|6:35～8:05|minami|minami_j3_X_eng|4": {
+      "url": "https://us06web.zoom.us/rec/play/VC5rpUffzPK5TpMPbp0DbiBbYHedBZbNx7kVf79M5BhgbBjj07RWQbQpHzTHOj5537gzeVJv5CbJm3B6.yuMSDdxXNOkYDHYE",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-17T18:35:03+09:00",
+      "meetingId": "2501632659",
+      "topic": "南校　第４教室のパーソナルミーティングルーム",
+      "date": "2026-12-17",
+      "time": "6:35～8:05",
+      "campus": "minami",
+      "room": "4",
+      "grade": "j3",
+      "class": "X",
+      "subject": "eng",
+      "label": "中３X 英語",
+      "teacher": "高山",
+      "onlineLessonKey": "2026-12-17|6:35～8:05|j3|X|eng",
+      "recordingCampus": "minami",
+      "recordingRoom": "4",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.1,
+      "recordingDurationMinutes": 89.0,
+      "lessonOverlapMinutes": 89.0
     }
   }
 }
