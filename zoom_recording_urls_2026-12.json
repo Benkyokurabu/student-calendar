@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-18T18:23:36.579237+09:00",
-  "matched": 174,
-  "missing": 258,
+  "generatedAt": "2026-12-18T18:26:18.247032+09:00",
+  "matched": 175,
+  "missing": 257,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -3987,6 +3987,29 @@
       "startOffsetMinutes": 0.0,
       "recordingDurationMinutes": 73.4,
       "lessonOverlapMinutes": 73.4
+    },
+    "2026-12-18|4:55～6:15|hon|hon_e6_A_arith|2": {
+      "url": "https://us06web.zoom.us/rec/play/unlEMmDIF-jL1W8s6pJfKRICKIoSJV1Blh_btyRllPWPsb4tMGUYRTlOL4VL8z0J3xkhFsDQNwNs76Ea.Vns1RyVWypcZg1K5",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-18T16:55:02+09:00",
+      "meetingId": "2861244895",
+      "topic": "本校　第２教室のパーソナルミーティングルーム",
+      "date": "2026-12-18",
+      "time": "4:55～6:15",
+      "campus": "hon",
+      "room": "2",
+      "grade": "e6",
+      "class": "A",
+      "subject": "arith",
+      "label": "小６A 算数",
+      "teacher": "工藤",
+      "onlineLessonKey": "2026-12-18|4:55～6:15|e6|A|arith",
+      "recordingCampus": "hon",
+      "recordingRoom": "2",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.0,
+      "recordingDurationMinutes": 76.0,
+      "lessonOverlapMinutes": 76.0
     },
     "2026-12-18|4:55～6:15|minami|minami_e6_A_eng|2": {
       "url": "https://us06web.zoom.us/rec/play/X6RyZRgrwd4upPCic_toxfmSefzrBqbr_uytbOy1P5RXSjoPI5mRb6RPI55J2F1K17qB2nvH34TIDhYm.hY8DwuMJ2ANOE0LA",
