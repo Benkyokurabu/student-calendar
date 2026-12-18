@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-18T20:14:49.520425+09:00",
-  "matched": 178,
-  "missing": 254,
+  "generatedAt": "2026-12-18T20:16:30.759478+09:00",
+  "matched": 180,
+  "missing": 252,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -4103,6 +4103,29 @@
       "recordingDurationMinutes": 85.6,
       "lessonOverlapMinutes": 85.6
     },
+    "2026-12-18|6:35～8:05|minami|minami_j1_A_eng|2": {
+      "url": "https://us06web.zoom.us/rec/play/d7n84WSYRMyFLnyvCKc2vZkAWKF9KzYzgFiq_qmRnpYpN6ceagnX7YLM1c3mG2PVi09uv1rOFO00c31E.SLy-W_-F_AXmY7um",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-18T18:35:02+09:00",
+      "meetingId": "7707757842",
+      "topic": "南校　第２教室のパーソナルミーティングルーム",
+      "date": "2026-12-18",
+      "time": "6:35～8:05",
+      "campus": "minami",
+      "room": "2",
+      "grade": "j1",
+      "class": "A",
+      "subject": "eng",
+      "label": "中１A 英語",
+      "teacher": "真下",
+      "onlineLessonKey": "2026-12-18|6:35～8:05|j1|A|eng",
+      "recordingCampus": "minami",
+      "recordingRoom": "2",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.0,
+      "recordingDurationMinutes": 90.0,
+      "lessonOverlapMinutes": 90.0
+    },
     "2026-12-18|6:35～8:05|minami|minami_j2_A_eng|1": {
       "url": "",
       "recordingCompleted": true,
@@ -4150,6 +4173,29 @@
       "startOffsetMinutes": 0.1,
       "recordingDurationMinutes": 89.1,
       "lessonOverlapMinutes": 89.1
+    },
+    "2026-12-18|6:35～8:05|hon|hon_j2_S_math|1": {
+      "url": "https://us06web.zoom.us/rec/play/Oun2qcba5PfNu4s6UPxRJsIkRZlq99w1Jswh_nPfZ69WXWYmXgLaGJZLugiC_Fx7OhgOy94EH1D6sNLg.oIE-2qtLtrtroZBA",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-18T18:38:53+09:00",
+      "meetingId": "9497119710",
+      "topic": "本校 第１教室のパーソナルミーティングルーム",
+      "date": "2026-12-18",
+      "time": "6:35～8:05",
+      "campus": "hon",
+      "room": "1",
+      "grade": "j2",
+      "class": "S",
+      "subject": "math",
+      "label": "中２S 数学",
+      "teacher": "治彦",
+      "onlineLessonKey": "2026-12-18|6:35～8:05|j2|S|math",
+      "recordingCampus": "hon",
+      "recordingRoom": "1",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 3.9,
+      "recordingDurationMinutes": 85.3,
+      "lessonOverlapMinutes": 85.3
     }
   }
 }
