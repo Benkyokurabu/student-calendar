@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-18T20:09:19.093512+09:00",
-  "matched": 177,
-  "missing": 255,
+  "generatedAt": "2026-12-18T20:14:49.520425+09:00",
+  "matched": 178,
+  "missing": 254,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -4127,6 +4127,29 @@
       "lessonOverlapMinutes": 88.8,
       "hidden": true,
       "recordingPublicationKey": "2026-12-18|6:35～8:05|minami|minami_j2_A_eng|1"
+    },
+    "2026-12-18|6:35～8:05|hon|hon_j2_B_math|2": {
+      "url": "https://us06web.zoom.us/rec/play/SpPYOyNWxexWyacgcZ5SEG7Eg3cQGbG2gdgJYFBNocdJlC5JUwY6Os02gv6tGQ6-3wgfVoVu4flIH6NL.-5_f71PSKZK-ACvc",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-18T18:35:03+09:00",
+      "meetingId": "2861244895",
+      "topic": "本校　第２教室のパーソナルミーティングルーム",
+      "date": "2026-12-18",
+      "time": "6:35～8:05",
+      "campus": "hon",
+      "room": "2",
+      "grade": "j2",
+      "class": "B",
+      "subject": "math",
+      "label": "中２B 数学",
+      "teacher": "鈴木",
+      "onlineLessonKey": "2026-12-18|6:35～8:05|j2|B|math",
+      "recordingCampus": "hon",
+      "recordingRoom": "2",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.1,
+      "recordingDurationMinutes": 89.1,
+      "lessonOverlapMinutes": 89.1
     }
   }
 }
