@@ -96,12 +96,36 @@ class SpecialLessonColorTests(unittest.TestCase):
         self.assertFalse(is_unused_gray(sheet["N27"].fill))
         self.assertEqual(sheet["N27"].value, "既存の記録を保持")
 
+    def test_regular_gaps_match_unused_blocks_after_creation_and_repair(self):
+        _, sheet = self.sheet()
+        classes = {'S': [self.event(5, 'S'), self.event(12, 'S')],
+                   'A': [self.event(7, 'A')], 'B': []}
+        generator.fill_sheet_main(sheet, 12, classes)
+        for repair in (False, True):
+            if repair:
+                generator.restore_unused_slot_colors(sheet)
+            for top, left in [(46, 2), (26, 12), (46, 12)]:
+                self.assertFalse(sheet.cell(top + 5, left).value)
+                for row in range(top, top + 18):
+                    for offset in range(9):
+                        self.assertEqual(is_unused_gray(sheet.cell(row, left + offset).fill),
+                                         is_unused_gray(sheet.cell(row, 22 + offset).fill))
+            self.assertFalse(is_unused_gray(sheet['N7'].fill))
+        sheet['N27'] = '記入済み'
+        generator.restore_unused_slot_colors(sheet)
+        self.assertFalse(is_unused_gray(sheet['N27'].fill))
+        self.assertEqual(sheet['N27'].value, '記入済み')
+
     def test_x_lessons_keep_existing_colors_and_capacity(self):
         _, sheet = self.sheet("X")
+        # The visible lower forms on the X template have no lesson.
         generator.fill_sheet_x(sheet, 12, [self.event(7, "X"), self.event(14, "X", True)])
         generator.restore_unused_slot_colors(sheet)
         self.assertFalse(is_unused_gray(sheet["D7"].fill))
         self.assertFalse(is_unused_gray(sheet["N7"].fill))
+        for top in (26, 46):
+            if sheet.cell(top, 2).value == 'クラス':
+                self.assertTrue(is_unused_gray(sheet.cell(top + 1, 4).fill))
         self.assertTrue(is_unused_gray(sheet["X7"].fill))
 
 

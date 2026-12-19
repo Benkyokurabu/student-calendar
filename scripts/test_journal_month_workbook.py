@@ -33,6 +33,19 @@ class PreservingMonthWriterTests(unittest.TestCase):
         root,templates,original,info=self.fixture();output=root/'after.xlsx'
         result=generate_month_workbook(original,output,'2026-12',info,templates,root/'work')
         self.assertEqual(result['first']['S']['counter'],45);self.assertEqual(result['first']['A']['counter'],44);self.assertEqual(result['first']['B']['counter'],44)
+        # Check the saved workbook, not only the in-memory template.
+        from journal_input_controls import is_unused_gray
+        saved = openpyxl.load_workbook(output)
+        try:
+            month = saved['2026-12']
+            for klass, top in [('S', 6), ('A', 26), ('B', 46)]:
+                active = result['first'][klass]['column']
+                gap = 12 if active == 2 else 2
+                self.assertFalse(month.cell(top + 5, gap).value)
+                self.assertTrue(is_unused_gray(month.cell(top + 1, gap + 2).fill))
+                self.assertFalse(is_unused_gray(month.cell(top + 1, active + 2).fill))
+        finally:
+            saved.close()
         with ZipFile(original) as a,ZipFile(output) as b:
             for name in a.namelist():
                 if name not in {'xl/workbook.xml','xl/_rels/workbook.xml.rels','[Content_Types].xml','xl/styles.xml'}:self.assertEqual(a.read(name),b.read(name),name)

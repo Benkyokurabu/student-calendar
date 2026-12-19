@@ -599,11 +599,8 @@ def fill_sheet_main(ws_out, target_month: int, classes: dict, *, teacher_blank: 
 
             if ev is None:
                 write_class_label(ws_out, top, col_left, "")
-                # 特スロット（他クラスは授業なし）と繰り越しスロットの空きは灰色にする
-                if carry_here or is_special:
-                    gray_out_block(ws_out, top, col_left)
-                else:
-                    clear_gray_block(ws_out, top, col_left)
+                # 通常授業でも、他クラスだけに授業がある枠は末尾と同じ網掛け。
+                gray_out_block(ws_out, top, col_left)
                 continue
 
             # 実イベント
@@ -648,6 +645,10 @@ def fill_sheet_x(ws_out, target_month: int, x_events: List[Event], *, teacher_bl
         clear_one_block(ws_out, base_top, col_left)
 
         if slot < n:
+            # X用の書式にも下段の空き枠がある。入力済みの欄には触れない。
+            for top in (26, 46):
+                if _empty_class_form(ws_out, top, col_left):
+                    gray_out_block(ws_out, top, col_left)
             ev = x_events[slot]
             label = "特" if getattr(ev, "special", False) else "X"
             if getattr(ev, "special", False):
@@ -895,29 +896,36 @@ def _slot_has_day(ws, col_left: int) -> bool:
     return False
 
 
-def restore_unused_slot_colors(ws):
-    """Keep special-only empty class forms shaded like unused right-hand forms."""
-    columns = slot_columns(ws)
-    is_x = any(
-        isinstance(ws.cell(7, left).value, str)
-        and ws.cell(7, left).value.strip() == "X"
-        for left in columns if _slot_has_day(ws, left)
+def _empty_class_form(ws, top, left):
+    """授業日・クラス名・担当・記入内容のいずれかがあれば保護する。"""
+    if ws.cell(top, left).value != "クラス":
+        return False
+    def filled(row, col):
+        value = ws.cell(row, col).value
+        return value is not None and str(value).strip() != ""
+    if any(filled(top + offset, left) for offset in (1, 4, 5, 6, 8)):
+        return False
+    # Merged cells carry their value only at the top left. The two fixed
+    # headings (録画 and カリキュラム進捗) are outside these input ranges.
+    return not any(
+        filled(row, col)
+        for dr, start, end, height in CLEAR_RANGES_REL
+        for row in range(top + dr, top + dr + height)
+        for col in range(left + start, left + end + 1)
     )
+
+
+def restore_unused_slot_colors(ws):
+    """通常・特の空き枠を再作成時と同じ色にし、授業欄は書き込める状態に戻す。"""
+    columns = slot_columns(ws)
     last_used = max((index for index, left in enumerate(columns)
                      if _slot_has_day(ws, left)), default=-1)
     for index, left in enumerate(columns):
-        tops = (6,) if is_x else (6, 26, 46)
-        special = any(str(ws.cell(top + 1, left).value or "").strip() == "特"
-                      for top in tops)
-        for top in tops:
-            # A populated lesson remains writable even if an old sheet contains
-            # inconsistent labels. This repair changes fills, never its data.
-            special_unused = (
-                special
-                and str(ws.cell(top + 1, left).value or "").strip() != "特"
-                and ws.cell(top + 5, left).value in (None, "")
-            )
-            if index > last_used or special_unused:
+        used = _slot_has_day(ws, left)
+        for top in (6, 26, 46):
+            if ws.cell(top, left).value != "クラス":
+                continue
+            if (used or index > last_used) and _empty_class_form(ws, top, left):
                 gray_out_block(ws, top, left)
             else:
                 clear_gray_block(ws, top, left)
