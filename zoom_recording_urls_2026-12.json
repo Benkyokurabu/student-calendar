@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-19T18:24:09.313513+09:00",
-  "matched": 190,
-  "missing": 242,
+  "generatedAt": "2026-12-19T18:27:03.528283+09:00",
+  "matched": 192,
+  "missing": 240,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -4427,6 +4427,53 @@
       "startOffsetMinutes": 0.0,
       "recordingDurationMinutes": 87.2,
       "lessonOverlapMinutes": 87.2
+    },
+    "2026-12-19|4:55～6:15|hon|hon_e5_X_jp|6": {
+      "url": "https://us06web.zoom.us/rec/play/g6CfgK7x89bxlPJo4cWmfhw4J6BcM04dobJokq645y-fn8eLLpixp5IPZ12pIyRep3DqCwfAZsuYabOr.wd0TJDxOYerIqN8H",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-19T16:55:01+09:00",
+      "meetingId": "2501632659",
+      "topic": "南校　第４教室のパーソナルミーティングルーム",
+      "date": "2026-12-19",
+      "time": "4:55～6:15",
+      "campus": "hon",
+      "room": "6",
+      "grade": "e5",
+      "class": "X",
+      "subject": "jp",
+      "label": "小５X 国語",
+      "teacher": "金城",
+      "onlineLessonKey": "2026-12-19|4:55～6:15|e5|X|jp",
+      "recordingCampus": "minami",
+      "recordingRoom": "4",
+      "sharedFromEventKey": "2026-12-19|4:55～6:15|minami|minami_e5_X_jp|4",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.0,
+      "recordingDurationMinutes": 79.6,
+      "lessonOverlapMinutes": 79.6
+    },
+    "2026-12-19|4:55～6:15|minami|minami_e5_X_jp|4": {
+      "url": "https://us06web.zoom.us/rec/play/g6CfgK7x89bxlPJo4cWmfhw4J6BcM04dobJokq645y-fn8eLLpixp5IPZ12pIyRep3DqCwfAZsuYabOr.wd0TJDxOYerIqN8H",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-19T16:55:01+09:00",
+      "meetingId": "2501632659",
+      "topic": "南校　第４教室のパーソナルミーティングルーム",
+      "date": "2026-12-19",
+      "time": "4:55～6:15",
+      "campus": "minami",
+      "room": "4",
+      "grade": "e5",
+      "class": "X",
+      "subject": "jp",
+      "label": "小５X 国語",
+      "teacher": "金城",
+      "onlineLessonKey": "2026-12-19|4:55～6:15|e5|X|jp",
+      "recordingCampus": "minami",
+      "recordingRoom": "4",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.0,
+      "recordingDurationMinutes": 79.6,
+      "lessonOverlapMinutes": 79.6
     }
   }
 }
