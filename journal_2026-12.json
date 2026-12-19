@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-19T01:08:10.154130+00:00",
+  "generatedAt": "2026-12-19T12:01:07.382504+00:00",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "content": "詩、短歌",
@@ -9641,8 +9641,8 @@
       }
     },
     "2026-12-19|2:55～4:25|hon|hon_j3_B_math|1": {
-      "content": "",
-      "page": "",
+      "content": "標本調査",
+      "page": "P72まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "工藤",
@@ -9652,7 +9652,9 @@
       "sessionNumber": "53",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "テスト勉強"
+      ],
       "prevEntry": {
         "content": "三平方・空間④",
         "page": "～p65",
@@ -9672,7 +9674,7 @@
       }
     },
     "2026-12-19|2:55～4:25|minami|minami_j3_S_jp|1": {
-      "content": "",
+      "content": "2025埼玉過去問2⃣4⃣終了",
       "page": "",
       "report": "",
       "recordingUrl": "",
@@ -9683,7 +9685,10 @@
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "漢字p285-288",
+        "2025埼玉過去問1⃣"
+      ],
       "prevEntry": {
         "content": "文学史②／江戸まで",
         "page": "要対p140-142",
@@ -9703,8 +9708,8 @@
       }
     },
     "2026-12-19|4:45～6:15|hon|hon_j3_A_eng|1": {
-      "content": "",
-      "page": "",
+      "content": "仮定法続き／文法総合Ⅰ",
+      "page": "L6　P3まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "金子",
@@ -9714,7 +9719,10 @@
       "sessionNumber": "55",
       "monthNum": "12",
       "weekNum": "6",
-      "homework": [],
+      "homework": [
+        "連語P7～11、P42～48の見直し",
+        "12月22日は単元テストです。"
+      ],
       "prevEntry": {
         "content": "＃15読解／仮定法□３まで",
         "page": "P52まで",
@@ -9769,8 +9777,8 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-80eb-a5ec-cf4c0140ab67"
     },
     "2026-12-19|4:45～6:15|minami|minami_j3_S_math|1": {
-      "content": "",
-      "page": "",
+      "content": "作図ｐ46",
+      "page": "次回作図の続き",
       "report": "",
       "recordingUrl": "",
       "teacher": "鈴木",
@@ -9780,7 +9788,9 @@
       "sessionNumber": "53",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "ｐ54＃10～ｐ56-9"
+      ],
       "prevEntry": {
         "content": "入試対策①",
         "page": "ｐ38⑫",
@@ -9846,8 +9856,8 @@
       "weekNum": ""
     },
     "2026-12-19|4:55～6:15|minami|minami_e5_X_jp|4": {
-      "content": "",
-      "page": "",
+      "content": "日本語 表と裏／自立語",
+      "page": "p130-132,p80",
       "report": "",
       "recordingUrl": "",
       "teacher": "金城",
@@ -9857,7 +9867,9 @@
       "sessionNumber": "13",
       "monthNum": "12",
       "weekNum": "1",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "説明的文章・文の成分",
         "page": "P60-62/50-51",
@@ -9877,7 +9889,7 @@
       }
     },
     "2026-12-19|6:35～8:05|hon|hon_j3_A_math|1": {
-      "content": "",
+      "content": "三平方の定理",
       "page": "",
       "report": "",
       "recordingUrl": "",
@@ -9908,8 +9920,8 @@
       }
     },
     "2026-12-19|6:35～8:05|minami|minami_j1_A_math|2": {
-      "content": "",
-      "page": "",
+      "content": "空間図形",
+      "page": "ｐ9まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "鈴木",
@@ -9919,7 +9931,9 @@
       "sessionNumber": "47",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "ｐ6-ｐ7□３まで"
+      ],
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
