@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-21T18:34:24.247533+09:00",
-  "matched": 199,
-  "missing": 233,
+  "generatedAt": "2026-12-21T20:18:09.596329+09:00",
+  "matched": 201,
+  "missing": 231,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -4635,6 +4635,53 @@
       "startOffsetMinutes": 0.0,
       "recordingDurationMinutes": 86.6,
       "lessonOverlapMinutes": 86.6
+    },
+    "2026-12-21|6:35～8:05|hon|hon_j3_S_sci|7": {
+      "url": "https://us06web.zoom.us/rec/play/zokyGE9pVOnjPGrUqcATUgshBYm_jShfw78A4Bg5Cff-mSZnDFO0pgJlcGik5xC2ndvz5BbEFCXQ6dq_.6UXNOpt-BeJOV8K4",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-21T18:35:01+09:00",
+      "meetingId": "7707757842",
+      "topic": "南校　第２教室のパーソナルミーティングルーム",
+      "date": "2026-12-21",
+      "time": "6:35～8:05",
+      "campus": "hon",
+      "room": "7",
+      "grade": "j3",
+      "class": "S",
+      "subject": "sci",
+      "label": "中３S 理科",
+      "teacher": "鈴木",
+      "onlineLessonKey": "2026-12-21|6:35～8:05|j3|S|sci",
+      "recordingCampus": "minami",
+      "recordingRoom": "2",
+      "sharedFromEventKey": "2026-12-21|6:35～8:05|minami|minami_j3_S_sci|2",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.0,
+      "recordingDurationMinutes": 87.3,
+      "lessonOverlapMinutes": 87.3
+    },
+    "2026-12-21|6:35～8:05|minami|minami_j3_S_sci|2": {
+      "url": "https://us06web.zoom.us/rec/play/zokyGE9pVOnjPGrUqcATUgshBYm_jShfw78A4Bg5Cff-mSZnDFO0pgJlcGik5xC2ndvz5BbEFCXQ6dq_.6UXNOpt-BeJOV8K4",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-21T18:35:01+09:00",
+      "meetingId": "7707757842",
+      "topic": "南校　第２教室のパーソナルミーティングルーム",
+      "date": "2026-12-21",
+      "time": "6:35～8:05",
+      "campus": "minami",
+      "room": "2",
+      "grade": "j3",
+      "class": "S",
+      "subject": "sci",
+      "label": "中３S 理科",
+      "teacher": "鈴木",
+      "onlineLessonKey": "2026-12-21|6:35～8:05|j3|S|sci",
+      "recordingCampus": "minami",
+      "recordingRoom": "2",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.0,
+      "recordingDurationMinutes": 87.3,
+      "lessonOverlapMinutes": 87.3
     }
   }
 }
