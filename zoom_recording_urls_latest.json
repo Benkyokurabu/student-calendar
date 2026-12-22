@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-21T22:13:44.481046+09:00",
-  "matched": 210,
-  "missing": 222,
+  "generatedAt": "2026-12-22T18:19:48.122086+09:00",
+  "matched": 211,
+  "missing": 221,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -4892,6 +4892,29 @@
       "startOffsetMinutes": 0.0,
       "recordingDurationMinutes": 90.0,
       "lessonOverlapMinutes": 90.0
+    },
+    "2026-12-22|4:55～6:15|minami|minami_e5_A_arith|1": {
+      "url": "https://us06web.zoom.us/rec/play/3kl9OqX3m6Le6DUXZeZKz2El_s5Kjzunfz6FwpEX3mjeqgzLhnErQtZ8U_1sqRQYo2-USANEnlvR8BL-.WjuFKkI07kb84ezE",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-22T16:55:10+09:00",
+      "meetingId": "2921151272",
+      "topic": "南校　第１教室のパーソナルミーティングルーム",
+      "date": "2026-12-22",
+      "time": "4:55～6:15",
+      "campus": "minami",
+      "room": "1",
+      "grade": "e5",
+      "class": "A",
+      "subject": "arith",
+      "label": "小５A 算数",
+      "teacher": "治彦",
+      "onlineLessonKey": "2026-12-22|4:55～6:15|e5|A|arith",
+      "recordingCampus": "minami",
+      "recordingRoom": "1",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.2,
+      "recordingDurationMinutes": 75.1,
+      "lessonOverlapMinutes": 75.1
     }
   }
 }
