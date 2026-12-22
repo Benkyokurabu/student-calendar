@@ -10106,8 +10106,8 @@
       }
     },
     "2026-12-21|4:45～6:15|hon|hon_j3_A_jp|1": {
-      "content": "",
-      "page": "",
+      "content": "文学史②",
+      "page": "要対p140-142",
       "report": "",
       "recordingUrl": "",
       "teacher": "金城",
@@ -10117,7 +10117,9 @@
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "漢字p290-293"
+      ],
       "prevEntry": {
         "content": "短歌俳句終了、文学史①",
         "page": "p114-118,140",
@@ -10137,8 +10139,8 @@
       }
     },
     "2026-12-21|4:45～6:15|minami|minami_j3_A_math|1": {
-      "content": "",
-      "page": "",
+      "content": "三平方の定理と方程式",
+      "page": "#33まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "工藤",
@@ -10148,7 +10150,9 @@
       "sessionNumber": "54",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "P94□１、２"
+      ],
       "prevEntry": {
         "content": "方程式への応用",
         "page": "P91例１途中",
@@ -10215,7 +10219,7 @@
     },
     "2026-12-21|6:35～8:05|hon|hon_j1_S_eng|1": {
       "content": "単元テスト④実施日",
-      "page": "",
+      "page": "L6#10②まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "真下",
@@ -10225,7 +10229,10 @@
       "sessionNumber": "47",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "単テ持参,L6#6,p6確テ",
+        "#10残り,#11"
+      ],
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "解説大問４まで",
@@ -10531,8 +10538,8 @@
       }
     },
     "2026-12-21|8:25～9:55|minami|minami_j2_B_math|1": {
-      "content": "",
-      "page": "",
+      "content": "15平行四辺形になる条件",
+      "page": "P38まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "工藤",
@@ -10542,7 +10549,9 @@
       "sessionNumber": "50",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "P36，39，40"
+      ],
       "prevEntry": {
         "content": "要点13平行四辺形の性質を使った証明まで",
         "page": "p32まで",
