@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-22T18:19:48.122086+09:00",
-  "matched": 211,
-  "missing": 221,
+  "generatedAt": "2026-12-22T18:24:01.041602+09:00",
+  "matched": 213,
+  "missing": 219,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -4915,6 +4915,52 @@
       "startOffsetMinutes": 0.2,
       "recordingDurationMinutes": 75.1,
       "lessonOverlapMinutes": 75.1
+    },
+    "2026-12-22|4:55～6:15|minami|minami_e6_S_arith|2": {
+      "url": "https://us06web.zoom.us/rec/play/fAAwZYaKZVX8KJCsWsRosMn6VLZKQ2di26RbB2w5pHNE1XoUk-GaNGtRfM-wH7jJ1aL1vDPupg-MEb49.qvxea5Iap7q_YAvB",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-22T16:55:23+09:00",
+      "meetingId": "7707757842",
+      "topic": "南校　第２教室のパーソナルミーティングルーム",
+      "date": "2026-12-22",
+      "time": "4:55～6:15",
+      "campus": "minami",
+      "room": "2",
+      "grade": "e6",
+      "class": "S",
+      "subject": "arith",
+      "label": "小６S 算数",
+      "teacher": "鈴木",
+      "onlineLessonKey": "2026-12-22|4:55～6:15|e6|S|arith",
+      "recordingCampus": "minami",
+      "recordingRoom": "2",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.4,
+      "recordingDurationMinutes": 75.9,
+      "lessonOverlapMinutes": 75.9
+    },
+    "2026-12-22|4:55～6:15|hon|hon_e6_S_eng|1": {
+      "url": "https://us06web.zoom.us/rec/play/-SwKOlh9ThcPv7laJYl2hBZbmd77K7wvi9-jYUalyndVbBd14Fr1BueJlzBoJWwPJbnIXl0-New4yuP4.3Cns6DVoUWCVCfXE",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-22T16:55:01+09:00",
+      "meetingId": "9497119710",
+      "topic": "本校 第１教室のパーソナルミーティングルーム",
+      "date": "2026-12-22",
+      "time": "4:55～6:15",
+      "campus": "hon",
+      "room": "1",
+      "grade": "e6",
+      "class": "S",
+      "subject": "eng",
+      "label": "小６S 英語",
+      "teacher": "金子",
+      "onlineLessonKey": "2026-12-22|4:55～6:15|e6|S|eng",
+      "recordingCampus": "hon",
+      "recordingRoom": "1",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.0,
+      "recordingDurationMinutes": 77.9,
+      "lessonOverlapMinutes": 77.9
     }
   }
 }
