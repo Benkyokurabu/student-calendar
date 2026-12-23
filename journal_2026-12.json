@@ -10287,8 +10287,8 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-8043-bba2-c993e3cd805f"
     },
     "2026-12-21|6:35～8:05|hon|hon_j3_A_soc|4": {
-      "content": "",
-      "page": "",
+      "content": "需要と供給終了、金融の導入",
+      "page": "p168,170",
       "report": "",
       "recordingUrl": "",
       "teacher": "金城",
@@ -10298,7 +10298,10 @@
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "ドリルp105〇こみ",
+        "マイクリアp169〇込み"
+      ],
       "prevEntry": {
         "content": "労働終了、需要と供給",
         "page": "p168",
@@ -10318,8 +10321,8 @@
       }
     },
     "2026-12-21|6:35～8:05|hon|hon_j3_S_sci|7": {
-      "content": "",
-      "page": "",
+      "content": "②地層と岩石",
+      "page": "【８】まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "鈴木",
@@ -10329,7 +10332,9 @@
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "【９】～【11】まで"
+      ],
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
@@ -10380,8 +10385,8 @@
       }
     },
     "2026-12-21|6:35～8:05|minami|minami_j3_A_soc|5": {
-      "content": "",
-      "page": "",
+      "content": "需要と供給終了、金融の導入",
+      "page": "p168,170",
       "report": "",
       "recordingUrl": "",
       "teacher": "金城",
@@ -10391,7 +10396,10 @@
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "ドリルp105〇こみ",
+        "マイクリアp169〇込み"
+      ],
       "prevEntry": {
         "content": "労働終了、需要と供給",
         "page": "p168",
@@ -10411,8 +10419,8 @@
       }
     },
     "2026-12-21|6:35～8:05|minami|minami_j3_S_sci|2": {
-      "content": "",
-      "page": "",
+      "content": "②地層と岩石",
+      "page": "【８】まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "鈴木",
@@ -10422,7 +10430,9 @@
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "【９】～【11】まで"
+      ],
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
@@ -10475,8 +10485,8 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-805b-9eee-c36f70d1d562"
     },
     "2026-12-21|8:25～9:55|hon|hon_j3_A_sci|7": {
-      "content": "",
-      "page": "",
+      "content": "②地層と岩石",
+      "page": "【７】まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "鈴木",
@@ -10486,7 +10496,9 @@
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "【８】～【10】まで"
+      ],
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
@@ -10506,8 +10518,8 @@
       }
     },
     "2026-12-21|8:25～9:55|hon|hon_j3_S_soc|4": {
-      "content": "",
-      "page": "",
+      "content": "財政・租税、社会保障",
+      "page": "マイクリアp174終了",
       "report": "",
       "recordingUrl": "",
       "teacher": "金城",
@@ -10517,7 +10529,10 @@
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "ドリルp108-109〇こみ",
+        "マイクリアp175〇こみ"
+      ],
       "prevEntry": {
         "content": "財政政策、金融政策終了",
         "page": "p170",
@@ -10571,8 +10586,8 @@
       }
     },
     "2026-12-21|8:25～9:55|minami|minami_j3_A_sci|2": {
-      "content": "",
-      "page": "",
+      "content": "②地層と岩石",
+      "page": "【７】まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "鈴木",
@@ -10582,7 +10597,9 @@
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "【８】～【10】まで"
+      ],
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
@@ -10602,8 +10619,8 @@
       }
     },
     "2026-12-21|8:25～9:55|minami|minami_j3_S_soc|5": {
-      "content": "",
-      "page": "",
+      "content": "財政・租税、社会保障",
+      "page": "マイクリアp174終了",
       "report": "",
       "recordingUrl": "",
       "teacher": "金城",
@@ -10613,7 +10630,10 @@
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "ドリルp108-109〇こみ",
+        "マイクリアp175〇こみ"
+      ],
       "prevEntry": {
         "content": "財政政策、金融政策終了",
         "page": "p170",
@@ -10645,7 +10665,9 @@
       "sessionNumber": "54",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "L5",
         "page": "#11空欄Cまで",
@@ -10679,7 +10701,10 @@
       "sessionNumber": "54",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "黄色p148英作#2/緑L6p60～62",
+        "黄色P148 英作文＃３"
+      ],
       "prevEntry": {
         "content": "私立演習",
         "page": "L6p55空欄(4)まで",
@@ -10901,7 +10926,10 @@
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "なし",
+        "明日も授業があります。"
+      ],
       "prevEntry": {
         "content": "比較のまとめ／リスニング",
         "page": "#46まで",
@@ -11017,8 +11045,8 @@
       }
     },
     "2026-12-22|6:35～8:05|minami|minami_j2_S_math|2": {
-      "content": "",
-      "page": "",
+      "content": "要点９移動と確率",
+      "page": "ｐ23",
       "report": "",
       "recordingUrl": "",
       "teacher": "鈴木",
@@ -11028,7 +11056,9 @@
       "sessionNumber": "50",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "ｐ17.21.24"
+      ],
       "prevEntry": {
         "content": "確率　要点５　番号をつける",
         "page": "P14",
@@ -11090,7 +11120,9 @@
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "文型、リスニング",
         "page": "ｐ１４まで",
@@ -11188,7 +11220,9 @@
       "sessionNumber": "55",
       "monthNum": "12",
       "weekNum": "6",
-      "homework": [],
+      "homework": [
+        "解きなおし"
+      ],
       "prevEntry": {
         "content": "公立入試対策",
         "page": "ｐ40まで",
@@ -11211,8 +11245,8 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-80f3-a599-d24259ea9daa"
     },
     "2026-12-22|8:25～9:55|minami|minami_j3_S_math|2": {
-      "content": "",
-      "page": "",
+      "content": "作図",
+      "page": "ｐ50②まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "鈴木",
@@ -11222,7 +11256,10 @@
       "sessionNumber": "54",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "ｐ57-58・62-63",
+        "計算出し忘れ"
+      ],
       "prevEntry": {
         "content": "作図ｐ46",
         "page": "次回作図の続き",
