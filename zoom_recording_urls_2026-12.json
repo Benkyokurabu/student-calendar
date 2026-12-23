@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-23T18:25:24.968370+09:00",
-  "matched": 229,
-  "missing": 203,
+  "generatedAt": "2026-12-23T18:32:25.546124+09:00",
+  "matched": 230,
+  "missing": 202,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -5242,6 +5242,29 @@
       "startOffsetMinutes": 0.0,
       "recordingDurationMinutes": 90.0,
       "lessonOverlapMinutes": 90.0
+    },
+    "2026-12-23|4:45～6:15|hon|hon_j1_S_eng|1": {
+      "url": "https://us06web.zoom.us/rec/play/UYTsnBT_5ezdGIFUoN9Vjh6u6pi0l1KgSQ_n7jyNqzkS5VkKGYejaVtAMO1sglWjF9Lir7fbZ3yd5Bu3.s4weRHMfizsJTFX9",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-23T16:45:01+09:00",
+      "meetingId": "9497119710",
+      "topic": "本校 第１教室のパーソナルミーティングルーム",
+      "date": "2026-12-23",
+      "time": "4:45～6:15",
+      "campus": "hon",
+      "room": "1",
+      "grade": "j1",
+      "class": "S",
+      "subject": "eng",
+      "label": "中１S 英語",
+      "teacher": "金子",
+      "onlineLessonKey": "2026-12-23|4:45～6:15|j1|S|eng",
+      "recordingCampus": "hon",
+      "recordingRoom": "1",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.0,
+      "recordingDurationMinutes": 88.6,
+      "lessonOverlapMinutes": 88.6
     },
     "2026-12-23|4:45～6:15|minami|minami_j3_B_math|1": {
       "url": "https://us06web.zoom.us/rec/play/KHynJKS0THJsoinT-BJhYIW2NN09oV9Ejm0t975dPHk4G6shgxeLjbh6KU-JVREmGZqfa-dsQQtvySWh.AdQHpGRemgSQk3Av",
