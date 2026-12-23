@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-23T17:53:36.643146+09:00",
+  "generatedAt": "2026-12-23T18:19:31.179968+09:00",
   "matched": 226,
   "missing": 206,
   "entries": {
@@ -5264,7 +5264,17 @@
       "matchPolicy": "campus-room-file-overlap-v2",
       "startOffsetMinutes": 0.0,
       "recordingDurationMinutes": 48.6,
-      "lessonOverlapMinutes": 48.6
+      "lessonOverlapMinutes": 48.6,
+      "recordingParts": [
+        {
+          "start": "2026-12-23T16:55:01+09:00",
+          "link": "https://us06web.zoom.us/rec/play/5W-tDi24iVQqdDj71kKGlNmnov6UW8r1-WdHrrH4kF6EyiLtLYtaAgqVSgz0h7id02I4VkFOpMPZfIYT.cKTp8V0NL5fRl-uD"
+        },
+        {
+          "start": "2026-12-23T17:44:02+09:00",
+          "link": "https://us06web.zoom.us/rec/play/DIO0wzarP4d85mPFBG02PRz3Lrn9QSu0ruIVDgXTZOS6r_rSSe-9EQiG8hKcBkaoGr3IBVxaDh563bwG.HuNHigGvGTuRfTSn"
+        }
+      ]
     }
   }
 }
