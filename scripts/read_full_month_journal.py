@@ -1,6 +1,10 @@
 
 """Verify and stage a current-month journal from read-only OneDrive copies."""
 import json
+from hashlib import sha256
+import openpyxl
+from extract_journal_to_json import build_same_day_positions
+from prepare_read_only_journal_publication import read_slot
 import os
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
@@ -80,6 +84,20 @@ def emit(phase, **values):
     print(json.dumps({"phase": phase, **values, "published": False, "originalsWritten": 0}), flush=True)
 
 
+def extract_books(originals, groups, positions, selected, entries):
+    # Refresh every slot of a changed book, including newly empty cells.
+    # The caller checks all remote versions again after each pass.
+    for name in sorted(selected):
+        workbook = openpyxl.load_workbook(originals / name, data_only=True)
+        try:
+            for event in groups[name]:
+                key = make_entry_key(event)
+                found = read_slot(workbook, event, positions.get(key, (0, 1)))
+                entries[key] = {**found[0], **found[1]} if found else {}
+        finally:
+            workbook.close()
+
+
 def run(root, month):
     publication = Path.cwd()
     raw_schedule = (publication / f"schedule_{month}.json").read_bytes()
@@ -116,21 +134,21 @@ def run(root, month):
         emit("readIncomplete", observed="some-workbooks-unconfirmed", workbooksExpected=len(needed), workbooksRead=outcomes["stable"], outcomes=outcomes)
         return 1
 
+    groups = defaultdict(list)
+    positions = build_same_day_positions(events)
+    entries = {}
+    for event in events:
+        key = make_entry_key(event)
+        entries[key] = {}
+        if is_regular(event):
+            groups[workbook_filename_from_event(event, int(month[:4]))].append(event)
+    if not groups.keys() <= needed:
+        emit("extract", observed="unmapped-workbook")
+        return 1
+    selected = needed
     for attempt in range(3):
-        output = root / f"compare-{attempt}"
-        output.mkdir()
-        (output / f"schedule_{month}.json").write_bytes(raw_schedule)
-        for name in (f"journal_map_{month}.json", "journal_map_latest.json"):
-            source = publication / name
-            if source.is_file():
-                (output / name).write_bytes(source.read_bytes())
-        with (root / "private-extract.log").open("wb") as log:
-            result = subprocess.run([sys.executable, "scripts/extract_journal_to_json.py", "--month", month,
-                                     "--journal-dir", str(originals), "--repo-dir", str(output)],
-                                    stdout=log, stderr=subprocess.STDOUT, check=False)
-        if result.returncode:
-            emit("extract", observed="extraction-unconfirmed", workbooksRead=len(needed))
-            return 1
+        extract_books(originals, groups, positions, selected, entries)
+        emit("extracted", attempt=attempt+1, workbooks=len(selected))
         with ThreadPoolExecutor(max_workers=4) as pool:
             live_versions = pool.map(current_book_version, found.items())
             changed = [name for name, live in live_versions if live != verified_versions[found[name]]]
@@ -141,6 +159,7 @@ def run(root, month):
             emit("completeMonthNotStaged", code="workbooks_kept_changing")
             return 2
 
+        selected = set(changed)
         identities = matching_books(set(changed), listing_identities(remote_listing(REMOTE)))
         next_identities = {**found, **identities}
         if set(identities) != set(changed) or len(set(next_identities.values())) != len(found):
@@ -175,7 +194,7 @@ def run(root, month):
 
     current_path = publication / f"journal_{month}.json"
     published = json.loads(current_path.read_bytes())
-    extracted = json.loads((output / current_path.name).read_bytes())
+    extracted = {"month": month, "entries": entries}
     if any(doc.get("month") != month for doc in (published, extracted)):
         emit("completeMonthNotStaged", code="journal_month_mismatch")
         return 2
@@ -190,9 +209,13 @@ def run(root, month):
     except ValueError as error:
         emit("completeMonthNotStaged", code=str(error))
         return 2
+    body = (json.dumps(staged, ensure_ascii=False, indent=2) + "\n").encode()
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf8") as outputs:
+            print("digest=" + sha256(body).hexdigest(), file=outputs)
     if summary.get("preservedContent"):
         unchanged = staged == published
-        emit("contentHeld", slot="2026-12-16/hon/e6-A-jp/41", field="content", **summary)
+        emit("contentHeld", **summary)
         if os.environ.get("GITHUB_OUTPUT"):
             with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf8") as outputs:
                 print("held=true", file=outputs)
@@ -200,7 +223,7 @@ def run(root, month):
                     print("unchanged=true", file=outputs)
         if unchanged:
             return 0
-    current_path.write_text(json.dumps(staged, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+    current_path.write_bytes(body)
     emit("completeMonthStaged", workbooksRead=len(verified_versions), **summary)
     return 0
 

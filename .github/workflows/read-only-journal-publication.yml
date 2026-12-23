@@ -95,7 +95,7 @@ jobs:
     needs: refresh
     if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -134,6 +134,7 @@ jobs:
         id: scope
         if: steps.whole.outputs.unchanged != 'true'
         env:
+          VERIFIED_DIGEST: ${{ steps.whole.outputs.digest }}
           HELD_CONTENT: ${{ steps.whole.outputs.held }}
         working-directory: publication
         run: |
@@ -148,15 +149,14 @@ jobs:
           name = sys.argv[1]
           before = json.loads(subprocess.check_output(['git','show',f'HEAD:{name}']))
           after = json.loads(Path(name).read_bytes())
+          import hashlib, re
+          assert hashlib.sha256(Path(name).read_bytes()).hexdigest() == os.environ['VERIFIED_DIGEST']
           same_stamp = after['generatedAt'] == before['generatedAt']
           c = datetime.fromisoformat(after.pop('generatedAt'))
           b = datetime.fromisoformat(before.pop('generatedAt'))
           if b.tzinfo is None:
               b = b.replace(tzinfo=timezone(timedelta(hours=9)))
           if os.environ.get('HELD_CONTENT') == 'true':
-              slot = '2026-12-16|4:55～6:15|hon|hon_e6_A_jp|2'
-              assert before['entries'][slot]['content'] == after['entries'][slot]['content'] == '単元テストＡ④'
-              assert str(before['entries'][slot]['sessionNumber']) == '41'
               assert same_stamp
           else:
               assert c > b and timedelta(0) <= datetime.now(timezone.utc)-c < timedelta(minutes=10)
@@ -169,7 +169,11 @@ jobs:
                   if former == new[field]:
                       continue
                   assert field in {'content','page','homework'} and new[field]
-                  if former:
+                  if former and field == 'content':
+                      assert re.fullmatch(r'単元テスト[①-⑳](?:実施日)?', former)
+                      assert not old.get('report') and old.get('sessionNumber') and old.get('teacher')
+                      assert not new[field].startswith('単元テスト') and '_special_' not in key
+                  elif former:
                       assert field == 'homework' and isinstance(former,list) and new[field][:len(former)] == former
           PY
           git diff --check

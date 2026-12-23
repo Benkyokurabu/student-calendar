@@ -18,11 +18,17 @@ def prepare_full_month(published, extracted, regular_keys, official_keys, local_
     if not baseline or baseline.keys() != source.keys() or not baseline.keys() <= official_keys:
         raise ValueError("official_month_not_completely_verified")
     result = copy.deepcopy(published)
-    preserved_content = False
+    held = set()
+    replacements = 0
     fields_added = 0
     lessons_changed = 0
     for key, previous in baseline.items():
         if key not in regular_keys or key[:10] > local_today:
+            continue
+        row = source[key]
+        if (not row.get("sessionNumber") or row.get("sessionNumber") != previous.get("sessionNumber")
+                or row.get("teacher") != previous.get("teacher")):
+            held.add(key)
             continue
         source_values = {name: source[key].get(name) for name in FIELDS}
         allowed = approved_fields(source_values, {})
@@ -32,21 +38,16 @@ def prepare_full_month(published, extracted, regular_keys, official_keys, local_
             old, raw = previous.get(name), source_values[name]
             if old == raw or not (old or raw):
                 continue
-            if (name == "content" and key == "2026-12-16|4:55～6:15|hon|hon_e6_A_jp|2" and old == "単元テストＡ④"
-                    and raw == "" and str(previous.get("sessionNumber")) == "41"
-                    and str(source[key].get("sessionNumber")) == "41"):
-                preserved_content = True
+            if not raw or name not in allowed:
+                held.add(key)
                 continue
-            if not raw:
-                raise ValueError("existing_value_has_no_current_source")
-            if name not in allowed:
-                raise ValueError("public_field_has_unconfirmed_content")
             if not old:
                 new[name] = allowed[name]
             elif name == "homework" and isinstance(old, list) and isinstance(raw, list):
                 old_items = {canonical(component) for component in old}
                 if not old_items.intersection(canonical(component) for component in raw):
-                    raise ValueError("existing_homework_requires_review")
+                    held.add(key)
+                    continue
                 additions = []
                 for component in raw:
                     canonical_component = canonical(component)
@@ -59,16 +60,23 @@ def prepare_full_month(published, extracted, regular_keys, official_keys, local_
             elif canonical(old) == canonical(raw):
                 continue
             else:
-                raise ValueError("existing_curriculum_requires_review")
+                if (name == "content" and previous.get("teacher") and not previous.get("report")
+                        and str(row.get("report") or "").strip()
+                        and re.fullmatch(r"単元テスト[①-⑳](?:実施日)?", old)
+                        and not raw.startswith("単元テスト")):
+                    new[name] = allowed[name]
+                    replacements += 1
+                else:
+                    held.add(key)
+                    continue
             fields_added += 1
             changed = True
         lessons_changed += changed
     if completed_at.tzinfo is None:
         raise ValueError("completion_time_must_include_timezone")
-    if preserved_content:
-        return result, {"changedLessons": lessons_changed, "changedFields": fields_added,
-                        "wholeMonthVerified": False, "preservedContent": 1,
-                        "verifiedLessons": len(baseline) - 1, "generatedAt": published["generatedAt"]}
-    result["generatedAt"] = completed_at.astimezone(timezone.utc).isoformat()
-    return result, {"changedLessons":lessons_changed,"changedFields":fields_added,
-                    "wholeMonthVerified":True,"verifiedLessons":len(baseline),"generatedAt":result["generatedAt"]}
+    if not held:
+        result["generatedAt"] = completed_at.astimezone(timezone.utc).isoformat()
+    return result, {"changedLessons": lessons_changed, "changedFields": fields_added,
+                    "wholeMonthVerified": not held, "preservedContent": len(held),
+                    "replacedPlans": replacements, "verifiedLessons": len(baseline) - len(held),
+                    "generatedAt": result["generatedAt"]}
