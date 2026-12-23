@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-23T20:21:23.927284+09:00",
-  "matched": 237,
-  "missing": 195,
+  "generatedAt": "2026-12-23T22:01:47.223761+09:00",
+  "matched": 238,
+  "missing": 194,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -5529,6 +5529,29 @@
       "startOffsetMinutes": 0.0,
       "recordingDurationMinutes": 90.0,
       "lessonOverlapMinutes": 90.0
+    },
+    "2026-12-23|8:25～9:55|hon|hon_j2_S_eng|2": {
+      "url": "https://us06web.zoom.us/rec/play/46UKF2SmkRNDTu4iuFjMv9rDmvt9QwYldMfwvFdYFAKryo8NBRJUzSXLjXRw1mgm2yrU1Qk4aPbKXh0o.kXqDMksEFIKQ7jw6",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-23T20:25:02+09:00",
+      "meetingId": "2861244895",
+      "topic": "本校　第２教室のパーソナルミーティングルーム",
+      "date": "2026-12-23",
+      "time": "8:25～9:55",
+      "campus": "hon",
+      "room": "2",
+      "grade": "j2",
+      "class": "S",
+      "subject": "eng",
+      "label": "中２S 英語",
+      "teacher": "岩本",
+      "onlineLessonKey": "2026-12-23|8:25～9:55|j2|S|eng",
+      "recordingCampus": "hon",
+      "recordingRoom": "2",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.0,
+      "recordingDurationMinutes": 87.6,
+      "lessonOverlapMinutes": 87.6
     }
   }
 }
