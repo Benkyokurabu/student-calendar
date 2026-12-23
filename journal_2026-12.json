@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-20T23:31:10",
+  "generatedAt": "2026-12-23T15:01:20.961712+00:00",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "content": "詩、短歌",
@@ -8011,7 +8011,7 @@
       "absence": "なし",
       "curriculumProgress": "",
       "note": "",
-      "sessionNumber": "30",
+      "sessionNumber": "31",
       "monthNum": "12",
       "weekNum": "2",
       "homework": [
@@ -9791,7 +9791,8 @@
       "monthNum": "12",
       "weekNum": "4",
       "homework": [
-        "ｐ54＃10～ｐ56-9"
+        "ｐ54＃10～ｐ56-9",
+        "計算5.6回"
       ],
       "prevEntry": {
         "content": "入試対策①",
@@ -10173,8 +10174,8 @@
       }
     },
     "2026-12-21|4:55～6:15|hon|hon_e5_A_eng|2": {
-      "content": "",
-      "page": "",
+      "content": "Unit10",
+      "page": "Travelp55/ワークp31まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "真下",
@@ -10184,7 +10185,10 @@
       "sessionNumber": "41",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "TravelUnit10の４段目暗唱",
+        "TravelUnit10p56の色の言葉すべて書けるようにしてくる"
+      ],
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "解説すべて/Unit10の３段目",
@@ -10218,7 +10222,7 @@
       "homework": []
     },
     "2026-12-21|6:35～8:05|hon|hon_j1_S_eng|1": {
-      "content": "単元テスト④実施日",
+      "content": "現在進行形",
       "page": "L6#10②まで",
       "report": "",
       "recordingUrl": "",
@@ -10264,7 +10268,9 @@
       "sessionNumber": "39",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "短歌・俳句",
         "page": "P50-51",
@@ -10354,8 +10360,8 @@
       }
     },
     "2026-12-21|6:35～8:05|minami|minami_j1_S_math|1": {
-      "content": "単元テスト④",
-      "page": "",
+      "content": "空間図形　要点８交わる",
+      "page": "P11",
       "report": "",
       "recordingUrl": "",
       "teacher": "工藤",
@@ -10365,7 +10371,9 @@
       "sessionNumber": "47",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "P6,7,16,17□６"
+      ],
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
@@ -10453,7 +10461,7 @@
     },
     "2026-12-21|8:25～9:55|hon|hon_j2_A_eng|1": {
       "content": "単元テスト④実施日",
-      "page": "",
+      "page": "解説は大問２まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "真下",
@@ -10463,7 +10471,10 @@
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "テスト持参",
+        "大問３以降見直し"
+      ],
       "prevEntry": {
         "content": "比較まとめ",
         "page": "p46まで",
@@ -10727,8 +10738,8 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-801c-857b-cbb75d6b4c4c"
     },
     "2026-12-22|4:55～6:15|hon|hon_e4_A_jp|2": {
-      "content": "",
-      "page": "",
+      "content": "説明文",
+      "page": "ｐ１０４－１０５",
       "report": "",
       "recordingUrl": "",
       "teacher": "高山",
@@ -10738,7 +10749,9 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "漢字帳P183-186"
+      ],
       "prevEntry": {
         "content": "単元テストＡ④",
         "page": "",
@@ -10758,8 +10771,8 @@
       }
     },
     "2026-12-22|4:55～6:15|hon|hon_e6_S_eng|1": {
-      "content": "",
-      "page": "",
+      "content": "UNIT14　Ｂ／P72単語",
+      "page": "Travel P72単語",
       "report": "",
       "recordingUrl": "",
       "teacher": "金子",
@@ -10769,7 +10782,10 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "緑　＃231、236、238、239",
+        "単語プリント"
+      ],
       "prevEntry": {
         "content": "UNIT14　I like ～ing",
         "page": "Travel P71 Bまで",
@@ -10790,8 +10806,8 @@
       }
     },
     "2026-12-22|4:55～6:15|minami|minami_e5_A_arith|1": {
-      "content": "",
-      "page": "",
+      "content": "割合①②",
+      "page": "ｐ124、125",
       "report": "",
       "recordingUrl": "",
       "teacher": "治彦",
@@ -10801,7 +10817,10 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "ドリルｐ122、123",
+        "ｐ69～72"
+      ],
       "prevEntry": {
         "content": "面積③④",
         "page": "ｐ92～95",
@@ -10822,8 +10841,8 @@
       }
     },
     "2026-12-22|4:55～6:15|minami|minami_e6_S_arith|2": {
-      "content": "",
-      "page": "",
+      "content": "24体積表面積のまとめB",
+      "page": "ｐ87-88",
       "report": "",
       "recordingUrl": "",
       "teacher": "鈴木",
@@ -10833,7 +10852,9 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "計算ｐ145-148"
+      ],
       "prevEntry": {
         "content": "23角すいと円すい",
         "page": "",
@@ -10853,8 +10874,8 @@
       }
     },
     "2026-12-22|6:35～8:05|hon|hon_j1_A_jp|3": {
-      "content": "",
-      "page": "",
+      "content": "小説文",
+      "page": "新中学問題集ｐ１２６～１２７",
       "report": "",
       "recordingUrl": "",
       "teacher": "岩本",
@@ -10864,7 +10885,10 @@
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "漢字帳ｐ１７１～１７３",
+        "ｐ１７５～１７８"
+      ],
       "prevEntry": {
         "content": "単元テストＡ④",
         "page": "",
@@ -10884,8 +10908,8 @@
       }
     },
     "2026-12-22|6:35～8:05|hon|hon_j1_S_jp|4": {
-      "content": "",
-      "page": "",
+      "content": "小説文",
+      "page": "P106-107",
       "report": "",
       "recordingUrl": "",
       "teacher": "高山",
@@ -10895,7 +10919,9 @@
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "漢字帳P175-178"
+      ],
       "prevEntry": {
         "content": "単元テストＳ④",
         "page": "",
@@ -11014,8 +11040,8 @@
       }
     },
     "2026-12-22|6:35～8:05|minami|minami_j2_A_math|1": {
-      "content": "",
-      "page": "",
+      "content": "平行四辺形⑱⑲",
+      "page": "ｐ38～＃46まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "治彦",
@@ -11025,7 +11051,10 @@
       "sessionNumber": "50",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "ｐ57、58",
+        "p46、＃46（解きなおし・答え合わせ）"
+      ],
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
@@ -11078,8 +11107,8 @@
       }
     },
     "2026-12-22|8:25～9:55|hon|hon_j2_A_jp|3": {
-      "content": "",
-      "page": "",
+      "content": "説明文",
+      "page": "新中学問題集ｐ１０８～１０９",
       "report": "",
       "recordingUrl": "",
       "teacher": "岩本",
@@ -11089,7 +11118,9 @@
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "漢字帳ｐ２０７～２１０"
+      ],
       "prevEntry": {
         "content": "単元テストＡ④",
         "page": "",
@@ -11155,7 +11186,10 @@
       "sessionNumber": "56",
       "monthNum": "12",
       "weekNum": "7",
-      "homework": [],
+      "homework": [
+        "不規則動詞Ａ～Ｃ　２回",
+        "英作文＃１、２　（私立過去問）"
+      ],
       "prevEntry": {
         "content": "仮定法続き／文法総合Ⅰ",
         "page": "L6　P3まで",
@@ -11279,8 +11313,8 @@
       }
     },
     "2026-12-23|2:55～4:25|hon|hon_j3_B_eng|2": {
-      "content": "",
-      "page": "",
+      "content": "L5長文",
+      "page": "＃13　８行目～his legまで",
       "report": "",
       "recordingUrl": "",
       "teacher": "金子",
@@ -11290,7 +11324,10 @@
       "sessionNumber": "55",
       "monthNum": "12",
       "weekNum": "6",
-      "homework": [],
+      "homework": [
+        "＃13大問２",
+        "黄色P126"
+      ],
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "",
@@ -11308,7 +11345,7 @@
       }
     },
     "2026-12-23|2:55～4:25|hon|hon_j3_S_jp|1": {
-      "content": "",
+      "content": "2025埼玉2⃣4⃣終了",
       "page": "",
       "report": "",
       "recordingUrl": "",
@@ -11319,7 +11356,10 @@
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "漢字p285-288",
+        "25年埼玉1⃣"
+      ],
       "prevEntry": {
         "content": "文学史②／江戸まで",
         "page": "要対p140-142",
@@ -11353,8 +11393,8 @@
       "weekNum": ""
     },
     "2026-12-23|4:45～6:15|hon|hon_j1_S_eng|1": {
-      "content": "",
-      "page": "",
+      "content": "単元テスト解説／リスニング・まとめと演習",
+      "page": "L6　#19まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "金子",
@@ -11364,7 +11404,10 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "#14、15",
+        "#20、21"
+      ],
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "解説大問４まで",
@@ -11385,8 +11428,8 @@
       }
     },
     "2026-12-23|4:45～6:15|minami|minami_j3_B_math|1": {
-      "content": "",
-      "page": "",
+      "content": "公立入試対策",
+      "page": "p46⑪",
       "report": "",
       "recordingUrl": "",
       "teacher": "鈴木",
@@ -11396,7 +11439,10 @@
       "sessionNumber": "56",
       "monthNum": "12",
       "weekNum": "7",
-      "homework": [],
+      "homework": [
+        "ｐ46⑫-ｐ47",
+        "計算４・５回"
+      ],
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
@@ -11414,8 +11460,8 @@
       }
     },
     "2026-12-23|4:55～6:15|hon|hon_e5_A_jp|3": {
-      "content": "",
-      "page": "",
+      "content": "説明文",
+      "page": "練成テキストｐｐ９６～９７",
       "report": "",
       "recordingUrl": "",
       "teacher": "岩本",
@@ -11425,7 +11471,9 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "漢字帳ｐ１７９～１８２"
+      ],
       "prevEntry": {
         "content": "単元テストＡ④",
         "page": "",
@@ -11456,7 +11504,9 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "なし"
+      ],
       "prevEntry": {
         "content": "短歌・俳句のまとめ",
         "page": "p68-71",
@@ -11478,8 +11528,8 @@
       "recordingPublicationKey": "test:3e2f0120-80a7-80fb-979b-f7a074f01318"
     },
     "2026-12-23|4:55～6:15|minami|minami_e4_A_arith|3": {
-      "content": "",
-      "page": "",
+      "content": "長方形や正方形の面積",
+      "page": "P115",
       "report": "",
       "recordingUrl": "",
       "teacher": "工藤",
@@ -11489,7 +11539,10 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "計算P86～88",
+        "ドリルP110～113"
+      ],
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
@@ -11509,8 +11562,8 @@
       }
     },
     "2026-12-23|4:55～6:15|minami|minami_e6_A_arith|2": {
-      "content": "",
-      "page": "",
+      "content": "分数の計算利用まで",
+      "page": "p27まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "森松",
@@ -11520,7 +11573,9 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "ホープテストプリント"
+      ],
       "prevEntry": {
         "content": "文字式まとめ、分数の計算まとめ",
         "page": "p21まで",
@@ -11540,8 +11595,8 @@
       }
     },
     "2026-12-23|6:35～8:05|hon|hon_j1_A_eng|1": {
-      "content": "",
-      "page": "",
+      "content": "現在進行の疑問詞",
+      "page": "#１１まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "岩本",
@@ -11551,7 +11606,9 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "#１４～１６"
+      ],
       "prevEntry": {
         "content": "現在進行形",
         "page": "#５まで",
@@ -11571,8 +11628,8 @@
       }
     },
     "2026-12-23|6:35～8:05|hon|hon_j1_B_eng|2": {
-      "content": "",
-      "page": "",
+      "content": "現在進行形",
+      "page": "＃３まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "金子",
@@ -11582,7 +11639,9 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "＃６、７"
+      ],
       "prevEntry": {
         "content": "単元テスト解説/was wereの続き",
         "page": "#50まで",
@@ -11602,7 +11661,7 @@
       }
     },
     "2026-12-23|6:35～8:05|hon|hon_j3_X_jp|4": {
-      "content": "",
+      "content": "26専松18日3⃣終了、26城北1⃣",
       "page": "",
       "report": "",
       "recordingUrl": "",
@@ -11610,10 +11669,12 @@
       "absence": "",
       "curriculumProgress": "",
       "note": "",
-      "sessionNumber": "30",
+      "sessionNumber": "32",
       "monthNum": "12",
       "weekNum": "3",
-      "homework": [],
+      "homework": [
+        "26城北2⃣3⃣"
+      ],
       "prevEntry": {
         "content": "26専松18日1⃣終了、2⃣",
         "page": "",
@@ -11633,8 +11694,8 @@
       }
     },
     "2026-12-23|6:35～8:05|minami|minami_j1_A_math|3": {
-      "content": "",
-      "page": "",
+      "content": "演習",
+      "page": "p１７□7まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "鈴木",
@@ -11644,7 +11705,10 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "ｐ17□8～□9",
+        "ｐ19"
+      ],
       "prevEntry": {
         "content": "空間図形",
         "page": "ｐ9まで",
@@ -11664,8 +11728,8 @@
       }
     },
     "2026-12-23|6:35～8:05|minami|minami_j1_B_math|2": {
-      "content": "",
-      "page": "",
+      "content": "要点3錐体まで",
+      "page": "p5まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "森松",
@@ -11675,7 +11739,10 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "p6、7★以外",
+        "プリント（丸付けも、途中計算も）"
+      ],
       "prevEntry": {
         "content": "単元テスト④",
         "page": "",
@@ -11695,8 +11762,8 @@
       }
     },
     "2026-12-23|6:35～8:05|minami|minami_j3_A_math|1": {
-      "content": "",
-      "page": "",
+      "content": "標本調査・過去問2026（６）まで",
+      "page": "2026年（６）まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "工藤",
@@ -11706,7 +11773,9 @@
       "sessionNumber": "55",
       "monthNum": "12",
       "weekNum": "6",
-      "homework": [],
+      "homework": [
+        "2026年過去問続き"
+      ],
       "prevEntry": {
         "content": "方程式への応用",
         "page": "P91例１途中",
@@ -11758,8 +11827,8 @@
       }
     },
     "2026-12-23|8:25～9:55|hon|hon_j2_B_eng|1": {
-      "content": "",
-      "page": "",
+      "content": "テスト解説／文型",
+      "page": "L6　＃２まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "金子",
@@ -11769,7 +11838,9 @@
       "sessionNumber": "50",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "L6　P24、25"
+      ],
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "",
@@ -11787,8 +11858,8 @@
       }
     },
     "2026-12-23|8:25～9:55|hon|hon_j2_S_eng|2": {
-      "content": "",
-      "page": "",
+      "content": "リスニング演習",
+      "page": "ｐ２０まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "岩本",
@@ -11798,7 +11869,9 @@
       "sessionNumber": "50",
       "monthNum": "12",
       "weekNum": "5",
-      "homework": [],
+      "homework": [
+        "ｐ２３，２４不規則動詞テスト"
+      ],
       "prevEntry": {
         "content": "単元テスト④実施日",
         "page": "",
@@ -11816,7 +11889,7 @@
       }
     },
     "2026-12-23|8:25～9:55|hon|hon_j3_A_jp|4": {
-      "content": "",
+      "content": "25埼玉過去問2⃣、4⃣問１のみ",
       "page": "",
       "report": "",
       "recordingUrl": "",
@@ -11827,7 +11900,9 @@
       "sessionNumber": "52",
       "monthNum": "12",
       "weekNum": "6",
-      "homework": [],
+      "homework": [
+        "漢字p295-308"
+      ],
       "prevEntry": {
         "content": "短歌俳句終了、文学史①",
         "page": "p114-118,140",
@@ -11878,8 +11953,8 @@
       }
     },
     "2026-12-23|8:25～9:55|minami|minami_j2_B_math|2": {
-      "content": "",
-      "page": "",
+      "content": "要点16特別な平行四辺形まで",
+      "page": "p46まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "森松",
@@ -11889,7 +11964,10 @@
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "6",
-      "homework": [],
+      "homework": [
+        "四章p26、27、54",
+        "五章p7、34、41"
+      ],
       "prevEntry": {
         "content": "要点13平行四辺形の性質を使った証明まで",
         "page": "p32まで",
@@ -11909,8 +11987,8 @@
       }
     },
     "2026-12-23|8:25～9:55|minami|minami_j2_S_math|1": {
-      "content": "",
-      "page": "",
+      "content": "10図形と確率",
+      "page": "P26まで",
       "report": "",
       "recordingUrl": "",
       "teacher": "工藤",
@@ -11920,7 +11998,9 @@
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "6",
-      "homework": [],
+      "homework": [
+        "P28～34"
+      ],
       "prevEntry": {
         "content": "確率　要点５　番号をつける",
         "page": "P14",
@@ -11971,8 +12051,8 @@
       }
     },
     "2026-12-23|8:25～9:55|minami|minami_j3_X_math|4": {
-      "content": "",
-      "page": "",
+      "content": "2026江戸取",
+      "page": "技86",
       "report": "",
       "recordingUrl": "",
       "teacher": "鈴木",
@@ -11982,7 +12062,10 @@
       "sessionNumber": "32",
       "monthNum": "12",
       "weekNum": "4",
-      "homework": [],
+      "homework": [
+        "北里順天",
+        "技88内接球"
+      ],
       "prevEntry": {
         "content": "2026明治学院",
         "page": "技85",
