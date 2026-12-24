@@ -246,6 +246,8 @@ def main():
         baseline = json.loads(public_journal.read_text('utf-8')) if public_journal.exists() else {'entries': {}}
         fresh = json.loads((candidate / public_journal.name).read_text('utf-8'))
         merged = merge_for_publication(baseline, fresh, datetime.now(JST).date().isoformat())
+        from public_journal import project
+        merged = project(merged, baseline)
         if merged['entries'] == baseline.get('entries'):
             payload = public_journal.read_bytes()
         else:

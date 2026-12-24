@@ -129,6 +129,7 @@
   /* --- 印刷用 (B5: 176mm x 250mm, 全授業を1枚に) --- */
   /* B5印刷領域 = 250 - 12(余白) = 238mm。カード間隔2mm。 */
   @media print {
+    #staff-sheet-link { display:none !important; }
     body { background: #fff; margin: 0; padding: 0; filter: grayscale(100%); -webkit-filter: grayscale(100%); }
     .controls { display: none !important; }
     .btn-copy-recording, .journal-open, .recording-available { display: none !important; }
@@ -233,6 +234,14 @@
 <script src="calendar-schedule-source.js?v=20261202-1"></script>
 </head>
 <body>
+<div id="staff-sheet-link" role="note" hidden style="padding:10px 14px;background:#fff4d2;color:#2c3644">
+  欠席・進捗・記録・備考は、<a href="https://100.65.1.28:38443/staff/lesson-preparation" rel="noreferrer">校内の授業準備シート</a>で確認できます。
+</div>
+<script>
+  if (location.origin === "https://benkyokurabu.github.io") {
+    document.getElementById("staff-sheet-link").hidden = false;
+  }
+</script>
 
 <div class="controls">
   <label>日付
@@ -1035,21 +1044,21 @@ function render() {
           </div>
           <div class="field">
             <div class="field-label">欠席</div>
-            <div class="field-value${pa ? '' : ' empty'}">${esc(pa) || "ー"}</div>
+            <div class="field-value${pa ? '' : ' empty'}">${esc(pa) || (location.origin === "https://benkyokurabu.github.io" ? "校内で表示" : "ー")}</div>
           </div>
           <div class="field col-half">
             <div class="field-label">進捗</div>
-            <div class="field-value${pcp ? '' : ' empty'}">${esc(pcp) || "ー"}</div>
+            <div class="field-value${pcp ? '' : ' empty'}">${esc(pcp) || (location.origin === "https://benkyokurabu.github.io" ? "校内で表示" : "ー")}</div>
           </div>
         </div>
         <div class="field-row">
           <div class="field">
             <div class="field-label">記録</div>
-            <div class="field-value${pr ? '' : ' empty'}">${esc(pr) || "ー"}</div>
+            <div class="field-value${pr ? '' : ' empty'}">${esc(pr) || (location.origin === "https://benkyokurabu.github.io" ? "校内で表示" : "ー")}</div>
           </div>
           <div class="field">
             <div class="field-label">備考</div>
-            <div class="field-value${pn ? '' : ' empty'}">${esc(pn) || "ー"}</div>
+            <div class="field-value${pn ? '' : ' empty'}">${esc(pn) || (location.origin === "https://benkyokurabu.github.io" ? "校内で表示" : "ー")}</div>
           </div>
         </div>
         <div class="field-row section-start">
