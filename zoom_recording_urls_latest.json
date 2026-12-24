@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-24T22:03:18.554182+09:00",
-  "matched": 255,
-  "missing": 177,
+  "generatedAt": "2026-12-24T22:04:29.375878+09:00",
+  "matched": 256,
+  "missing": 176,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -5948,6 +5948,31 @@
       "startOffsetMinutes": 0.0,
       "recordingDurationMinutes": 88.8,
       "lessonOverlapMinutes": 88.8
+    },
+    "2026-12-24|8:25～9:55|minami|minami_j3_A_eng|1": {
+      "url": "",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-24T20:25:01+09:00",
+      "meetingId": "2921151272",
+      "topic": "南校　第１教室のパーソナルミーティングルーム",
+      "date": "2026-12-24",
+      "time": "8:25～9:55",
+      "campus": "minami",
+      "room": "1",
+      "grade": "j3",
+      "class": "A",
+      "subject": "eng",
+      "label": "中３A 英語",
+      "teacher": "高山",
+      "onlineLessonKey": "2026-12-24|8:25～9:55|j3|A|eng",
+      "recordingCampus": "minami",
+      "recordingRoom": "1",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.0,
+      "recordingDurationMinutes": 89.8,
+      "lessonOverlapMinutes": 89.8,
+      "hidden": true,
+      "recordingPublicationKey": "2026-12-24|8:25～9:55|minami|minami_j3_A_eng|1"
     }
   }
 }
