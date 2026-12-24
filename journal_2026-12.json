@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-24T02:11:56.480292+00:00",
+  "generatedAt": "2026-12-24T13:52:01.563338+00:00",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "teacher": "",
@@ -4611,9 +4611,12 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "面積　求め方のくふう",
+      "page": "P117途中まで",
+      "homework": [
+        "BOOKP117□１",
+        "ドリルP110～113，計算P86～88"
+      ],
       "recordingUrl": ""
     },
     "2026-12-24|4:55～6:15|hon|hon_e5_S_arith|2": {
@@ -4623,7 +4626,9 @@
       "weekNum": "4",
       "content": "単元テスト④",
       "page": "",
-      "homework": [],
+      "homework": [
+        "解きなおしプリント"
+      ],
       "recordingUrl": "",
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80f0-a97b-e63749bb0f6e"
@@ -4633,9 +4638,12 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "Unit10",
+      "page": "Travel3段/緑p100/ワークp31の2まで",
+      "homework": [
+        "緑p101,Travel3段目暗唱",
+        "ワークp32の３"
+      ],
       "recordingUrl": ""
     },
     "2026-12-24|4:55～6:15|minami|minami_e4_A_jp|3": {
@@ -4643,9 +4651,11 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "説明文",
+      "page": "P104-105",
+      "homework": [
+        "漢字帳ｐ１８３－１８６"
+      ],
       "recordingUrl": ""
     },
     "2026-12-24|4:55～6:15|minami|minami_e5_A_eng|2": {
@@ -4653,9 +4663,11 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "UNIT10　whose",
+      "page": "Travel P55 Ａ",
+      "homework": [
+        "P56単語練習"
+      ],
       "recordingUrl": ""
     },
     "2026-12-24|4:55～6:15|minami|minami_e6_A_jp|1": {
@@ -4663,9 +4675,11 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "説明文",
+      "page": "練成テキストｐｐ１３６～１３７",
+      "homework": [
+        "漢字帳ｐ１７１～１７４"
+      ],
       "recordingUrl": ""
     },
     "2026-12-24|6:35～8:05|hon|hon_j1_B_math|3": {
@@ -4673,9 +4687,11 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "要点4平面がひとつに決まる",
+      "page": "p8まで",
+      "homework": [
+        "プリント"
+      ],
       "recordingUrl": ""
     },
     "2026-12-24|6:35～8:05|hon|hon_j1_S_math|2": {
@@ -4683,9 +4699,12 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
+      "content": "ねじれ～⑮回転体の切断面",
       "page": "",
-      "homework": [],
+      "homework": [
+        "ｐ16～18、24",
+        "平面図形ｐ62・（割合を意識して復習）"
+      ],
       "recordingUrl": ""
     },
     "2026-12-24|6:35～8:05|hon|hon_j3_B_eng|1": {
@@ -4693,9 +4712,12 @@
       "sessionNumber": "56",
       "monthNum": "12",
       "weekNum": "7",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "L5長文とリスニング",
+      "page": "緑#14No.6まで",
+      "homework": [
+        "黄色p127,128",
+        "緑#13の問３英作文"
+      ],
       "recordingUrl": ""
     },
     "2026-12-24|6:35～8:05|hon|hon_j3_X_eng|6": {
@@ -4713,9 +4735,11 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "現在進行形②／リスニング",
+      "page": "P13　#17まで",
+      "homework": [
+        "#14～16"
+      ],
       "recordingUrl": ""
     },
     "2026-12-24|6:35～8:05|minami|minami_j3_B_eng|1": {
@@ -4725,7 +4749,9 @@
       "weekNum": "5",
       "content": "単元テスト④実施日",
       "page": "",
-      "homework": [],
+      "homework": [
+        "ｐ３６～３９"
+      ],
       "recordingUrl": "",
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80cc-a822-dbfcbe925f17"
@@ -4735,9 +4761,11 @@
       "sessionNumber": "32",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
+      "content": "明治学院",
       "page": "",
-      "homework": [],
+      "homework": [
+        "北里順天"
+      ],
       "recordingUrl": ""
     },
     "2026-12-24|8:25～9:55|hon|hon_j2_A_math|2": {
@@ -4745,9 +4773,11 @@
       "sessionNumber": "50",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "要点19平行四辺形になることの証明まで",
+      "page": "p43まで",
+      "homework": [
+        "p44、★以外"
+      ],
       "recordingUrl": ""
     },
     "2026-12-24|8:25～9:55|hon|hon_j3_B_math|1": {
@@ -4757,7 +4787,10 @@
       "weekNum": "5",
       "content": "単元テスト④",
       "page": "",
-      "homework": [],
+      "homework": [
+        "解き直し",
+        "公立入試過去問令和８年"
+      ],
       "recordingUrl": "",
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-80ee-8f69-cea93a978534"
@@ -4767,9 +4800,12 @@
       "sessionNumber": "55",
       "monthNum": "12",
       "weekNum": "6",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "私立演習",
+      "page": "L6p63まで",
+      "homework": [
+        "黄色p148英作#4",
+        "緑p71まで"
+      ],
       "recordingUrl": ""
     },
     "2026-12-24|8:25～9:55|minami|minami_j2_B_eng|2": {
@@ -4777,9 +4813,11 @@
       "sessionNumber": "50",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "文型",
+      "page": "#４まで",
+      "homework": [
+        "#５～１１"
+      ],
       "recordingUrl": ""
     },
     "2026-12-24|8:25～9:55|minami|minami_j3_A_eng|1": {
@@ -4789,7 +4827,10 @@
       "weekNum": "6",
       "content": "単元テスト④実施日",
       "page": "",
-      "homework": [],
+      "homework": [
+        "黄色P127-128",
+        "緑P43-49"
+      ],
       "recordingUrl": "",
       "hidden": true,
       "recordingPublicationKey": "test:3e2f0120-80a7-8013-9420-ccf8c456cf86"
