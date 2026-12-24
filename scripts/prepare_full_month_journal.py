@@ -12,7 +12,7 @@ def canonical(value):
     return value
 
 
-def prepare_full_month(published, extracted, regular_keys, official_keys, local_today, approved_fields, completed_at):
+def prepare_full_month(published, extracted, regular_keys, official_keys, local_today, approved_fields, completed_at, *, verified_teachers=None):
     baseline = published["entries"]
     source = extracted["entries"]
     if not baseline or baseline.keys() != source.keys() or not baseline.keys() <= official_keys:
@@ -26,8 +26,16 @@ def prepare_full_month(published, extracted, regular_keys, official_keys, local_
         if key not in regular_keys or key[:10] > local_today:
             continue
         row = source[key]
+        # When names have been removed from the public journal, compare with
+        # the independently verified timetable in memory. Never add a name.
+        teacher = previous.get("teacher")
+        if not teacher and verified_teachers is not None:
+            teacher = verified_teachers.get(key)
+            if not teacher:
+                held.add(key)
+                continue
         if (not row.get("sessionNumber") or row.get("sessionNumber") != previous.get("sessionNumber")
-                or row.get("teacher") != previous.get("teacher")):
+                or row.get("teacher") != teacher):
             held.add(key)
             continue
         source_values = {name: source[key].get(name) for name in FIELDS}
@@ -60,7 +68,7 @@ def prepare_full_month(published, extracted, regular_keys, official_keys, local_
             elif canonical(old) == canonical(raw):
                 continue
             else:
-                if (name == "content" and previous.get("teacher") and not previous.get("report")
+                if (name == "content" and teacher and not previous.get("report")
                         and str(row.get("report") or "").strip()
                         and re.fullmatch(r"単元テスト[①-⑳](?:実施日)?", old)
                         and not raw.startswith("単元テスト")):

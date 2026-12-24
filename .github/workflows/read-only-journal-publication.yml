@@ -134,6 +134,7 @@ jobs:
         id: scope
         if: steps.whole.outputs.unchanged != 'true'
         env:
+          VERIFIED_REPLACEMENTS: ${{ steps.whole.outputs.replacements }}
           VERIFIED_DIGEST: ${{ steps.whole.outputs.digest }}
           HELD_CONTENT: ${{ steps.whole.outputs.held }}
         working-directory: publication
@@ -162,6 +163,7 @@ jobs:
               assert c > b and timedelta(0) <= datetime.now(timezone.utc)-c < timedelta(minutes=10)
           old_entries, new_entries = before.pop('entries'), after.pop('entries')
           assert before == after and old_entries.keys() == new_entries.keys()
+          replacements = 0
           for key, old in old_entries.items():
               new = new_entries[key]
               assert old.keys() == new.keys()
@@ -171,10 +173,12 @@ jobs:
                   assert field in {'content','page','homework'} and new[field]
                   if former and field == 'content':
                       assert re.fullmatch(r'単元テスト[①-⑳](?:実施日)?', former)
-                      assert not old.get('report') and old.get('sessionNumber') and old.get('teacher')
+                      assert not old.get('report') and old.get('sessionNumber') and old.get('teacher') == new.get('teacher')
+                      replacements += 1
                       assert not new[field].startswith('単元テスト') and '_special_' not in key
                   elif former:
                       assert field == 'homework' and isinstance(former,list) and new[field][:len(former)] == former
+          assert replacements == int(os.environ['VERIFIED_REPLACEMENTS'])
           PY
           git diff --check
           printf 'file=%s\n' "$file" >> "$GITHUB_OUTPUT"

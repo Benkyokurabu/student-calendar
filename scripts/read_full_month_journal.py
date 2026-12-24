@@ -205,13 +205,15 @@ def run(root, month):
     regular = {make_entry_key(event) for event in events if is_regular(event)}
     try:
         staged, summary = prepare_full_month(published, extracted, regular, approved_keys, now.date().isoformat(),
-                                             safely_approved_fields, now)
+                                             safely_approved_fields, now,
+                                             verified_teachers={make_entry_key(e): e.get("teacher") for e in official[month]})
     except ValueError as error:
         emit("completeMonthNotStaged", code=str(error))
         return 2
     body = (json.dumps(staged, ensure_ascii=False, indent=2) + "\n").encode()
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf8") as outputs:
+            print("replacements=" + str(summary["replacedPlans"]), file=outputs)
             print("digest=" + sha256(body).hexdigest(), file=outputs)
     if summary.get("preservedContent"):
         unchanged = staged == published

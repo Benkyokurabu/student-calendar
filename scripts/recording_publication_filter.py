@@ -249,6 +249,8 @@ if __name__ == '__main__':
     args = parser.parse_args()
     if args.preserve_recordings:
         print('Recording preservation:', len(publish_text_with_existing_recordings(args.root)), 'JSON files updated; no policy service required')
+        from public_journal import clean
+        clean(args.root)
         raise SystemExit(0)
     try:
         rules = load_rules()
