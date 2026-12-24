@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-24T18:25:37.646824+09:00",
-  "matched": 247,
-  "missing": 185,
+  "generatedAt": "2026-12-24T18:27:12.723996+09:00",
+  "matched": 248,
+  "missing": 184,
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "url": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -5738,6 +5738,31 @@
       "startOffsetMinutes": 0.0,
       "recordingDurationMinutes": 79.4,
       "lessonOverlapMinutes": 79.4
+    },
+    "2026-12-24|4:55～6:15|hon|hon_e5_S_arith|2": {
+      "url": "",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-24T16:55:02+09:00",
+      "meetingId": "2861244895",
+      "topic": "本校　第２教室のパーソナルミーティングルーム",
+      "date": "2026-12-24",
+      "time": "4:55～6:15",
+      "campus": "hon",
+      "room": "2",
+      "grade": "e5",
+      "class": "S",
+      "subject": "arith",
+      "label": "小５S 算数",
+      "teacher": "森松",
+      "onlineLessonKey": "2026-12-24|4:55～6:15|e5|S|arith",
+      "recordingCampus": "hon",
+      "recordingRoom": "2",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.0,
+      "recordingDurationMinutes": 80.0,
+      "lessonOverlapMinutes": 80.0,
+      "hidden": true,
+      "recordingPublicationKey": "2026-12-24|4:55～6:15|hon|hon_e5_S_arith|2"
     },
     "2026-12-24|4:55～6:15|minami|minami_e6_A_jp|1": {
       "url": "https://us06web.zoom.us/rec/play/q6mL_2X8As6MnZEXgKWy0Q3U9Nm-eInx5ptUSKZkPLz0Pp5DdzEPSAcNGOKiT9PtcA70iB8Sr5EFL6q0.R5hTD75z7h8mna0n",
