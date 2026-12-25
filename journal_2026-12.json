@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-24T13:52:01.563338+00:00",
+  "generatedAt": "2026-12-25T00:42:05",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "teacher": "",
@@ -3037,7 +3037,7 @@
     },
     "2026-12-16|6:35～8:05|hon|hon_j3_X_jp|4": {
       "teacher": "",
-      "sessionNumber": "31",
+      "sessionNumber": "30",
       "monthNum": "12",
       "weekNum": "2",
       "content": "26専松18日1⃣終了、2⃣",
@@ -4172,9 +4172,12 @@
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "小説文",
+      "page": "新中学問題集ｐ１２６～１２７",
+      "homework": [
+        "漢字帳ｐ１７１～１７３",
+        "ｐ１７５～１７８"
+      ],
       "recordingUrl": ""
     },
     "2026-12-22|6:35～8:05|minami|minami_j1_S_jp|5": {
@@ -4182,9 +4185,11 @@
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "小説文",
+      "page": "P106-107",
+      "homework": [
+        "漢字帳P175-178"
+      ],
       "recordingUrl": ""
     },
     "2026-12-22|6:35～8:05|minami|minami_j2_A_math|1": {
@@ -4258,9 +4263,11 @@
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "説明文",
+      "page": "新中学問題集ｐ１０８～１０９",
+      "homework": [
+        "漢字帳ｐ２０７～２１０"
+      ],
       "recordingUrl": ""
     },
     "2026-12-22|8:25～9:55|minami|minami_j3_B_math|1": {
@@ -4429,7 +4436,7 @@
     },
     "2026-12-23|6:35～8:05|hon|hon_j3_X_jp|4": {
       "teacher": "",
-      "sessionNumber": "32",
+      "sessionNumber": "30",
       "monthNum": "12",
       "weekNum": "3",
       "content": "26専松18日3⃣終了、26城北1⃣",
@@ -4482,9 +4489,11 @@
       "sessionNumber": "32",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
+      "content": "26専松18日3⃣終了、26城北1⃣",
       "page": "",
-      "homework": [],
+      "homework": [
+        "26城北2⃣3⃣"
+      ],
       "recordingUrl": ""
     },
     "2026-12-23|8:25～9:55|hon|hon_j2_B_eng|1": {
@@ -4528,9 +4537,12 @@
       "sessionNumber": "32",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "2026江戸取",
+      "page": "技86",
+      "homework": [
+        "北里順天",
+        "技88内接球"
+      ],
       "recordingUrl": ""
     },
     "2026-12-23|8:25～9:55|minami|minami_j2_B_math|2": {
@@ -4563,9 +4575,11 @@
       "sessionNumber": "52",
       "monthNum": "12",
       "weekNum": "6",
-      "content": "",
+      "content": "25埼玉過去問2⃣、4⃣問１のみ",
       "page": "",
-      "homework": [],
+      "homework": [
+        "漢字p295-308"
+      ],
       "recordingUrl": ""
     },
     "2026-12-23|8:25～9:55|minami|minami_j3_X_math|4": {
@@ -4725,9 +4739,11 @@
       "sessionNumber": "32",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
+      "content": "明治学院",
       "page": "",
-      "homework": [],
+      "homework": [
+        "北里順天"
+      ],
       "recordingUrl": ""
     },
     "2026-12-24|6:35～8:05|minami|minami_j1_S_eng|2": {
@@ -5112,7 +5128,10 @@
       "weekNum": "5",
       "content": "",
       "page": "",
-      "homework": [],
+      "homework": [
+        "L5#37　不規則動詞",
+        "L6＃１～ing　＃20、21"
+      ],
       "recordingUrl": ""
     },
     "2026-12-26|6:35～8:05|hon|hon_j1_A_eng|2": {
