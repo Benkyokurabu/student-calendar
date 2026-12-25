@@ -1,10 +1,10 @@
 {
   "version": 1,
   "month": "2026-12",
-  "approvedAt": "2026-12-24T15:42:27.202074+00:00",
-  "generatedAt": "2026-12-24T15:42:27.202074+00:00",
-  "expiresAt": "2026-12-31T15:42:27.202074+00:00",
-  "sourceGeneratedAt": "2026-12-24T22:06:55.222853+09:00",
+  "approvedAt": "2026-12-25T07:22:46.376018+00:00",
+  "generatedAt": "2026-12-25T07:22:46.376018+00:00",
+  "expiresAt": "2027-01-01T07:22:46.376018+00:00",
+  "sourceGeneratedAt": "2026-12-25T15:06:35.604881+09:00",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
     "2026-12-01|4:45～6:15|minami|minami_j3_S_jp|4": "https://us06web.zoom.us/rec/play/5E1xugOimIsbgapqsMwXAUyEZRl37E0wFHxsgGFrzht_GYYra5kHYHQzvZwlTe9Bv6A4OrVQDOIb0KkV.vvrotyqQ88Pj0h_Q",
@@ -246,6 +246,7 @@
     "2026-12-24|6:35～8:05|minami|minami_j3_X_eng|4": "https://us06web.zoom.us/rec/play/oO1ZRD_YOLy7wY6lEazqo7VzQdjBi2PHErMg3u6pRDHirMymAvI92JanBojE2FBmr8ASX6JzEPhWnlf8.ws81e4XS7PlsdTrp",
     "2026-12-24|8:25～9:55|hon|hon_j2_A_math|2": "https://us06web.zoom.us/rec/play/xU7OPsiTqZoLKxlpMs-vMMLMMxoBoP6mYTKA1fXVuyfVypQqhj7H9rBQc3Pr-Ro2bD3yvSsjyNh8G_5W.tRuRDsOlS9PDNsOq",
     "2026-12-24|8:25～9:55|minami|minami_j2_B_eng|2": "https://us06web.zoom.us/rec/play/mZiEhUESnXIhTY5ANuraX-vveJJiqTuFMyHducOjgpGyYjh3Pag3BaHIqgOWJ8Izdyesp0Dx9HN8rsPo.jza8Di6qnt0kK5PD",
-    "2026-12-24|8:25～9:55|hon|hon_j3_S_eng|3": "https://us06web.zoom.us/rec/play/JoZZQhOQbbqloH4ihpNTB_OcIPrIdcLYUvONyyyFv2_cgMaMFP3rkIlIqBtcJc_e6JdP27TgIDbOtpQJ.V-Xxk4y9OZILXAbK"
+    "2026-12-24|8:25～9:55|hon|hon_j3_S_eng|3": "https://us06web.zoom.us/rec/play/JoZZQhOQbbqloH4ihpNTB_OcIPrIdcLYUvONyyyFv2_cgMaMFP3rkIlIqBtcJc_e6JdP27TgIDbOtpQJ.V-Xxk4y9OZILXAbK",
+    "2026-12-25|2:55～4:25|hon|hon_e5_A_arith|2": "https://us06web.zoom.us/rec/play/ZEFqykXsxNZAtkjfTDMa6A0OBJUTOYg3ryF4xYXbTfCpNinPIP8X14280EfXA5rvK1zvgaTSd32f7Kwz.sNqU8wsYClIalUv3"
   }
 }
