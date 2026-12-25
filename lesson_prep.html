@@ -234,12 +234,41 @@
 <script src="calendar-schedule-source.js?v=20261202-1"></script>
 </head>
 <body>
-<div id="staff-sheet-link" role="note" hidden style="padding:10px 14px;background:#fff4d2;color:#2c3644">
-  欠席・進捗・記録・備考は、<a href="https://100.65.1.28:38443/staff/lesson-preparation" rel="noreferrer">校内の授業準備シート</a>で確認できます。
+<style>
+  #staff-sheet-link { background:#f0f6ff; color:#1a3154; padding:12px 16px; line-height:1.6; }
+  #staff-sheet-link a, .staff-record { color:#003bb3; font-weight:700; text-underline-offset:3px; }
+  #staff-sheet-link a { display:inline-block; padding:5px 0; margin-right:12px; }
+  .staff-record { display:inline-block; min-height:24px; }
+  .staff-record:focus-visible, #staff-sheet-link a:focus-visible { outline:3px solid #00254d; outline-offset:2px; }
+  @media print { .staff-record { min-height:0; color:#333; text-decoration:none; } }
+</style>
+<div id="staff-sheet-link" role="note" hidden>
+  <a href="https://100.65.1.28:38443/staff/lesson-preparation" target="_blank" rel="noopener noreferrer">勉たんで授業準備シートを開く</a>
+  欠席・進捗・記録・備考は、勉たんで先生ログイン後に表示されます。
 </div>
 <script>
-  if (location.origin === "https://benkyokurabu.github.io") {
+  const publicSheet = location.origin === "https://benkyokurabu.github.io";
+  function staffSheetUrl(date, teacher) {
+    const url = new URL("https://100.65.1.28:38443/staff/lesson-preparation");
+    if (date && teacher) {
+      url.pathname = "/lesson_prep.html";
+      url.search = new URLSearchParams({teacher, date});
+    }
+    return url.href;
+  }
+  function syncStaffLink() {
+    if (!publicSheet) return;
+    const date = document.getElementById("datePicker").value;
+    const teacher = document.getElementById("teacherSelect").value;
+    const link = document.querySelector("#staff-sheet-link a");
+    link.href = staffSheetUrl(date, teacher);
+    link.textContent = date && teacher ? "勉たんでこの先生・日付の記録を開く" : "勉たんで授業準備シートを開く";
+  }
+  if (publicSheet) {
     document.getElementById("staff-sheet-link").hidden = false;
+    document.addEventListener("change", event => {
+      if (["datePicker", "teacherSelect"].includes(event.target.id)) syncStaffLink();
+    });
   }
 </script>
 
@@ -664,6 +693,7 @@ function buildTeacherList() {
   }
   const sel = document.getElementById("teacherSelect");
   sel.innerHTML = '<option value="">-- 選択 --</option>';
+  syncStaffLink();
   for (const t of [...teachers].sort()) {
     const o = document.createElement("option");
     o.value = t; o.textContent = t;
@@ -911,6 +941,7 @@ function findNextLesson(ev) {
 
 /* ====== 表示 ====== */
 function render() {
+  syncStaffLink();
   const dateVal = document.getElementById("datePicker").value;
   const teacher = document.getElementById("teacherSelect").value;
   const out = document.getElementById("output");
@@ -974,6 +1005,9 @@ function render() {
     const pp = prev ? (prev.page || "") : "";
     const phw = prev ? (prev.homework || []) : [];
     const pr = prev ? (prev.report || "") : "";
+    const recordLink = publicSheet
+      ? '<a class="staff-record" href="' + escAttr(staffSheetUrl(dateVal, teacher)) + '" target="_blank" rel="noopener noreferrer">勉たんで記録を開く</a>'
+      : "ー";
     const pa = prev ? (prev.absence || "") : "";
     const pn = prev ? (prev.note || "") : "";
     const pcp = prev ? String(prev.curriculumProgress ?? "") : "";
@@ -1044,21 +1078,21 @@ function render() {
           </div>
           <div class="field">
             <div class="field-label">欠席</div>
-            <div class="field-value${pa ? '' : ' empty'}">${esc(pa) || (location.origin === "https://benkyokurabu.github.io" ? "校内で表示" : "ー")}</div>
+            <div class="field-value${pa ? '' : ' empty'}">${esc(pa) || (publicSheet ? "先生ログイン後に表示" : "ー")}</div>
           </div>
           <div class="field col-half">
             <div class="field-label">進捗</div>
-            <div class="field-value${pcp ? '' : ' empty'}">${esc(pcp) || (location.origin === "https://benkyokurabu.github.io" ? "校内で表示" : "ー")}</div>
+            <div class="field-value${pcp ? '' : ' empty'}">${esc(pcp) || (publicSheet ? "先生ログイン後に表示" : "ー")}</div>
           </div>
         </div>
         <div class="field-row">
           <div class="field">
             <div class="field-label">記録</div>
-            <div class="field-value${pr ? '' : ' empty'}">${esc(pr) || (location.origin === "https://benkyokurabu.github.io" ? "校内で表示" : "ー")}</div>
+            <div class="field-value${pr ? '' : ' empty'}">${esc(pr) || recordLink}</div>
           </div>
           <div class="field">
             <div class="field-label">備考</div>
-            <div class="field-value${pn ? '' : ' empty'}">${esc(pn) || (location.origin === "https://benkyokurabu.github.io" ? "校内で表示" : "ー")}</div>
+            <div class="field-value${pn ? '' : ' empty'}">${esc(pn) || (publicSheet ? "先生ログイン後に表示" : "ー")}</div>
           </div>
         </div>
         <div class="field-row section-start">
