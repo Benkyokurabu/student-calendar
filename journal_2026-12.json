@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-25T03:43:26",
+  "generatedAt": "2026-12-25T13:41:33.488789+00:00",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "teacher": "",
@@ -4866,7 +4866,7 @@
       "sessionNumber": "55",
       "monthNum": "12",
       "weekNum": "6",
-      "content": "",
+      "content": "過去問2026",
       "page": "",
       "homework": [],
       "recordingUrl": ""
@@ -4886,9 +4886,12 @@
       "sessionNumber": "55",
       "monthNum": "12",
       "weekNum": "6",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "長文・リスニング",
+      "page": "#14まで",
+      "homework": [
+        "黄色P148、149",
+        "英作文＃１"
+      ],
       "recordingUrl": ""
     },
     "2026-12-25|4:45～6:15|hon|hon_j3_B_math|1": {
@@ -4896,9 +4899,12 @@
       "sessionNumber": "56",
       "monthNum": "12",
       "weekNum": "7",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "関数",
+      "page": "P＃５（１）まで",
+      "homework": [
+        "解きなおし",
+        "P2～４、P４５～４８"
+      ],
       "recordingUrl": ""
     },
     "2026-12-25|4:55～6:15|hon|hon_e6_A_arith|3": {
@@ -4906,9 +4912,12 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "まとめ１分数",
+      "page": "ｐ20-21",
+      "homework": [
+        "ドリルｐ18-19",
+        "計算ｐ84-85"
+      ],
       "recordingUrl": ""
     },
     "2026-12-25|4:55～6:15|hon|hon_e6_S_arith|2": {
@@ -4916,9 +4925,12 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "体積・表面積まとめA・B",
+      "page": "ｐ86、874⃣まで",
+      "homework": [
+        "計算ｐ141～148",
+        "文字式の計算プリントもしくはテキストｐ991⃣など"
+      ],
       "recordingUrl": ""
     },
     "2026-12-25|4:55～6:15|minami|minami_e5_A_jp|3": {
@@ -4936,9 +4948,12 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "Unit10have/has to",
+      "page": "Travel3段目まで/ワークp32の３まで",
+      "homework": [
+        "緑p101",
+        "Travel３段目暗唱"
+      ],
       "recordingUrl": ""
     },
     "2026-12-25|4:55～6:15|minami|minami_e6_S_eng|1": {
@@ -4946,9 +4961,12 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "U14　I'm good at ～ing",
+      "page": "TravelP72まで",
+      "homework": [
+        "U1～４単語練習プリント",
+        "緑#230～232、235～238"
+      ],
       "recordingUrl": ""
     },
     "2026-12-25|6:35～8:05|hon|hon_j1_A_math|3": {
@@ -4956,9 +4974,12 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "11平面と平面の垂直",
+      "page": "＃13まで",
+      "homework": [
+        "P16～１８□９",
+        "＃14，15"
+      ],
       "recordingUrl": ""
     },
     "2026-12-25|6:35～8:05|hon|hon_j2_B_math|2": {
@@ -4966,9 +4987,11 @@
       "sessionNumber": "50",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "定義や定理の確認まで",
+      "page": "ｐ56",
+      "homework": [
+        "ｐ55"
+      ],
       "recordingUrl": ""
     },
     "2026-12-25|6:35～8:05|hon|hon_j2_S_math|1": {
@@ -4976,9 +4999,12 @@
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "5",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "確率・まとめ",
+      "page": "～p27",
+      "homework": [
+        "＃35、ｐ33～35",
+        "１～108まで素因数分解（次回提出）"
+      ],
       "recordingUrl": ""
     },
     "2026-12-25|6:35～8:05|hon|hon_j3_S_jp|4": {
@@ -4986,9 +5012,11 @@
       "sessionNumber": "52",
       "monthNum": "12",
       "weekNum": "6",
-      "content": "",
+      "content": "2025埼玉1⃣終了",
       "page": "",
-      "homework": [],
+      "homework": [
+        "漢字p290-308"
+      ],
       "recordingUrl": ""
     },
     "2026-12-25|6:35～8:05|minami|minami_j1_A_eng|2": {
@@ -4996,9 +5024,12 @@
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "5",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "現在進行形",
+      "page": "#7まで",
+      "homework": [
+        "L6#5,6,7,p6確テ",
+        "#8～11"
+      ],
       "recordingUrl": ""
     },
     "2026-12-25|6:35～8:05|minami|minami_j1_B_eng|3": {
@@ -5006,9 +5037,12 @@
       "sessionNumber": "48",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "現在進行形②／リスニング",
+      "page": "＃10まで",
+      "homework": [
+        "#11",
+        "（年明けまでに過去形練習プリント）"
+      ],
       "recordingUrl": ""
     },
     "2026-12-25|6:35～8:05|minami|minami_j2_A_eng|1": {
@@ -5036,9 +5070,11 @@
       "sessionNumber": "56",
       "monthNum": "12",
       "weekNum": "7",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "過去問2025",
+      "page": "□１（10）まで",
+      "homework": [
+        "2025残り"
+      ],
       "recordingUrl": ""
     },
     "2026-12-25|8:25～9:55|hon|hon_j3_S_math|2": {
@@ -5056,9 +5092,11 @@
       "sessionNumber": "50",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "文型",
+      "page": "L1#5まで",
+      "homework": [
+        "#6から10,p8確テ"
+      ],
       "recordingUrl": ""
     },
     "2026-12-25|8:25～9:55|minami|minami_j3_S_eng|1": {
