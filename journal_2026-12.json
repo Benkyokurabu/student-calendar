@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-25T13:41:33.488789+00:00",
+  "generatedAt": "2026-12-26T02:01:41.746367+00:00",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "teacher": "",
@@ -4876,9 +4876,12 @@
       "sessionNumber": "56",
       "monthNum": "12",
       "weekNum": "7",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "間接疑問文",
+      "page": "P43",
+      "homework": [
+        "緑P43-51",
+        "黄色P127-128/#5/#6"
+      ],
       "recordingUrl": ""
     },
     "2026-12-25|2:55～4:25|minami|minami_j3_B_eng|2": {
@@ -4938,9 +4941,11 @@
       "sessionNumber": "42",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "説明文",
+      "page": "P96-97",
+      "homework": [
+        "漢字帳P174-177"
+      ],
       "recordingUrl": ""
     },
     "2026-12-25|4:55～6:15|minami|minami_e6_A_eng|2": {
@@ -5050,9 +5055,11 @@
       "sessionNumber": "50",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "文型",
+      "page": "#6",
+      "homework": [
+        "#9-11"
+      ],
       "recordingUrl": ""
     },
     "2026-12-25|6:35～8:05|minami|minami_j3_S_jp|5": {
@@ -5221,7 +5228,10 @@
       "weekNum": "5",
       "content": "",
       "page": "",
-      "homework": [],
+      "homework": [
+        "#14～16、#20、21",
+        "過去形練習"
+      ],
       "recordingUrl": ""
     },
     "2026-12-26|6:35～8:05|minami|minami_j3_A_soc|4": {
