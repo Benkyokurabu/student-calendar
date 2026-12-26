@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-26T02:01:41.746367+00:00",
+  "generatedAt": "2026-12-26T12:55:26.918833+00:00",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "teacher": "",
@@ -5067,9 +5067,11 @@
       "sessionNumber": "52",
       "monthNum": "12",
       "weekNum": "6",
-      "content": "",
+      "content": "2025埼玉1⃣終了",
       "page": "",
-      "homework": [],
+      "homework": [
+        "漢字p290-308"
+      ],
       "recordingUrl": ""
     },
     "2026-12-25|8:25～9:55|hon|hon_j3_A_math|1": {
@@ -5123,9 +5125,12 @@
       "sessionNumber": "57",
       "monthNum": "12",
       "weekNum": "8",
-      "content": "",
+      "content": "2025学力検査残り",
       "page": "",
-      "homework": [],
+      "homework": [
+        "P1～4",
+        "P38～46"
+      ],
       "recordingUrl": ""
     },
     "2026-12-26|2:55～4:25|minami|minami_j3_B_eng|1": {
@@ -5143,9 +5148,12 @@
       "sessionNumber": "55",
       "monthNum": "12",
       "weekNum": "6",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "空間図形ｐ63まで",
+      "page": "作図⑩まで",
+      "homework": [
+        "ｐ64＃17.ｐ66-68",
+        "計算7.8回"
+      ],
       "recordingUrl": ""
     },
     "2026-12-26|4:45～6:15|hon|hon_j1_B_eng|2": {
@@ -5163,9 +5171,11 @@
       "sessionNumber": "56",
       "monthNum": "12",
       "weekNum": "7",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "規則性",
+      "page": "P18まで",
+      "homework": [
+        "P19～32"
+      ],
       "recordingUrl": ""
     },
     "2026-12-26|4:45～6:15|minami|minami_j1_S_eng|1": {
