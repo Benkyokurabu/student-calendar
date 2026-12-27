@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-26T12:55:26.918833+00:00",
+  "generatedAt": "2026-12-27T00:17:00",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "teacher": "",
@@ -4430,7 +4430,7 @@
       "content": "現在進行形",
       "page": "＃３まで",
       "homework": [
-        "＃６、７"
+        "＃６"
       ],
       "recordingUrl": ""
     },
@@ -5138,9 +5138,12 @@
       "sessionNumber": "56",
       "monthNum": "12",
       "weekNum": "7",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "長文",
+      "page": "#15",
+      "homework": [
+        "黄色P148の#2",
+        "緑色P46-49"
+      ],
       "recordingUrl": ""
     },
     "2026-12-26|2:55～4:25|minami|minami_j3_S_math|2": {
@@ -5161,9 +5164,12 @@
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "6",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "現在進行形②",
+      "page": "#10まで",
+      "homework": [
+        "#11",
+        "#14～16"
+      ],
       "recordingUrl": ""
     },
     "2026-12-26|4:45～6:15|hon|hon_j3_S_math|1": {
@@ -5183,8 +5189,8 @@
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "5",
-      "content": "",
-      "page": "",
+      "content": "過去進行形",
+      "page": "#26まで",
       "homework": [
         "L5#37　不規則動詞",
         "L6＃１～ing　＃20、21"
@@ -5196,9 +5202,11 @@
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "6",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "リスニング／まとめと演習",
+      "page": "#18まで",
+      "homework": [
+        "＃19～21"
+      ],
       "recordingUrl": ""
     },
     "2026-12-26|6:35～8:05|hon|hon_j2_B_math|1": {
@@ -5206,9 +5214,12 @@
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "5",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "確率　３樹形図",
+      "page": "P7＃10まで",
+      "homework": [
+        "P7＃１１",
+        "P57～61"
+      ],
       "recordingUrl": ""
     },
     "2026-12-26|6:35～8:05|hon|hon_j3_A_soc|6": {
@@ -5216,9 +5227,11 @@
       "sessionNumber": "50",
       "monthNum": "12",
       "weekNum": "6",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "財政政策、金融政策",
+      "page": "p170",
+      "homework": [
+        "マイクリアp171〇込み"
+      ],
       "recordingUrl": ""
     },
     "2026-12-26|6:35～8:05|hon|hon_j3_S_sci|7": {
@@ -5226,9 +5239,11 @@
       "sessionNumber": "50",
       "monthNum": "12",
       "weekNum": "5",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "地球と太陽系",
+      "page": "【３】２まで",
+      "homework": [
+        "【３】3～【５】まで"
+      ],
       "recordingUrl": ""
     },
     "2026-12-26|6:35～8:05|minami|minami_j1_B_eng|1": {
@@ -5236,10 +5251,10 @@
       "sessionNumber": "49",
       "monthNum": "12",
       "weekNum": "5",
-      "content": "",
-      "page": "",
+      "content": "現在進行形",
+      "page": "#18②まで",
       "homework": [
-        "#14～16、#20、21",
+        "#14～16、#18③-⑤、#20、21",
         "過去形練習"
       ],
       "recordingUrl": ""
@@ -5249,9 +5264,11 @@
       "sessionNumber": "50",
       "monthNum": "12",
       "weekNum": "5",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "財政政策、金融政策",
+      "page": "p170",
+      "homework": [
+        "マイクリアp171〇込み"
+      ],
       "recordingUrl": ""
     },
     "2026-12-26|6:35～8:05|minami|minami_j3_S_sci|2": {
@@ -5259,9 +5276,11 @@
       "sessionNumber": "50",
       "monthNum": "12",
       "weekNum": "5",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "地球と太陽系",
+      "page": "【３】２まで",
+      "homework": [
+        "【３】3～【５】まで"
+      ],
       "recordingUrl": ""
     },
     "2026-12-26|8:25～9:55|hon|hon_j2_A_math|1": {
@@ -5269,9 +5288,12 @@
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "5",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "２２面積が等しい三角形",
+      "page": "P52＃55まで",
+      "homework": [
+        "P82～89",
+        "＃52，56，59"
+      ],
       "recordingUrl": ""
     },
     "2026-12-26|8:25～9:55|hon|hon_j3_A_sci|7": {
@@ -5279,9 +5301,11 @@
       "sessionNumber": "50",
       "monthNum": "12",
       "weekNum": "5",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "地球と太陽系",
+      "page": "【１】まで",
+      "homework": [
+        "【２】～【４】まで"
+      ],
       "recordingUrl": ""
     },
     "2026-12-26|8:25～9:55|hon|hon_j3_S_soc|6": {
@@ -5289,9 +5313,12 @@
       "sessionNumber": "50",
       "monthNum": "12",
       "weekNum": "6",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "財政演習、環境保全",
+      "page": "p176-177,178,179",
+      "homework": [
+        "マイクリアp185〇込み、",
+        "ドリルp110〇込み"
+      ],
       "recordingUrl": ""
     },
     "2026-12-26|8:25～9:55|hon|hon_special_英語　　補講④|2": {
@@ -5309,9 +5336,11 @@
       "sessionNumber": "50",
       "monthNum": "12",
       "weekNum": "5",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "地球と太陽系",
+      "page": "【１】まで",
+      "homework": [
+        "【２】～【４】まで"
+      ],
       "recordingUrl": ""
     },
     "2026-12-26|8:25～9:55|minami|minami_j3_S_soc|4": {
@@ -5319,9 +5348,12 @@
       "sessionNumber": "50",
       "monthNum": "12",
       "weekNum": "5",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "財政演習、環境保全",
+      "page": "p176-177,178,179",
+      "homework": [
+        "マイクリアp185〇込み、",
+        "ドリルp110〇込み"
+      ],
       "recordingUrl": ""
     },
     "2026-12-26|8:25～9:55|minami|minami_special_英語　　補講④|1": {
