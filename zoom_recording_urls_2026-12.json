@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-28T20:32:07.041687+09:00",
-  "matched": 309,
-  "missing": 123,
+  "generatedAt": "2026-12-28T22:01:23.111313+09:00",
+  "matched": 310,
+  "missing": 122,
   "entries": {
     "2026-12-02|4:55～6:15|minami|minami_e4_A_arith|3": {
       "url": "https://us06web.zoom.us/rec/play/DvaPYgarS8C2MCJ6Qy1mB9sNtRhmrFmmf_vfdykRDA2aM2lChbKNw66I2wGFWg3-jIQdt6luqNCsqlWd.Fcy3pe6z46rD_WWo",
@@ -6106,6 +6106,29 @@
       "recordingRoom": "2",
       "matchPolicy": "campus-room-file-overlap-v2",
       "startOffsetMinutes": 0.0,
+      "recordingDurationMinutes": 90.0,
+      "lessonOverlapMinutes": 90.0
+    },
+    "2026-12-28|8:25～9:55|minami|minami_j2_A_math|1": {
+      "url": "https://us06web.zoom.us/rec/play/7QJvtbxIC1PGNGjrBTO3iGYWtxck8KxARSxw46zRR2LE1tzMnacdH4Qr1Y9n1wPcaEGvYh4ozSIfqsUo.aR9XHMtcMmIY8bus",
+      "recordingCompleted": true,
+      "recordingStart": "2026-12-28T20:25:03+09:00",
+      "meetingId": "2921151272",
+      "topic": "南校　第１教室のパーソナルミーティングルーム",
+      "date": "2026-12-28",
+      "time": "8:25～9:55",
+      "campus": "minami",
+      "room": "1",
+      "grade": "j2",
+      "class": "A",
+      "subject": "math",
+      "label": "中２A 数学",
+      "teacher": "工藤",
+      "onlineLessonKey": "2026-12-28|8:25～9:55|j2|A|math",
+      "recordingCampus": "minami",
+      "recordingRoom": "1",
+      "matchPolicy": "campus-room-file-overlap-v2",
+      "startOffsetMinutes": 0.1,
       "recordingDurationMinutes": 90.0,
       "lessonOverlapMinutes": 90.0
     },
