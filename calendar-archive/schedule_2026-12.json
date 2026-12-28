@@ -5805,21 +5805,6 @@
   {
     "date": "2026-12-25",
     "time": "2:55～4:25",
-    "grade": "e5",
-    "class": "A",
-    "subject": "arith",
-    "campus": "hon",
-    "room": "2",
-    "groupKey": "hon_e5_A_arith",
-    "label": "小５A 算数",
-    "displayTitle": "",
-    "teacher": "鈴木",
-    "faceToFace": false,
-    "special": false
-  },
-  {
-    "date": "2026-12-25",
-    "time": "2:55～4:25",
     "grade": "j3",
     "class": "A",
     "subject": "eng",
