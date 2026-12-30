@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-28T03:36:14",
+  "generatedAt": "2026-12-30T04:38:26",
   "entries": {
     "2026-12-01|4:45～6:15|hon|hon_j3_S_jp|6": {
       "teacher": "",
@@ -5374,9 +5374,8 @@
       "content": "開智",
       "page": "P70まで",
       "homework": [
-        "黄色P150＃４＆＃５",
-        "緑Ｌ７のＰ２～９",
-        "黄色P150＃５＆＃６"
+        "黄色P150＃５＆＃６",
+        "緑Ｌ７のＰ２～９"
       ],
       "recordingUrl": ""
     },
@@ -5509,9 +5508,11 @@
       "sessionNumber": "40",
       "monthNum": "12",
       "weekNum": "4",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "説明文",
+      "page": "P102-103",
+      "homework": [
+        "漢字帳P207-210"
+      ],
       "recordingUrl": ""
     },
     "2026-12-28|6:35～8:05|minami|minami_j3_A_soc|5": {
@@ -5519,9 +5520,12 @@
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "6",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "財政・税金終了",
+      "page": "マイクリアp174",
+      "homework": [
+        "マイクリアp234-2388⃣まで",
+        "ドリルp106-108〇込み"
+      ],
       "recordingUrl": ""
     },
     "2026-12-28|6:35～8:05|minami|minami_j3_S_sci|2": {
@@ -5529,9 +5533,12 @@
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "6",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "地球と太陽系",
+      "page": "最後まで",
+      "homework": [
+        "見直し",
+        "過去問用意"
+      ],
       "recordingUrl": ""
     },
     "2026-12-28|8:25～9:55|hon|hon_j2_A_eng|1": {
@@ -5591,9 +5598,12 @@
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "6",
-      "content": "",
+      "content": "地球と太陽系【８】まで",
       "page": "",
-      "homework": [],
+      "homework": [
+        "【９】～【10】まで",
+        "過去問を用意"
+      ],
       "recordingUrl": ""
     },
     "2026-12-28|8:25～9:55|minami|minami_j3_S_soc|5": {
@@ -5601,9 +5611,12 @@
       "sessionNumber": "51",
       "monthNum": "12",
       "weekNum": "6",
-      "content": "",
-      "page": "",
-      "homework": [],
+      "content": "公民終了",
+      "page": "マイクリアp178-181終了",
+      "homework": [
+        "マイクリアp234-239〇込み、p187",
+        "マイクリアp200-219,ドリルp111〇込み"
+      ],
       "recordingUrl": ""
     }
   }
